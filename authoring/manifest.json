@@ -1,14 +1,14 @@
 {
   "schema": "otogi-authoring-v1",
   "game": "otogi-frontier-r",
-  "generated_at": "2026-12-07T07:11:10Z",
+  "generated_at": "2026-12-07T07:36:02Z",
   "file_count": 35,
   "totals": {
     "ui_and_code_extracted": 1678,
-    "ui_and_code_published": 0,
+    "ui_and_code_published": 1488,
     "master_extracted": 116075,
     "master_translatable": 114517,
-    "master_published": 0,
+    "master_published": 35,
     "scenario_scripts_published": 0,
     "scenario_lines_published": 0
   },
@@ -66,7 +66,7 @@
     "SkillFilters": {
       "extracted": 35,
       "translatable": 35,
-      "published": 0
+      "published": 35
     }
   },
   "files": [

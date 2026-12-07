@@ -18,9 +18,9 @@
         "6841bb42fd4c64678a2a75f2684cc7b8/ErrorMessage2"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아래 에러 코드를 함께 기재하여 <color=#0C7FF2>문의</color>해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -42,9 +42,9 @@
         "0259cb04c146649bcaf77299707146eb/PaymentError"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "카드 결제 처리 중 문제가 발생하여 결제할 수 없었습니다.\n이용 가능한 신용카드로의 갱신은 <color=#0C7FF2>여기</color>에서 진행해 주세요.\n다음과 같은 문제가 원인일 수 있습니다.\n・신용카드 유효기간 만료\n・이용 한도 초과\n・해지 또는 분실 등으로 인한 이용 정지\n※자세한 사항은 계약하신 카드사에 문의해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -68,9 +68,9 @@
         "0259cb04c146649bcaf77299707146eb/ErrorMessage1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "문제가 해결되지 않는 경우,",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -90,9 +90,9 @@
         "6841bb42fd4c64678a2a75f2684cc7b8/ErrorCode"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에러 코드 - xxx",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -111,9 +111,9 @@
         "0631a6db638f098498da5a21d263fb96/Name"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "랭크",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -150,9 +150,9 @@
         "level2/TitleLabel"
       ],
       "entity_ref_count": 19,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "확인",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -171,9 +171,9 @@
         "08f84f572607445b683ada28841540aa/PayTypeMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "포인트 충전 완료 후",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -192,9 +192,9 @@
         "08f84f572607445b683ada28841540aa/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "「계속하기」 버튼을 눌러 주세요.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -214,9 +214,9 @@
         "a2c964851cae44c9ab9f539f3a6a0c7d/ContentsMessage2"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "절차 화면으로 돌아갑니다.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -236,9 +236,9 @@
         "a2c964851cae44c9ab9f539f3a6a0c7d/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "계속하기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -258,9 +258,9 @@
         "f141dc88db720a344a78fe99d962fbd1/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "비밀번호",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -281,9 +281,9 @@
         "f141dc88db720a344a78fe99d962fbd1/Text"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "닫기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -304,9 +304,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유저 ID",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -326,9 +326,9 @@
         "f141dc88db720a344a78fe99d962fbd1/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "로그인",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -348,9 +348,9 @@
         "f141dc88db720a344a78fe99d962fbd1/Label"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사용자 ID 저장",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -370,9 +370,9 @@
         "f141dc88db720a344a78fe99d962fbd1/Message Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "샌드박스 환경에 로그인합니다.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -391,9 +391,9 @@
         "1929490dac9504e9295588671d8ae094/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "재시도",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -412,9 +412,9 @@
         "1929490dac9504e9295588671d8ae094/RetryMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "통신 오류가 발생했습니다.\n잠시 후 다시 시도해 주세요.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -436,8 +436,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -459,9 +459,9 @@
         "60d8bbd8677904bf6ba97d9a2faefa32/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "할인액이 높은 순",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -480,9 +480,9 @@
         "195d7699d01de49b5af6b581dc91641d/DiscountAmount"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "<color=#1E1E1E>할인액:</color> -500pt",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -507,9 +507,9 @@
         "195d7699d01de49b5af6b581dc91641d/Dropdown"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유효기간순",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -529,9 +529,9 @@
         "195d7699d01de49b5af6b581dc91641d/Dropdown"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "할인액순",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -550,9 +550,9 @@
         "195d7699d01de49b5af6b581dc91641d/CouponCountText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "총 xxx건",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -571,9 +571,9 @@
         "195d7699d01de49b5af6b581dc91641d/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "결정",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -592,9 +592,9 @@
         "195d7699d01de49b5af6b581dc91641d/Dropdown"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "획득 일시순",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -613,9 +613,9 @@
         "195d7699d01de49b5af6b581dc91641d/NumberOfTimesOfUse"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "선착순 이용 가능 횟수：1,000회",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -637,9 +637,9 @@
         "195d7699d01de49b5af6b581dc91641d/ExpiryDate"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "선착순 이용 횟수에 도달하여 종료되었습니다",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -658,9 +658,9 @@
         "195d7699d01de49b5af6b581dc91641d/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "상세 열기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -679,9 +679,9 @@
         "195d7699d01de49b5af6b581dc91641d/ContentsTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "쿠폰 사용",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -700,9 +700,9 @@
         "195d7699d01de49b5af6b581dc91641d/Label"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "쿠폰 사용하지 않기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -723,8 +723,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -745,8 +745,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -767,9 +767,9 @@
         "1cd45983e421b0742b1578f5ce2012cd/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "스크래치 특전 목록",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -788,9 +788,9 @@
         "1ed511a7abd46e743ab12466ec9f0a56/FinalConfirmationText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이 캐릭터로 셀렉트 가챠를 뽑으시겠습니까?\n이 중 1명을 확정으로 획득할 수 있습니다",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -811,9 +811,9 @@
         "2ee49b89a4ed81d4cb60249c0a20b50c/BodyLabel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "고객님의 계정에서 이용약관에 위반될 가능성이 있는,\n정상적인 이용과 다른 동작이 감지되었습니다.\n짐작 가는 바가 있으신 경우 즉시 중단해 주시기를 강력히 요청드립니다.\n이용약관 위반이 반복될 경우 일부 기능의 일시적 또는 영구적 제한, 혹은 계정의 일시적 또는 영구 정지 조치가 취해질 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -835,8 +835,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -855,9 +855,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/PriceTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "가격",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -876,9 +876,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/OtogiCoinTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오토기 코인",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -897,9 +897,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/FreeCoinTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보너스 스타 젬",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -919,9 +919,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/OtogiCoinUnit"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "개",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -940,9 +940,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/PriceUnitYen"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "엔",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -961,9 +961,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/PriceUnitDmm"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM\n포인트",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -984,9 +984,9 @@
         "38016f737a20ae444bfb7c72bc173cd3/Message"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "필요한 오토기 코인(200개)이 부족합니다.\n오토기 코인을 구매하시겠습니까?",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1009,9 +1009,9 @@
         "3b42d124a31159f4786abc47de0d57ab/Message"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "일괄 매각할 카테고리를 선택해 주세요",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1030,9 +1030,9 @@
         "49d6d2f09540fce4a800e2dcc63be0e4/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※'표시하지 않음'을 선택하면 앞으로 이 상점이 표시되지 않습니다.\n※'나중에 보기'를 선택하면 HOME 아이콘에서 다시 표시할 수 있습니다.\n※선택 후에도 시간은 경과하며, 정해진 시간이 지나면 다시 표시할 수 없게 됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1054,9 +1054,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/MessageText"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게스트 계정으로는 상품을 구매할 수 없습니다.\n구매를 원하시는 경우 타이틀 화면 > 메뉴 > 데이터 연동에서\r\n계정 연동을 진행해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1078,9 +1078,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Charge"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "변경",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1100,9 +1100,9 @@
         "b85acda0fe36244da81f8c79e860d7c7/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM 포인트",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1121,9 +1121,9 @@
         "4bb22e38d192e4c0ba584f9668461698/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "구매 내용 확인",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1142,9 +1142,9 @@
         "4bb22e38d192e4c0ba584f9668461698/totalTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "합계",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1164,9 +1164,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정기 구매 확정",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1185,9 +1185,9 @@
         "4bb22e38d192e4c0ba584f9668461698/totalTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "쿠폰",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1206,9 +1206,9 @@
         "4bb22e38d192e4c0ba584f9668461698/Method"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사용하지 않기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1228,9 +1228,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "취소·반품 안내",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1250,9 +1250,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "결제 시기에 대하여",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1272,9 +1272,9 @@
         "4bb22e38d192e4c0ba584f9668461698/MethodTitle"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "쿠폰 사용",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1293,9 +1293,9 @@
         "4bb22e38d192e4c0ba584f9668461698/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "구매 확정",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1314,9 +1314,9 @@
         "4bb22e38d192e4c0ba584f9668461698/main"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "GAMES 랭크 특전・<b>--------</b>",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1338,9 +1338,9 @@
         "4bb22e38d192e4c0ba584f9668461698/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※랭크 특전 지급에 시간이 걸릴 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1359,9 +1359,9 @@
         "4bb22e38d192e4c0ba584f9668461698/MethodPoint"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "x,xxxpt 이용 가능",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1381,9 +1381,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "인도·제공 시기에 대해",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1402,9 +1402,9 @@
         "4bb22e38d192e4c0ba584f9668461698/InfoViewText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "포인트 잔액이 부족합니다",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1424,9 +1424,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/MethodTitle"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "결제 수단",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1445,9 +1445,9 @@
         "4bb22e38d192e4c0ba584f9668461698/grant"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "<b>+xxx</b> GR포인트",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1469,9 +1469,9 @@
         "4bb22e38d192e4c0ba584f9668461698/MethodCount"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이용 가능한 쿠폰 xxx개",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1490,9 +1490,9 @@
         "4bb22e38d192e4c0ba584f9668461698/totalTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "소계",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1512,9 +1512,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/buymessage"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "내용을 확인하고 확정 버튼을 눌러 주세요",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1533,9 +1533,9 @@
         "5bd64329c11f99e46bbe405aa1c6d2d3/TitleText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아래 아이템을 매각합니다. 정말 진행하시겠습니까?",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1555,8 +1555,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1578,8 +1578,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1600,9 +1600,9 @@
         "6841bb42fd4c64678a2a75f2684cc7b8/LogintError1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "로그인 유효기간이 만료되었습니다.\nDMM GAMES PLAYER를 재실행해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1623,9 +1623,9 @@
         "6841bb42fd4c64678a2a75f2684cc7b8/LogintError2-1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이미 구매 완료되어 구매 처리에 실패했습니다. 해지 예약 취소는 기한 내에 한해 <color=#0C7FF2>정기 구독 목록</color>에서 진행해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1647,9 +1647,9 @@
         "6841bb42fd4c64678a2a75f2684cc7b8/ErrorMessage1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "문제가 해결되지 않을 경우,",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1677,9 +1677,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 10,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정령",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1698,9 +1698,9 @@
         "68e0e8c685ab50f4994a6b6ef7df30e8/Name"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "각종 보유 수",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1730,9 +1730,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 12,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "캐릭터",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1751,9 +1751,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/Label"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "모두 표시",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1772,9 +1772,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/Text1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "■　발행자 명칭\r\n주식회사 KMS\r\n\r\n■　선불식 지급수단 명칭\r\n오토기 코인\r\n\r\n■　지급 가능 금액 등\r\n오토기 코인의 1개월당 구매 한도액은 다음과 같습니다. \r\n・만 16세 미만 이용자: 5,000엔(세금 포함)까지\r\n・만 16세 이상 만 18세 미만 이용자: 30,000엔(세금 포함)까지\r\n・만 18세 이상 이용자: 한도 없음\r\n또한 보유할 수 있는 선불식 지급수단의 상한은 없습니다.\r\n\r\n■　유효기간\r\n오토기 코인에는 유효기간이 없습니다.\r\n\r\n■　민원 및 상담 창구\r\n소재지: 〒141-0033 도쿄도 시나가와구 니시시나가와 1-1-1 스미토모 부동산 오사키 가든 타워 20층\n연락처: 앱 「오토기 프론티어」 내 「문의」\r\n를 통해 문의해 주세요.\r\n이메일 주소: otogi.help@kms3.com\r\n\r\n■　사용 가능 범위\r\n앱 「오토기 프론티어」 내에서만 사용할 수 있습니다.\r\n단, OS가 다른 기기 간이나 앱 「오토기 프론티어」의\r\n이용 플랫폼이 다른 기기 간에는 공통 이용할 수 없습니다.\r\n\r\n■　이용 시 주의사항\r\n법령상 필요한 경우를 제외하고, 구매 후 오토기 코인의 환불은 진행하지 않습니다.\r\n오토기 코인을 제3자에게 양도, 대여 등은 할 수 없습니다.\r\n\r\n■　미사용 잔액 확인 방법\r\n구매한 오토기 코인의 잔액은 「오토기 프론티어」 앱 내에서 확인하실 수 있습니다.\r\n\r\n■　이용약관\r\n・「이용약관」을 참조해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1807,9 +1807,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/DialogTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오토기 코인 구매",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1829,9 +1829,9 @@
         "ee1bea5a06aaed6428682c094e9dc1da/ProductName"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오토기 코인 120개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1852,9 +1852,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "특정상거래법",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1873,9 +1873,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/Text1"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "■ 상품 판매 가격\r\n상품별로 별도 기재되어 있습니다. 소비세는 포함 가격으로 표시되어 있습니다.\r\n\r\n■ 상품 판매 가격 외 필요 요금\r\n인터넷 접속 시 계약하신 통신사의 통신 요금이 별도로 발생합니다.\r\n휴대전화로 이용하실 경우 휴대폰 통신 요금 또는 패킷 통신 요금이 발생합니다.\r\n\r\n■ 상품 인도 시기\r\n구매 절차 완료 후 즉시 지급됩니다.\r\n\r\n■ 상품 대금 결제 시기 및 방법\r\n＜오토기 코인 구매 시＞\r\n이용하시는 플랫폼에 따라 결제 방법이 다릅니다.\r\n결제 시기는 이용하시는 플랫폼의 규정에 따릅니다.\r\n\r\n＜오토기 코인 외 아이템 이용 시＞\r\n오토기 코인으로 결제됩니다.\r\n결제 시기는 콘텐츠 구매 시점입니다.\r\n\r\n■ 상품의 반품·교환\r\n상품 특성상 반품 또는 교환은 일체 불가능합니다.\r\n\r\n■ 권장 사양·지원 기기\r\niPhone6S(iOS11) 이상\r\nAndroid 6.0(메모리 2GB) 이상\r\n\r\n■ 미성년자의 구매 안내\r\n이용자가 미성년자인 경우 법정대리인의 동의를 얻은 후 구매해 주세요.\r\n\r\n■ 판매 사업자\r\n주식회사 KMS\r\n\r\n■ 판매 책임자\r\n카지와라 켄타로\r\n\r\n■ 본사\r\n소재지: 〒141-0033 도쿄도 시나가와구 니시시나가와 1-1-1 스미토모 부동산 오사키 가든 타워 20층\r\n전화번호: 03-6277-7111\r\n\r\n■ 문의처\r\n게임 내 『문의』에서 이메일로 문의해 주세요.\r\n\r\n영업시간\r\n10:00~19:00(주말 및 공휴일 제외)",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1912,9 +1912,9 @@
         "ee1bea5a06aaed6428682c094e9dc1da/DicePossessionTitle"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보유 수량",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1933,9 +1933,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/BonusLabel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보너스 스타 젬                    개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1954,9 +1954,9 @@
         "7ae28a777ff5d754bb04803f7352fc90/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자금결제법에 따른 표시",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1975,9 +1975,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/InfoViewText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "포인트 잔액이 부족합니다\n등록된 신용카드는 현재 이용할 수 없습니다",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1999,8 +1999,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2019,9 +2019,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/nexttime"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "yyyy/mm/dd 이후",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2041,9 +2041,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/paymentCancel (1)"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "해지는 다음 결제일 24시간 전까지 진행해 주세요.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2065,9 +2065,9 @@
         "b85acda0fe36244da81f8c79e860d7c7/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "신용카드",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2086,9 +2086,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/Special"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "무료 체험 / 1개월",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2109,9 +2109,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/AttentionInfo"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM 포인트로 결제를 선택한 경우, 다음 갱신일에 DMM 포인트가 부족하면 정기 구독이 자동으로 해지됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2130,9 +2130,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/SpecialTitle"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오늘부터",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2151,9 +2151,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/AttentionInfo"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정기 구독은 GAMES 랭크 특전 대상에서 제외됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2172,9 +2172,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "계약 내용 확인",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2193,9 +2193,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/MethodPoint"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "9999pt 이용 가능",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2216,9 +2216,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/AttentionInfo"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정기 구독의 결제 수단 변경 및 해지는 <color=#0C7FF2>(*1)정기 구독 목록</color>에서 진행하실 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2242,9 +2242,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/nextprice"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "1,500엔 / 1개월",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2266,9 +2266,9 @@
         "7eda66a4a6fc54f28b95af6516fa3ea1/AttentionButton"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "1. 정기 구독 목록",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2289,9 +2289,9 @@
         "8473248d8a8da5144b2c8187d0a65899/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "수령하기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2311,9 +2311,9 @@
         "b9b9cd5a3bec50541bdfa9bc6ebd676a/Description"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미션 내용",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2333,9 +2333,9 @@
         "b9b9cd5a3bec50541bdfa9bc6ebd676a/ItemName"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보상 내용",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2354,9 +2354,9 @@
         "92f16182d485db44199113e18f23179d/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "회복 횟수\n",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2377,9 +2377,9 @@
         "92f16182d485db44199113e18f23179d/UseGemCountLabel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "10개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2400,9 +2400,9 @@
         "92f16182d485db44199113e18f23179d/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "도전 횟수 회복",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2421,9 +2421,9 @@
         "92f16182d485db44199113e18f23179d/UseGemText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "소비 스타 젬 수",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2442,9 +2442,9 @@
         "92f16182d485db44199113e18f23179d/Message"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "도전 횟수를 회복하시겠습니까?\n스타 젬을 소비하여 하루 3회까지 회복할 수 있습니다.\n오늘 회복 가능 횟수 3/3",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2468,9 +2468,9 @@
         "94d5c5b5338b44180a7c73b90d153ba2/paymentContinue"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "앞으로도 DMM GAMES를 즐겨 주세요.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2490,9 +2490,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게임 화면으로 돌아가기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2511,9 +2511,9 @@
         "94d5c5b5338b44180a7c73b90d153ba2/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "구매해 주셔서 감사합니다",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2532,9 +2532,9 @@
         "a2c964851cae44c9ab9f539f3a6a0c7d/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM 포인트 충전 완료 후\n'계속하기' 버튼을 눌러 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2555,9 +2555,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/CautionText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※SP 회복약으로 회복할 수 있는 횟수에는 제한이 없습니다.\n※9999를 초과한 SP는 소멸됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2580,9 +2580,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "스타 젬을 사용해 SP 회복",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2601,9 +2601,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사용 개수",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2622,9 +2622,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/DescriptionText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보유 SP가 500 이하일 때 스타 젬이나 SP 회복약을 소비하여\nSP를 500 회복할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2647,9 +2647,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/Title"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "보유",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2668,9 +2668,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "회복 횟수 3/3",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2691,9 +2691,9 @@
         "ab765184e92325a4a95a6384bfcb3c73/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "SP 회복약을 사용해 SP 회복",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2712,9 +2712,9 @@
         "b774edffa7d48804299bd9b2ec25df2b/CoinLabelAndSuffix"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오토기 코인                  개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2733,9 +2733,9 @@
         "b774edffa7d48804299bd9b2ec25df2b/GemLabelAndSuffix"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "스타 젬                     개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2754,9 +2754,9 @@
         "b85acda0fe36244da81f8c79e860d7c7/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "결제 수단 선택",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2776,9 +2776,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "초기화",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2798,9 +2798,9 @@
         "level2/ScaleText"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "1배",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2823,8 +2823,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2849,8 +2849,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2871,8 +2871,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2897,8 +2897,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2922,9 +2922,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "ID 내림차순",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2945,8 +2945,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2971,8 +2971,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2993,8 +2993,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3015,8 +3015,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3037,8 +3037,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3059,8 +3059,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3083,8 +3083,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3105,8 +3105,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3127,8 +3127,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3148,9 +3148,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "대사",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3170,9 +3170,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "타이틀로",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3193,8 +3193,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3216,9 +3216,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "닫기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3239,8 +3239,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3263,8 +3263,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3285,8 +3285,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3307,8 +3307,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3337,9 +3337,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 9,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "무기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3365,9 +3365,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "액세서리",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3393,9 +3393,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "스킬",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3421,9 +3421,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아이템",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3449,9 +3449,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "음식",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3477,9 +3477,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "재료",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3505,9 +3505,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "레시피",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3533,9 +3533,9 @@
         "level2/CategoryDropdown"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "훈장",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3556,8 +3556,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3580,8 +3580,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3604,8 +3604,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3626,8 +3626,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3647,9 +3647,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "검색",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3669,9 +3669,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "모두 개방",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3692,8 +3692,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3714,8 +3714,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3737,9 +3737,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "편집하기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3760,8 +3760,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3785,9 +3785,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "새로 만들기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3808,8 +3808,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3831,9 +3831,9 @@
         "level2/TitleText"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "콘텐츠 개방",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3853,9 +3853,9 @@
         "level2/MonsterPossessionTitle"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "캐릭터 보유 수",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3876,8 +3876,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3900,8 +3900,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3922,8 +3922,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3946,8 +3946,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3968,8 +3968,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3992,8 +3992,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4013,9 +4013,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "추가하기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4036,8 +4036,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4058,8 +4058,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4080,8 +4080,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4102,8 +4102,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4124,8 +4124,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4146,8 +4146,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4169,9 +4169,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "개방",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4192,8 +4192,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4215,9 +4215,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "갱신",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4238,8 +4238,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4260,8 +4260,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4281,9 +4281,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "기타",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4304,8 +4304,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4326,8 +4326,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4347,9 +4347,9 @@
         "level2/Facial"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "표정",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4370,8 +4370,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4392,8 +4392,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4416,8 +4416,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4438,8 +4438,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4460,8 +4460,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4482,8 +4482,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4503,9 +4503,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "튜토리얼\n스킵",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4528,8 +4528,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4550,8 +4550,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4572,8 +4572,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4593,9 +4593,9 @@
         "level2/Text"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "저장",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4617,8 +4617,8 @@
       ],
       "entity_ref_count": 3,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4639,8 +4639,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4663,8 +4663,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4689,8 +4689,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4711,8 +4711,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4733,8 +4733,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4755,8 +4755,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4777,8 +4777,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4798,9 +4798,9 @@
         "level2/SpiritPossessionTitle"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정령 보유 수",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4821,8 +4821,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4843,8 +4843,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4864,9 +4864,9 @@
         "level2/TitleText"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "크기 변경",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4887,8 +4887,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4911,8 +4911,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4933,8 +4933,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4955,8 +4955,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4981,8 +4981,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5003,8 +5003,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5025,8 +5025,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5051,8 +5051,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5073,8 +5073,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5095,8 +5095,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5117,8 +5117,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5139,8 +5139,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5161,8 +5161,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5185,8 +5185,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5207,8 +5207,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5229,8 +5229,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5250,9 +5250,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "배경",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5272,9 +5272,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "폰트 크기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5295,8 +5295,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5318,9 +5318,9 @@
         "level2/Label"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "고유 훈장만",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5340,9 +5340,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이름",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5363,8 +5363,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5385,8 +5385,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5406,9 +5406,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "UI 숨기기",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5429,8 +5429,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5453,8 +5453,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5477,8 +5477,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5499,8 +5499,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5520,9 +5520,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "검색...",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5543,8 +5543,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5565,8 +5565,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5591,8 +5591,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5613,8 +5613,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5635,8 +5635,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5657,8 +5657,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5680,9 +5680,9 @@
         "level2/Placeholder"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "플레이어 ID...",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5703,8 +5703,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5725,8 +5725,8 @@
       ],
       "entity_ref_count": 2,
       "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "publication": "hold",
+      "review_status": "hold_non_ui",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5746,9 +5746,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "공지사항",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5767,9 +5767,9 @@
         "d1b8c748dc849284fa8f08328b78b7b7/PossessionText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "무제한",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5788,9 +5788,9 @@
         "d1b8c748dc849284fa8f08328b78b7b7/Name"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "액세서리",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5809,9 +5809,9 @@
         "d2aca0231a1e14e9692e71289a394758/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게임으로 돌아가기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5830,9 +5830,9 @@
         "d2aca0231a1e14e9692e71289a394758/MaintenanceMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "현재 점검 중입니다.\n종료될 때까지 잠시 기다려 주세요.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5853,9 +5853,9 @@
         "d2aca0231a1e14e9692e71289a394758/MaintenanceLinkMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자세한 내용은 <color=#0C7FF2>점검·오류 안내</color>를\n확인해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5879,9 +5879,9 @@
         "ee1bea5a06aaed6428682c094e9dc1da/TitleLabel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오토기 다이스 교환",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5900,9 +5900,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/payment"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "다음 결제일은 yyyy/mm/dd입니다.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5921,9 +5921,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/paymentCancel (1)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "<color=#0C7FF2>정기 구독 목록</color>에서 진행하실 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5945,9 +5945,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/payment (1)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "선택한 결제 수단으로 자동 갱신 결제가 진행됩니다.",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5966,9 +5966,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/paymentCancel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정기 구매의 결제 수단 변경 및 해지는",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5987,9 +5987,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/SendMail"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM 계정의 이메일 주소로\n메일을 발송했습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6010,9 +6010,9 @@
         "fa14867d263c94ac9946943f2c33dd1a/ContentsMessage"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "계약해 주셔서 감사합니다",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6031,9 +6031,9 @@
         "fd3a8de725eec13448aa18be13bfa067/LabelAndSuffix"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유료 오토기 다이스                      개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6052,9 +6052,9 @@
         "fd3a8de725eec13448aa18be13bfa067/LabelAndSuffix"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "합계 오토기 다이스                      개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6073,9 +6073,9 @@
         "fd3a8de725eec13448aa18be13bfa067/Description"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "・오토기 다이스는 '이상한 나라의 다이스'에서 사용할 수 있습니다.\r\n・오토기 다이스는 1회 사용할 때마다 1개 소비됩니다.\r\n・오토기 다이스는 다음 이후 개최되는 '이상한 나라의 다이스'에서도 사용할 수 있습니다.\r\n・오토기 다이스는 환불할 수 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6098,9 +6098,9 @@
         "fd3a8de725eec13448aa18be13bfa067/TitleLabel"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "주의 사항",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6119,9 +6119,9 @@
         "fd3a8de725eec13448aa18be13bfa067/LabelAndSuffix"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "무료 오토기 다이스                      개",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6142,9 +6142,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이용약관",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6163,9 +6163,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게스트 로그인 시에는\n이 기능을 이용하실 수 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6186,9 +6186,9 @@
         "level1/Description"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "●데이터 연동 안내\n・점검 중에는 데이터 연동 관련 조작을 할 수 없습니다.\n・점검 직전에 데이터 연동을 진행하면 게임 데이터가 손상될 수 있으므로 주의해 주세요.\n・데이터 연동을 진행하면 현재 이 기기에서 플레이 중인 데이터는 연동 원본 데이터로 덮어쓰기되어 플레이할 수 없게 됩니다.\n・서로 다른 플랫폼 간에 데이터 연동을 한 경우, 연동 원본에서 보유하고 있던 오토기 코인은 연동 대상에서 사용할 수 없습니다.\n\n●연동 비밀번호 안내\n・연동 비밀번호는 발급 후 24시간 동안 유효합니다.\n・연동 비밀번호를 제3자에게 알려주거나 공개하는 일은 절대 하지 마세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6211,9 +6211,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM GAMES 스토어",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6232,9 +6232,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이 게임 데이터와 연동하시겠습니까?",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6253,9 +6253,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "커뮤니티",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6274,9 +6274,9 @@
         "level1/ConfirmTitleText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이 게임을 플레이하려면\n이용약관에 동의해 주셔야 합니다.\n\n이용약관을 확인하신 후\n'동의하고 게임 시작'을 선택해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6297,9 +6297,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유저 ID :",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6318,9 +6318,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마이 게임",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6339,9 +6339,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "데이터 연동",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6360,9 +6360,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게스트 플레이에서는 기기 변경이나 통신사 변경 시\n데이터를 이어받을 수 없습니다.\n또한 게임 내 일부 기능을 이용할 수 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6383,9 +6383,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "정상적으로 로그인할 수\n없었습니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6406,9 +6406,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "앱 업데이트",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6427,9 +6427,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "개인정보처리방침",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6448,9 +6448,9 @@
         "level1/Title"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "볼륨",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6469,9 +6469,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "연동 비밀번호",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6490,9 +6490,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "데이터 연동을 진행하시겠습니까?",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6511,9 +6511,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "DMM GAMES ID로 로그인",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6532,9 +6532,9 @@
         "level1/Description"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※서로 다른 플랫폼 간에 데이터 연동을 한 경우, 연동 원본에서 보유하고 있던\n오토기 코인은 이관 대상에서 사용할 수 없습니다.\n※현재 이 기기에서 플레이 중인 데이터는 연동 원본 데이터로 덮어쓰기되어 플레이할 수 없게 됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6555,9 +6555,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "데이터 연동 안내",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6576,9 +6576,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※로그인 화면이 표시됩니다",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6597,9 +6597,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유저명 :",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6618,9 +6618,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "플레이어 랭크 :",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6639,9 +6639,9 @@
         "level1/CautionText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이 게임은 음성이 재생됩니다. 볼륨에 주의해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6660,9 +6660,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유저 ID와 연동 비밀번호를 입력해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6681,9 +6681,9 @@
         "level1/WarningText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "※데이터가 소실된 경우 복구할 수 없으니 주의해 주세요",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6702,9 +6702,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "문의하기",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6723,9 +6723,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "연동 데이터 확인",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6744,9 +6744,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "데이터 연동을 진행하면 게스트 플레이 데이터는 삭제되고\nDMM 계정에 저장된 플레이 데이터로 덮어쓰기됩니다.",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6767,9 +6767,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "메뉴\n",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6790,9 +6790,9 @@
         "level1/Text"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "메뉴",
+      "publication": "publish",
+      "review_status": "reused_verified",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6811,9 +6811,9 @@
         "level1/MessageText"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "게스트 로그인",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6832,9 +6832,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "설정 화면",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6853,9 +6853,9 @@
         "level1/Text (Legacy)"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "포인트 충전/잔액",
+      "publication": "publish",
+      "review_status": "phase1_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

@@ -56,8 +56,9 @@ def write_json(path: Path, obj: Any, *, compact: bool = False) -> Tuple[str, int
 
 def check_zero_game_assets(repo: Path) -> None:
     violations: List[str] = []
+    skip_dirs = {".git", "bin", "obj", "__pycache__"}
     for p in repo.rglob("*"):
-        if ".git" in p.parts:
+        if any(part in skip_dirs for part in p.parts):
             continue
         if p.is_file() and p.suffix.lower() in FORBIDDEN_EXTENSIONS:
             violations.append(str(p.relative_to(repo)))
