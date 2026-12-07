@@ -150,40 +150,51 @@ namespace OtogiMod
             {
                 string jp = kv.Key;
                 string ko = kv.Value;
-                if (!jp.Contains("{0")) continue;
+                if (!jp.Contains("{0}")) continue;
                 if (jp.Length < 4 || jp.Length > 260) continue;
 
                 var matches = PlaceholderRx.Matches(jp);
                 if (matches.Count == 0 || matches.Count > 4) continue;
 
+                // Skip complex format specifiers like {0:MM月dd日} to avoid overly broad regexes
+                bool hasComplexSpec = false;
+                foreach (Match m in matches)
+                {
+                    if (m.Value.Contains(':')) { hasComplexSpec = true; break; }
+                }
+                if (hasComplexSpec) continue;
+
                 try
                 {
-                    // Build regex from string.Format template: e.g. "{0}個消費して..." -> "^(.+?)個消費して...$"
                     var sb = new StringBuilder("^");
+                    var literalParts = new StringBuilder();
                     int lastIdx = 0;
                     var groupOrder = new List<int>();
                     foreach (Match m in matches)
                     {
-                        sb.Append(Regex.Escape(jp.Substring(lastIdx, m.Index - lastIdx)));
+                        string lit = jp.Substring(lastIdx, m.Index - lastIdx);
+                        literalParts.Append(lit);
+                        sb.Append(Regex.Escape(lit));
                         int argIdx = int.Parse(m.Groups[1].Value);
                         groupOrder.Add(argIdx);
                         sb.Append("([^\r\n]{1,64}?)");
                         lastIdx = m.Index + m.Length;
                     }
-                    sb.Append(Regex.Escape(jp.Substring(lastIdx)));
+                    string tail = jp.Substring(lastIdx);
+                    literalParts.Append(tail);
+                    sb.Append(Regex.Escape(tail));
                     sb.Append("$");
 
-                    // Only accept templates with enough literal anchor characters so we never over-match
-                    int literalLen = jp.Length - matches.Count * 3;
-                    if (literalLen < 3) continue;
+                    string outsideLiterals = literalParts.ToString();
+                    // Require meaningful Japanese literal anchors outside placeholders so regex can NEVER match arbitrary ASCII/numbers
+                    if (outsideLiterals.Trim().Length < 2 || !ContainsJapanese(outsideLiterals))
+                        continue;
 
-                    // Rewrite ko format placeholders to sequential capture groups if needed
-                    string rewrittenKo = ko;
                     var rx = new Regex(sb.ToString(), RegexOptions.Compiled | RegexOptions.Singleline);
                     list.Add(new CompiledTemplate
                     {
                         Pattern = rx,
-                        KoFormat = rewrittenKo,
+                        KoFormat = ko,
                         ArgCount = groupOrder.Count
                     });
                 }
@@ -193,7 +204,6 @@ namespace OtogiMod
                 }
             }
 
-            // Longer templates first for higher specificity
             list.Sort((a, b) => b.KoFormat.Length.CompareTo(a.KoFormat.Length));
             return list;
         }
@@ -354,8 +364,8 @@ namespace OtogiMod
                     }
                 }
 
-                // Dynamic string.Format template match (for runtime formatted code literals)
-                if (Config.EnableUiTranslation && _formatTemplates.Count > 0 && norm.Length <= 260)
+                // Dynamic string.Format template match (only when input actually contains Japanese)
+                if (Config.EnableUiTranslation && _formatTemplates.Count > 0 && norm.Length <= 260 && ContainsJapanese(norm))
                 {
                     for (int i = 0; i < _formatTemplates.Count; i++)
                     {
