@@ -1,1 +1,97 @@
-[]
+[
+  {
+    "id": "loading_asset_ver",
+    "source_regex": "^アセットバージョン確認\\s*([0-9.]+)%$",
+    "ko_format": "에셋 버전 확인 {0}%"
+  },
+  {
+    "id": "loading_download_progress",
+    "source_regex": "^ダウンロード[\\s　]+([0-9.]+)%\\s*\\((.+)\\)$",
+    "ko_format": "다운로드 {0}% ({1})"
+  },
+  {
+    "id": "item_qty_x",
+    "source_regex": "^(.+?)[\\s　]*[x×]([0-9,]+)$",
+    "ko_format": "{0} x{1}"
+  },
+  {
+    "id": "count_mai",
+    "source_regex": "^([0-9,]+)[\\s　]*枚$",
+    "ko_format": "{0}장"
+  },
+  {
+    "id": "count_ko",
+    "source_regex": "^([0-9,]+)[\\s　]*個$",
+    "ko_format": "{0}개"
+  },
+  {
+    "id": "count_kai",
+    "source_regex": "^([0-9,]+)[\\s　]*回$",
+    "ko_format": "{0}회"
+  },
+  {
+    "id": "count_tai",
+    "source_regex": "^([0-9,]+)[\\s　]*体$",
+    "ko_format": "{0}체"
+  },
+  {
+    "id": "count_hon",
+    "source_regex": "^([0-9,]+)[\\s　]*本$",
+    "ko_format": "{0}개"
+  },
+  {
+    "id": "count_pt",
+    "source_regex": "^([0-9,]+)[\\s　]*pt$",
+    "ko_format": "{0}pt"
+  },
+  {
+    "id": "player_rank_achieved",
+    "source_regex": "^プレイヤーランク([0-9,]+)達成$",
+    "ko_format": "플레이어 랭크 {0} 달성"
+  },
+  {
+    "id": "clear_quest_quote",
+    "source_regex": "^「(.+?)」をクリア$",
+    "ko_format": "「{0}」 클리어"
+  },
+  {
+    "id": "unlock_exchange_quote",
+    "source_regex": "^「(.+?)」にて交換で解放$",
+    "ko_format": "「{0}」에서 교환하여 해방"
+  },
+  {
+    "id": "date_until",
+    "source_regex": "^([0-9]{4}/[0-9]{1,2}/[0-9]{1,2})[\\s　]+([0-9]{1,2}:[0-9]{2})まで$",
+    "ko_format": "{0} {1}까지"
+  },
+  {
+    "id": "remaining_days",
+    "source_regex": "^残り[:：]?[\\s　]*([0-9]+)日$",
+    "ko_format": "남은 기간: {0}일"
+  },
+  {
+    "id": "remaining_hours",
+    "source_regex": "^残り[:：]?[\\s　]*([0-9]+)時間$",
+    "ko_format": "남은 시간: {0}시간"
+  },
+  {
+    "id": "remaining_minutes",
+    "source_regex": "^残り[:：]?[\\s　]*([0-9]+)分$",
+    "ko_format": "남은 시간: {0}분"
+  },
+  {
+    "id": "party_size_ratio",
+    "source_regex": "^参加人数[:：]\\s*([0-9]+)/([0-9]+)$",
+    "ko_format": "참가 인원: {0}/{1}"
+  },
+  {
+    "id": "clear_within_turns",
+    "source_regex": "^([0-9]+)ターン以内にクリアする$",
+    "ko_format": "{0}턴 이내에 클리어한다"
+  },
+  {
+    "id": "episode_num_title",
+    "source_regex": "^([0-9]+)話[\\s　]+(.+)$",
+    "ko_format": "{0}화 {1}"
+  }
+]

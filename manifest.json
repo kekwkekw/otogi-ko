@@ -2,13 +2,13 @@
   "schema": 1,
   "game": "otogi-frontier-r",
   "package": "jp.co.dmm.dmmgames.kms",
-  "generated_at": "2026-12-07T07:36:02Z",
-  "authoring_manifest_sha256": "7e4550bf0af61b97bd84c4fafe65b9c9dbef225d95c74cf3d738f34cc87783f8",
+  "generated_at": "2026-12-07T11:56:28Z",
+  "authoring_manifest_sha256": "34c857804d02fcbd8350cf602f5d1032e08aca091f18323b87fdafa2a57e86b8",
   "stats": {
-    "ui_extracted": 1678,
-    "ui_entries": 1459,
+    "ui_extracted": 2998,
+    "ui_entries": 2625,
     "ui_scoped_entries": 0,
-    "ui_templates_patterns": 0,
+    "ui_templates_patterns": 19,
     "names_entries": 0,
     "master_extracted": 116075,
     "master_translatable": 114517,
@@ -20,8 +20,8 @@
   "core": {
     "ui": {
       "path": "translations/ko/ui.json",
-      "sha256": "097bbd9b4cc4dd1233aded474d1d423245db217106a5e3eca0780d5c69aff3fd",
-      "bytes": 155258
+      "sha256": "de48a69f54f6561be1f0fbe8af445b2bfc4b20183fe24ab3fa5fcbc1cf579c58",
+      "bytes": 347514
     },
     "ui_scoped": {
       "path": "translations/ko/ui_scoped.json",
@@ -30,8 +30,8 @@
     },
     "ui_templates": {
       "path": "translations/ko/ui_templates.json",
-      "sha256": "7285f3af40a3c20587862041f1ff083721b4b464175e7fd5a8b9d3097f09dcc1",
-      "bytes": 58
+      "sha256": "4b5096a511dad4281d84ab857eeb31ecf3c59115a4565761062d8fa174e9be1d",
+      "bytes": 2767
     },
     "names": {
       "path": "translations/ko/names.json",

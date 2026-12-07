@@ -151,7 +151,7 @@ namespace OtogiMod
         {
             try
             {
-                var allTexts = UnityEngine.Object.FindObjectsOfType<Text>(true);
+                var allTexts = UnityEngine.Object.FindObjectsOfType<Text>(false);
                 if (allTexts == null) return;
                 int updated = 0;
                 for (int i = 0; i < allTexts.Length; i++)

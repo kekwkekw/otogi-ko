@@ -19,6 +19,8 @@ namespace OtogiMod
         public bool EnableOnlineSync { get; set; } = true;
         public bool EnableUiTranslation { get; set; } = true;
         public bool EnableMasterTranslation { get; set; } = true;
+        public bool EnableScenarioTranslation { get; set; } = true;
+        public bool EnablePassiveScenarioCapture { get; set; } = true;
         public bool LogUntranslatedUi { get; set; } = true;
         public int MaxDebugLogs { get; set; } = 150;
     }
@@ -27,7 +29,6 @@ namespace OtogiMod
     {
         public Regex Pattern;
         public string KoFormat;
-        public int ArgCount;
     }
 
     public static class OtogiCdnStore
@@ -36,6 +37,7 @@ namespace OtogiMod
         public static OtogiConfig Config = new OtogiConfig();
         public static string ModDataDir { get; private set; }
         public static string CdnCacheDir { get; private set; }
+        public static string CapturedScenariosDir { get; private set; }
         public static string FontFilePath => Path.Combine(CdnCacheDir ?? "", "fonts", "NotoSansKR-Regular.ttf");
 
         private static readonly HttpClient Http = new HttpClient { Timeout = TimeSpan.FromSeconds(15) };
@@ -44,6 +46,7 @@ namespace OtogiMod
         private static Dictionary<string, string> _uiExact = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> _masterExact = new Dictionary<string, string>(StringComparer.Ordinal);
         private static Dictionary<string, string> _namesExact = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static Dictionary<string, string> _scenarioBySrcHash = new Dictionary<string, string>(StringComparer.Ordinal);
         private static List<CompiledTemplate> _formatTemplates = new List<CompiledTemplate>();
 
         private static readonly ConcurrentDictionary<string, byte> SeenUntranslated = new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
@@ -59,10 +62,12 @@ namespace OtogiMod
             Log = logger;
             ModDataDir = Path.Combine(MelonEnvironment.UserDataDirectory, "OtogiMod");
             CdnCacheDir = Path.Combine(ModDataDir, "cdn");
+            CapturedScenariosDir = Path.Combine(ModDataDir, "captured_scenarios");
             _untranslatedLogPath = Path.Combine(ModDataDir, "untranslated_ui.jsonl");
 
             Directory.CreateDirectory(ModDataDir);
             Directory.CreateDirectory(CdnCacheDir);
+            Directory.CreateDirectory(CapturedScenariosDir);
 
             LoadOrCreateConfig();
             LoadLocalDictionaries();
@@ -100,17 +105,21 @@ namespace OtogiMod
             var ui = LoadStringDict(Path.Combine(CdnCacheDir, "translations", "ko", "ui.json"));
             var master = LoadStringDict(Path.Combine(CdnCacheDir, "translations", "ko", "master.json"));
             var names = LoadStringDict(Path.Combine(CdnCacheDir, "translations", "ko", "names.json"));
-            var templates = CompileFormatTemplates(ui);
+            var explicitPatterns = LoadExplicitPatterns(Path.Combine(CdnCacheDir, "translations", "ko", "ui_templates.json"));
+            var autoTemplates = CompileFormatTemplates(ui);
+            explicitPatterns.AddRange(autoTemplates);
+            var scenarioHashes = LoadScenarioHashDict(Path.Combine(CdnCacheDir, "translations", "ko", "scenarios"));
 
             lock (DictLock)
             {
                 _uiExact = ui;
                 _masterExact = master;
                 _namesExact = names;
-                _formatTemplates = templates;
+                _formatTemplates = explicitPatterns;
+                _scenarioBySrcHash = scenarioHashes;
             }
 
-            Log?.Msg($"[OTOGI-CDN] Loaded local dictionaries: ui={ui.Count}, templates={templates.Count}, master={master.Count}, names={names.Count}");
+            Log?.Msg($"[OTOGI-CDN] Loaded dictionaries: ui={ui.Count}, templates={explicitPatterns.Count}, master={master.Count}, names={names.Count}, scenarios={scenarioHashes.Count}");
         }
 
         private static Dictionary<string, string> LoadStringDict(string path)
@@ -143,6 +152,67 @@ namespace OtogiMod
             return dict;
         }
 
+        private static List<CompiledTemplate> LoadExplicitPatterns(string path)
+        {
+            var list = new List<CompiledTemplate>();
+            if (!File.Exists(path)) return list;
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                if (!doc.RootElement.TryGetProperty("patterns", out var arr) || arr.ValueKind != JsonValueKind.Array)
+                    return list;
+                foreach (var el in arr.EnumerateArray())
+                {
+                    string rxStr = el.TryGetProperty("source_regex", out var r) ? r.GetString() : null;
+                    string koFmt = el.TryGetProperty("ko_format", out var k) ? k.GetString() : null;
+                    if (string.IsNullOrEmpty(rxStr) || string.IsNullOrEmpty(koFmt)) continue;
+                    try
+                    {
+                        list.Add(new CompiledTemplate
+                        {
+                            Pattern = new Regex(rxStr, RegexOptions.Compiled | RegexOptions.Singleline),
+                            KoFormat = koFmt
+                        });
+                    }
+                    catch { }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[OTOGI-CDN] Failed reading patterns {path}: {ex.Message}");
+            }
+            return list;
+        }
+
+        private static Dictionary<string, string> LoadScenarioHashDict(string scenariosRoot)
+        {
+            var dict = new Dictionary<string, string>(StringComparer.Ordinal);
+            if (!Directory.Exists(scenariosRoot)) return dict;
+            try
+            {
+                foreach (var file in Directory.GetFiles(scenariosRoot, "*.json", SearchOption.AllDirectories))
+                {
+                    try
+                    {
+                        using var doc = JsonDocument.Parse(File.ReadAllText(file, Encoding.UTF8));
+                        if (!doc.RootElement.TryGetProperty("lines", out var linesObj) || linesObj.ValueKind != JsonValueKind.Object)
+                            continue;
+                        foreach (var prop in linesObj.EnumerateObject())
+                        {
+                            var v = prop.Value;
+                            string sh = v.TryGetProperty("src_hash", out var shEl) ? shEl.GetString() : null;
+                            string ko = v.TryGetProperty("ko", out var koEl) ? koEl.GetString() : null;
+                            if (!string.IsNullOrEmpty(sh) && !string.IsNullOrEmpty(ko))
+                                dict[sh] = ko;
+                        }
+                    }
+                    catch { }
+                }
+            }
+            catch { }
+            return dict;
+        }
+
         private static List<CompiledTemplate> CompileFormatTemplates(Dictionary<string, string> uiDict)
         {
             var list = new List<CompiledTemplate>();
@@ -156,7 +226,6 @@ namespace OtogiMod
                 var matches = PlaceholderRx.Matches(jp);
                 if (matches.Count == 0 || matches.Count > 4) continue;
 
-                // Skip complex format specifiers like {0:MM月dd日} to avoid overly broad regexes
                 bool hasComplexSpec = false;
                 foreach (Match m in matches)
                 {
@@ -169,14 +238,11 @@ namespace OtogiMod
                     var sb = new StringBuilder("^");
                     var literalParts = new StringBuilder();
                     int lastIdx = 0;
-                    var groupOrder = new List<int>();
                     foreach (Match m in matches)
                     {
                         string lit = jp.Substring(lastIdx, m.Index - lastIdx);
                         literalParts.Append(lit);
                         sb.Append(Regex.Escape(lit));
-                        int argIdx = int.Parse(m.Groups[1].Value);
-                        groupOrder.Add(argIdx);
                         sb.Append("([^\r\n]{1,64}?)");
                         lastIdx = m.Index + m.Length;
                     }
@@ -186,7 +252,6 @@ namespace OtogiMod
                     sb.Append("$");
 
                     string outsideLiterals = literalParts.ToString();
-                    // Require meaningful Japanese literal anchors outside placeholders so regex can NEVER match arbitrary ASCII/numbers
                     if (outsideLiterals.Trim().Length < 2 || !ContainsJapanese(outsideLiterals))
                         continue;
 
@@ -194,14 +259,10 @@ namespace OtogiMod
                     list.Add(new CompiledTemplate
                     {
                         Pattern = rx,
-                        KoFormat = ko,
-                        ArgCount = groupOrder.Count
+                        KoFormat = ko
                     });
                 }
-                catch
-                {
-                    // Skip malformed regex templates safely
-                }
+                catch { }
             }
 
             list.Sort((a, b) => b.KoFormat.Length.CompareTo(a.KoFormat.Length));
@@ -223,7 +284,7 @@ namespace OtogiMod
 
                 if (root.TryGetProperty("core", out var coreObj) && coreObj.ValueKind == JsonValueKind.Object)
                 {
-                    foreach (string key in new[] { "ui", "ui_templates", "master", "names" })
+                    foreach (string key in new[] { "ui", "ui_templates", "master", "names", "scenario_index" })
                     {
                         if (coreObj.TryGetProperty(key, out var item))
                         {
@@ -231,6 +292,25 @@ namespace OtogiMod
                                 anyChanged = true;
                         }
                     }
+                }
+
+                // Sync individual scenario files listed in scenario_index.json if present
+                string scIdxPath = Path.Combine(CdnCacheDir, "translations", "ko", "scenario_index.json");
+                if (File.Exists(scIdxPath))
+                {
+                    try
+                    {
+                        using var scDoc = JsonDocument.Parse(File.ReadAllText(scIdxPath, Encoding.UTF8));
+                        if (scDoc.RootElement.ValueKind == JsonValueKind.Object)
+                        {
+                            foreach (var prop in scDoc.RootElement.EnumerateObject())
+                            {
+                                if (await EnsureCdnFileAsync(baseUrl, prop.Value).ConfigureAwait(false))
+                                    anyChanged = true;
+                            }
+                        }
+                    }
+                    catch { }
                 }
 
                 if (root.TryGetProperty("font", out var fontObj) && fontObj.ValueKind == JsonValueKind.Object)
@@ -304,6 +384,13 @@ namespace OtogiMod
             return Convert.ToHexString(sha.ComputeHash(bytes)).ToLowerInvariant();
         }
 
+        public static string Sha256Short16(string text)
+        {
+            using var sha = SHA256.Create();
+            byte[] hash = sha.ComputeHash(Encoding.UTF8.GetBytes(text ?? ""));
+            return Convert.ToHexString(hash).ToLowerInvariant().Substring(0, 16);
+        }
+
         public static bool ContainsHangul(string s)
         {
             if (string.IsNullOrEmpty(s)) return false;
@@ -328,6 +415,39 @@ namespace OtogiMod
             return false;
         }
 
+        public static bool TryTranslateScenarioLine(string rawLine, out string koLine)
+        {
+            koLine = null;
+            if (!Config.EnableScenarioTranslation || string.IsNullOrEmpty(rawLine)) return false;
+            string norm = rawLine.Replace("\r\n", "\n");
+            string h16 = Sha256Short16(norm);
+            lock (DictLock)
+            {
+                if (_scenarioBySrcHash.TryGetValue(h16, out koLine))
+                    return true;
+                if (_uiExact.TryGetValue(norm, out koLine))
+                    return true;
+            }
+            return false;
+        }
+
+        public static bool TryTranslateName(string rawName, out string koName)
+        {
+            koName = null;
+            if (string.IsNullOrEmpty(rawName)) return false;
+            string norm = rawName.Trim();
+            lock (DictLock)
+            {
+                if (_namesExact.TryGetValue(norm, out koName))
+                    return true;
+                if (_uiExact.TryGetValue(norm, out koName))
+                    return true;
+                if (_masterExact.TryGetValue(norm, out koName))
+                    return true;
+            }
+            return false;
+        }
+
         public static bool TryTranslate(string raw, out string translated)
         {
             translated = null;
@@ -346,7 +466,6 @@ namespace OtogiMod
                         return true;
                 }
 
-                // Trimmed lookup preserving outer whitespace
                 string trimmed = norm.Trim();
                 if (trimmed.Length > 0 && trimmed.Length != norm.Length)
                 {
@@ -364,7 +483,6 @@ namespace OtogiMod
                     }
                 }
 
-                // Dynamic string.Format template match (only when input actually contains Japanese)
                 if (Config.EnableUiTranslation && _formatTemplates.Count > 0 && norm.Length <= 260 && ContainsJapanese(norm))
                 {
                     for (int i = 0; i < _formatTemplates.Count; i++)
@@ -377,8 +495,8 @@ namespace OtogiMod
                             for (int g = 1; g < m.Groups.Count; g++)
                             {
                                 string cap = m.Groups[g].Value;
-                                // Also translate captured inner token if known (e.g. item/chara name)
-                                if (_uiExact.TryGetValue(cap, out var capKo) || _namesExact.TryGetValue(cap, out capKo) || _masterExact.TryGetValue(cap, out capKo))
+                                string capTrim = cap.Trim();
+                                if (_uiExact.TryGetValue(capTrim, out var capKo) || _namesExact.TryGetValue(capTrim, out capKo) || _masterExact.TryGetValue(capTrim, out capKo))
                                     cap = capKo;
                                 res = res.Replace("{" + (g - 1) + "}", cap);
                             }
@@ -392,10 +510,38 @@ namespace OtogiMod
             return false;
         }
 
+        public static void SaveCapturedScenarioJson(string kind, string id, string rawJson)
+        {
+            if (!Config.EnablePassiveScenarioCapture || string.IsNullOrEmpty(rawJson)) return;
+            try
+            {
+                string safeId = Regex.Replace(id ?? "unknown", @"[^a-zA-Z0-9_-]", "_");
+                string dir = Path.Combine(CapturedScenariosDir, kind);
+                Directory.CreateDirectory(dir);
+                string outPath = Path.Combine(dir, $"{safeId}.json");
+                if (!File.Exists(outPath))
+                {
+                    File.WriteAllText(outPath, rawJson, Encoding.UTF8);
+                    Log?.Msg($"[OTOGI-CAPTURE] Saved {kind}/{safeId}.json ({rawJson.Length} chars)");
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[OTOGI-CAPTURE] Failed saving {kind}/{id}: {ex.Message}");
+            }
+        }
+
         public static void RecordUntranslated(string text, string objectPath)
         {
             if (!Config.LogUntranslatedUi || string.IsNullOrEmpty(text)) return;
             if (!ContainsJapanese(text)) return;
+            // Suppress 1-by-1 typewriter substrings from dialogue text boxes
+            if (!string.IsNullOrEmpty(objectPath) &&
+                (objectPath.Contains("CharacterText") || objectPath.Contains("MessageText") && objectPath.Contains("Still")))
+            {
+                return;
+            }
+
             string norm = text.Replace("\r\n", "\n");
             if (!SeenUntranslated.TryAdd(norm, 1)) return;
 
@@ -412,10 +558,7 @@ namespace OtogiMod
                     File.AppendAllText(_untranslatedLogPath, line + "\n", Encoding.UTF8);
                 }
             }
-            catch
-            {
-                // Non-critical diagnostic log
-            }
+            catch { }
         }
     }
 }

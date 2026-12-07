@@ -1,0 +1,4920 @@
+{
+  "schema": 1,
+  "source_asset": "Assets/scene/helper",
+  "entry_count": 206,
+  "meta": {
+    "source": "helper-list / helper-list-r"
+  },
+  "entries": [
+    {
+      "entry_id": "ed3ed7e110eb884bc1ae18789d14e7a126d9bf3138539699b336da9a285f7c96",
+      "source_jp": "オトギフロンティアとは",
+      "source_sha256": "603158c32182f787ee7ce95fba0fd7ece7fe87681f172900acf29ab28976af4b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0",
+        "scene/helper:helper-list-r#cat_0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기 프론티어란",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8386f030271ae2f689802670d44c39cf52afb42271011539365899ce21bde35",
+      "source_jp": "舞台はオトギノクニ",
+      "source_sha256": "812a1e8d08f8188e707415bc2ebeaab14c95ec3e850c7e27a381713f844148ff",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_title",
+        "scene/helper:helper-list-r#cat_0_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "무대는 오토기노쿠니",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f4622ea549bd44a41cb4217af3cd9834534a71ffd2d362390eb3ee6f57deaed3",
+      "source_jp": "名称は『オトギノクニ』\nおとぎの世界が具現化されている世界。\n異次元に存在する別世界だが、現代世界ともリンクしている。\n\n",
+      "source_sha256": "2e1be962ea6309e421cac6cbaacac1736c34a5b814c1177e265b8f75fad2f695",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c1",
+        "scene/helper:helper-list-r#cat_0_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "명칭은 『오토기노쿠니』\n동화 속 세계가 구현된 세계입니다.\n이차원에 존재하는 다른 세계이지만, 현대 세계와도 연결되어 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8eba656239f6d32fb876f6a1c6a541f933ed361fda912e28ef837cf6d264f7f2",
+      "source_jp": "世界は現代世界の人々の想像力によって構成されている。\n人々の想像力によって生まれるエネルギーが『オトギノクニ』へ転送される。\n\nこのエネルギーを【エルマイト】と呼ぶ。\n世界に充填されたエルマイトが大地や気候に反映されている。\n\n",
+      "source_sha256": "e197a2d643d69891e5406515c90e4259ea757fbc52abdcac9c7f1320c41d2e40",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c2",
+        "scene/helper:helper-list-r#cat_0_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "세계는 현대 세계 사람들의 상상력으로 구성되어 있습니다.\n사람들의 상상력으로 태어나는 에너지가 『오토기노쿠니』로 전송됩니다.\n\n이 에너지를 【엘마이트】라고 부릅니다.\n세계에 충전된 엘마이트가 대지와 기후에 반영되어 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dfabb6443e498a1cdd4c2c009aa61e74c22e9fb80de373f8113270c835e6d0a1",
+      "source_jp": "降り注ぐ太陽の光や、豊かな土地、適度な雨など。\nこれによって世界にある人物もふくめた動植物が潤っていく仕組みになっている。\n\n現代世界において時代が移り変わっていったことで、想像力を生み出す環境に\n変化が生まれていた。\n\n",
+      "source_sha256": "c63850e9912e53da1ce5c5c67a58e25d036dd03eface69d7dccbfc99d91a21f1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c3",
+        "scene/helper:helper-list-r#cat_0_t0_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "내리쬐는 태양빛과 비옥한 대지, 적당한 비 등.\n이를 통해 세계의 인물을 포함한 동식물이 풍요로워지는 구조로 되어 있습니다.\n\n하지만 현대 세계에서 시대가 변해감에 따라, 상상력을 만들어 내는 환경에\n변화가 생겨났습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b11949ca36f47e1d7ae28cd391ba9ae5e385892e06bb13fb4f368c5725bf3ee1",
+      "source_jp": "環境変化で子供を中心に想像力が損なわれてしまい、生み出されるエルマイトの\n絶対量が著しく減少してしまっている。\nそのため土地は痩せ、川や湖は干上がってしまい、植物に影響が出ている。\n食物連鎖のとおりに動物にも影響が出始めている。\n\n",
+      "source_sha256": "0bc71c262596e3cefc2b51d74c6cf4862ccb5971877e37b842577efdcd9fb2a3",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c4",
+        "scene/helper:helper-list-r#cat_0_t0_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "환경 변화로 아이들을 중심으로 상상력이 메말라 버려, 생성되는 엘마이트의\n절대량이 현저히 감소해 버렸습니다.\n그로 인해 땅은 메마르고 강과 호수는 말라붙어 식물에 영향이 나타나고 있습니다.\n먹이사슬을 따라 동물에게도 영향이 나타나기 시작했습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3709ed8269ee5e1ebb81daad17a33123ab872d4237823705d7054d1424d23483",
+      "source_jp": "送られる想像力は、かつてはポジティブなものもネガティブなものもバランスが取れていたがネガティブな悪意ある妄想（ディマイト）が多く含まれるようになり、バランスが崩れてしまっている。\nこれにより魔物の量や強さが増幅されている。\n\n",
+      "source_sha256": "23e7f14f5971134d59d6f1415749b12ccd23af267ffd0378d8e0afc9c32b1bc7",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c5",
+        "scene/helper:helper-list-r#cat_0_t0_c5"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전송되는 상상력은 예전에는 긍정적인 것과 부정적인 것이 균형을 이루고 있었으나, 부정적이고 악의에 찬 망상(디마이트)이 많이 포함되면서 균형이 무너져 버렸습니다.\n이로 인해 마물의 수와 강함이 증폭되고 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "87a5ac7b64b4fe58546a1203124afcf605e3583ec0f98ef422cd1798a5277603",
+      "source_jp": "世界の変化に翻弄されながら、主人公を中心におとぎ話のキャラクターと共に\n世界の異変に立ち向かっていく物語、それが「オトギフロンティア」",
+      "source_sha256": "63cdc6da16810f41315f04b3e56f8ff957492cb89cbbcf6cf3c088977e83a5f8",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t0_c6",
+        "scene/helper:helper-list-r#cat_0_t0_c6"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "세계의 변화에 휩쓸리면서도 주인공을 중심으로 동화 속 캐릭터들과 함께\n세계의 이변에 맞서 나가는 이야기, 그것이 바로 「오토기 프론티어」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79c168b8613c231926d73d82eb98a5427c2f79a5caeb8f859247993d3d3c4532",
+      "source_jp": "プロローグ",
+      "source_sha256": "6bd711a0c587f0c078d13f61396e0634340adf4afbcabad0ac20aea8f2b2a191",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t1_title",
+        "scene/helper:helper-list-r#cat_0_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "프롤로그",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c4f21914ee93fbf04be41d7064449370467fcd5aae784a35d30b8ac2f282829",
+      "source_jp": "なんの変哲もない主人公が、ある少女を興味本位で追いかけてしまったところで「オトギノクニ」に迷い込んでしまう。オトギノクニとは、「シンデレラ」や「赤ずきん」などみなさんが知っている童話や絵本の世界のこと。\n\n",
+      "source_sha256": "8aa3ef84e893edae5ab6e2579f04d4580f2f6c61badda3460f47195008229a4e",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t1_c0",
+        "scene/helper:helper-list-r#cat_0_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "평범하기 그지없는 주인공이 호기심에 어느 소녀를 뒤쫓았다가 「오토기노쿠니」로 잘못 들어서게 됩니다. 오토기노쿠니란 「신데렐라」나 「빨간 모자」 등 여러분이 잘 아는 동화와 그림책의 세계를 말합니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "93151addbfaa94aa457478f15eab82c09461cc589e5f1cd0ecf376d21bbc92dd",
+      "source_jp": "主人公はひょんな事からオトギノクニに蔓延っている悪しき心を取り払うため、オトギの世界を救う冒険が始まるのである。",
+      "source_sha256": "9b921ceac328ef81a184d90694e17a04ede9acf5d456f2141d6547904ccc936f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t1_c1",
+        "scene/helper:helper-list-r#cat_0_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "주인공은 우연한 계기로 오토기노쿠니에 만연한 사악한 마음을 몰아내고, 동화의 세계를 구하기 위한 모험을 시작하게 됩니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d6b74781c6b0d9eb418291ca2f1d939872b5b9469f9daf2a48482e1e5f2fc21b",
+      "source_jp": "本から飛び出した美少女たちと冒険！",
+      "source_sha256": "432a90c8a1175344c4a30ae980beb8125d0254eac43d148b6b10927943a4e96f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t2_title",
+        "scene/helper:helper-list-r#cat_0_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "책에서 튀어나온 미소녀들과 모험!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8aef5a1197f8cfddefac7c096e4400e96287d33d1b9761bacef08235d536b829",
+      "source_jp": "本から飛び出した美少女たちと一緒に戦おう！\n６人のオトギキャラで１つのパーティーを結成し突き進む！\nスキルを駆使して、オトギの悪しき住人達の心を取り戻せ！\n\n",
+      "source_sha256": "8c9d2f6967e6cfc235a6d65b8e4573cccd4c1216a3beb91f2708e0cb4edbd4b6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t2_c0",
+        "scene/helper:helper-list-r#cat_0_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "책에서 튀어나온 미소녀들과 함께 싸우자!\n6명의 오토기 캐릭터로 1개의 파티를 결성하여 돌진!\n스킬을 구사해 오토기의 사악해진 주민들의 마음을 되찾아라!\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "６",
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e2fc43ea9da6e033529d8d0505759d38566f60ca34dacf332af436ad6ccd4b7",
+      "source_jp": "行き詰っても全然平気！強化や進化などの育成を駆使して女の子をパワーアップ！\n\n強化で強くなり！進化で見た目変化も上限解放も！\n\n",
+      "source_sha256": "efa5ac51ac75083cad6d8b707db835982b985e36c4ad843dbb6404ac6c79777c",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_0_t2_c1"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "막히더라도 전혀 걱정 끝! 강화와 진화 등 육성을 활용해 소녀들을 파워업!\n\n강화로 강해지고! 진화로 외형 변화와 상한 해방까지!\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0652fad228f93e8641844e759852d711bd226c784d23e2cb51492172340edd2b",
+      "source_jp": "初心者攻略術",
+      "source_sha256": "fa3bde17d283f8efa1637808697c1f8c71537d55a60b628a1a07e1cbf44bcffc",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1",
+        "scene/helper:helper-list-r#cat_1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "초보자 공략법",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "548ee1d511a49deef35ab983c6f664bc50c942037ac22faee97596fcdec440a8",
+      "source_jp": "基本プレイヤー情報",
+      "source_sha256": "e7b4aab8835f8f04d018606512d8439ff5826aaa0fb4c401e8399ba2b31e41e8",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t0_title",
+        "scene/helper:helper-list-r#cat_1_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "기본 플레이어 정보",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "033b40cd1b96da46c82e2e7888dcd8e6a1cf290b0fc28780564bdf580ee50337",
+      "source_jp": "◇プレイヤー情報\n\n・ランク\nプレイヤーのランクです。\n冒険やバトルを行う事で経験値を得る事出来、必要値に達するとランクが上がります。ランクが上がるとAP、BPが回復します。\nなおAPはランクが上がる事で上限値が増加します。\n\n",
+      "source_sha256": "5041239a4547a84570318811504359449c76685030ce35d89b69f358dcc31eda",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t0_c0",
+        "scene/helper:helper-list-r#cat_1_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇플레이어 정보\n\n・랭크\n플레이어의 랭크입니다.\n모험이나 배틀을 진행하면 경험치를 얻을 수 있으며, 필요치에 도달하면 랭크가 오릅니다. 랭크가 오르면 AP, BP가 회복됩니다.\n또한 AP는 랭크가 오르면 상한치가 증가합니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c73808e342377856451fd907431d57c9ba077643e8af0d2830494afde722bc2",
+      "source_jp": "・AP\n「ものがたり」で使用するポイントです。\nプレイヤーランクが上がる事で上限値が増え、3分間で1回復します。\nAP回復薬でも回復出来ます。\n\n・BP\n「レイド」で使用するポイントです。\nプレイヤーランクが上がる事で上限値が増える事はありませんが、30分で1回復します。BP回復薬でも回復出来ます。\n\n",
+      "source_sha256": "4c95871c271f96bd1270c366064e2756254b2d20a27bf0a2eb0ce26fc1835100",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t0_c1",
+        "scene/helper:helper-list-r#cat_1_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・AP\n「이야기」에서 사용하는 포인트입니다.\n플레이어 랭크가 오르면 상한치가 증가하며, 3분마다 1 회복됩니다.\nAP 회복약으로도 회복할 수 있습니다.\n\n・BP\n「레이드」에서 사용하는 포인트입니다.\n플레이어 랭크가 올라도 상한치는 증가하지 않지만, 30분마다 1 회복됩니다. BP 회복약으로도 회복할 수 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "53d8c7c57dd42ac102d7c722172c41cbef19e78392cc4415c5bce819effeeeb8",
+      "source_jp": "・キャラ枠数\n仲間に出来るキャラの上限値です。スタージェムで増やす事が出来ます。\n・スキル枠数\n所持できるスキルの上限値です。スタージェムで増やす事が出来ます。\n・装備枠数\n所持できる装備の上限値です。スタージェムで増やす事が出来ます。",
+      "source_sha256": "9b0d93e3a94d397e119466e707da7dd7891be886a1e1af9eb5f258d74fe297e5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t0_c2",
+        "scene/helper:helper-list-r#cat_1_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・캐릭터 칸 수\n동료로 맞이할 수 있는 캐릭터의 상한치입니다. 스타 젬으로 늘릴 수 있습니다.\n・스킬 슬롯 수\n보유할 수 있는 스킬의 상한치입니다. 스타 젬으로 늘릴 수 있습니다.\n・장비 슬롯 수\n보유할 수 있는 장비의 상한치입니다. 스타 젬으로 늘릴 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "50826b29ca3497b5ea05dd613ea4e14f09d61ad47a37a80fdfe206e244baab9d",
+      "source_jp": "序盤の進め方",
+      "source_sha256": "dfec69f14508bde7028d8ca0131dda69fbe72c94cc01650504c06aaaaed38810",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t1_title",
+        "scene/helper:helper-list-r#cat_1_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "초반 진행 방법",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "041c62e537eb7854b24a514323681bbc53ed738e363724eecd2ce5bbc48ade58",
+      "source_jp": "【1】まずはメインストーリーを進めよう\n「ものがたり→ストーリー」を進めてみましょう\n\n【2】初心者ミッションをこなして報酬を受け取ろう\n何をするのか迷ったら「初心者ミッション」をやってみよう\n",
+      "source_sha256": "5a25e5f8c042f81b0a93e76c131efbf971e025cac561fef8aac9ee055a4d31e8",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t1_c0",
+        "scene/helper:helper-list-r#cat_1_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【1】먼저 메인 스토리를 진행하자\n「이야기→스토리」를 진행해 봅시다.\n\n【2】초보자 미션을 완수하고 보상을 받자\n무엇을 해야 할지 망설여진다면 「초보자 미션」을 해 봅시다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47b61f7c678a93ffbf892d0d23c98a81364034483aa5cc84d7eb4bf2b9aa998a",
+      "source_jp": "【3】オトギキャラを仲間にしよう\nガチャでオトギキャラを仲間にしよう\n\n【4】強化合成でキャラのレベルアップ\n強化を行いパラメーターを強化しよう\n",
+      "source_sha256": "303cbf01c4dd36f9014d0a5df77508f415a9c0b45258e10f9c430bf506dd0c72",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t1_c1",
+        "scene/helper:helper-list-r#cat_1_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【3】오토기 캐릭터를 동료로 맞이하자\n가챠로 오토기 캐릭터를 동료로 맞이합시다.\n\n【4】강화 합성으로 캐릭터 레벨 업\n강화를 진행해 파라미터를 강화합시다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "414a7f7e8ca05d7b1397f241c6aa03742c29d636651e365de5dfff9abe5cb1e1",
+      "source_jp": "【5】強敵やレイドボスに挑もう\n強くなったオトギキャラ達と一緒に強敵やレイドに挑もう\n",
+      "source_sha256": "33dd851361cc3b0b237311e577e904409807e8fc2e576fb994e3b19c214c5665",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t1_c2",
+        "scene/helper:helper-list-r#cat_1_t1_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【5】강적과 레이드 보스에게 도전하자\n강해진 오토기 캐릭터들과 함께 강적과 레이드에 도전합시다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "54ac6ba8463807dfcd4c5a8b45bafe8f4708239e331811dc88d59778ee2fa9a6",
+      "source_jp": "攻略のヒント「パーティー編」",
+      "source_sha256": "8b5e3e77849bd48cfb4b1b9597d9e323d9814d5a05f109c4f5c9b4e869652fd9",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t2_title",
+        "scene/helper:helper-list-r#cat_1_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공략 힌트 「파티 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c36d18d30992fbb6b5ea35a8fcf8d3b5d481a3a618780f1c38dd3d7bd2b6918f",
+      "source_jp": "【1】リーダースキルを確認しよう\nパーティーを編成する際に重要になるのはリーダースキルです。\n有利なリーダースキルは有効に使いましょう！\n\n",
+      "source_sha256": "1e6be6b35f08f2343fdeac100360c5fcf484364a50fee1a8c8efba5d2f6b840b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t2_c0",
+        "scene/helper:helper-list-r#cat_1_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【1】리더 스킬을 확인하자\n파티를 편성할 때 중요한 것은 리더 스킬입니다.\n유리한 리더 스킬을 효과적으로 활용합시다!\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1adcdc9f93790e9c6ad025823a5c69467fda5a4b0a7d718e41fe3aacaebd3b0e",
+      "source_jp": "【2】装備は大切\n意外と忘れがちなのが装備。\n武器はキャラのパラメーターが増えることはもちろん、中には武器を装備していることで使える専用のスキルがあります。\nアクセサリーはキャラのパラメーターをが増えることはもちろん、デバフ効果も守ってくれます。\n\n",
+      "source_sha256": "e3c97e381d3d4ec9cdf186fa0c3e45408f20151c5b9878b2bd7917c3b2548a77",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t2_c1",
+        "scene/helper:helper-list-r#cat_1_t2_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【2】장비는 중요하다\n의외로 잊기 쉬운 것이 장비입니다.\n무기는 캐릭터의 파라미터가 증가하는 것은 물론, 무기를 장비해야만 사용할 수 있는 전용 스킬이 달린 것도 있습니다.\n액세서리는 캐릭터의 파라미터가 증가하는 것은 물론, 디버프 효과로부터도 보호해 줍니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a723b0459d13cf3a83b70ef793e08c39e5039652e4c2a8258ad81bf6e1944bcd",
+      "source_jp": "【3】同じキャラはどんどん進化\n同じキャラを同じパーティーに編成する事は出来ません。\nまた進化はレベル上限が上がり強化とは比べ物にならない程大幅な強化が可能になります。\n同じキャラを手に入れた場合はどんどん進化させキャラを強くしましょう。",
+      "source_sha256": "48f76942b300159a73fbac8ce45078febea8f38e9ab87fa7f5b9abfc4d78c292",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t2_c2",
+        "scene/helper:helper-list-r#cat_1_t2_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【3】같은 캐릭터는 적극적으로 진화\n같은 캐릭터를 같은 파티에 편성할 수는 없습니다.\n또한 진화는 레벨 상한이 올라가며 강화와는 비교할 수 없을 정도로 대폭 강화할 수 있습니다.\n같은 캐릭터를 획득했다면 적극적으로 진화시켜 캐릭터를 강하게 키웁시다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c7d0069fb2974faf2fbf5f653eec6533fae4979a4d239d21776a2c0adcdce9a",
+      "source_jp": "攻略のヒント「ものがたり編」",
+      "source_sha256": "10c608c2405ba5d979dba99679e227a20147e2aa31d8f9c82ae55aababc1fb9e",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t3_title",
+        "scene/helper:helper-list-r#cat_1_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공략 힌트 「이야기 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bed7244944cf0e9afac6833754c6af0c8cf1de8023a7a956910f54d9edf0d21d",
+      "source_jp": "ものがたりを経由して冒険に出発します。\nものがたりには様々な冒険の種類があります。\n\n①メインストーリーを進めよう\nパーティーを編成したら、いよいよ冒険です。\nまずはメインストーリー進めてストーリーとシステムを把握しよう\n\n",
+      "source_sha256": "88de51c5ee55d07f543b2233d6366798e21d4ea0e707af66c72bf1668363b82c",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t3_c0",
+        "scene/helper:helper-list-r#cat_1_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "이야기를 통해 모험을 출발합니다.\n이야기에는 다양한 종류의 모험이 있습니다.\n\n①메인 스토리를 진행하자\n파티를 편성했다면 드디어 모험입니다.\n먼저 메인 스토리를 진행하며 스토리와 시스템을 파악합시다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ddb558329194f9b36b29fc569eb3fa9fed919308b3d17b528b6f7175353c57ee",
+      "source_jp": "②クエストを選択し、メインストーリーを進めよう\nクエストの選択画面でいきたいクエストを選択し、ミッションを理解して助っ人を選択！\nどんどんメインストーリーを進めてオトギノクニの異変を探っていこう。\n\n",
+      "source_sha256": "1ba1ab09a170b4cf2a182bcc66d974bf22a850cf2cde8f49d39146518f9ab785",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t3_c1",
+        "scene/helper:helper-list-r#cat_1_t3_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "②퀘스트를 선택해 메인 스토리를 진행하자\n퀘스트 선택 화면에서 가고 싶은 퀘스트를 선택하고, 미션을 확인한 뒤 서포트를 선택!\n적극적으로 메인 스토리를 진행하며 오토기노쿠니의 이변을 파헤쳐 봅시다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6dbb70d12eb1b53a145cf04caf4425a9a82ee37588c5fec0b704d97963a1ff4f",
+      "source_jp": "③魔物が強くなってきたら\n強化・進化でどんどん強くなろう！\n\nメインストーリーを進めていく内にキャラのレベルもあがってきます。道中にドロップやミッションなどでカギが手に入ります。\n最低推奨レベル１５の曜日クエストや手に入れたカギでカギ付きダンジョンにて強化素材や進化素材を手に入れると、もっと効率的にキャラを強くさせることが出来ます。",
+      "source_sha256": "80c6e87e90effa897accea97b7f38adc5c0deeda04fc7b04d67b4a30676a91f7",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t3_c2",
+        "scene/helper:helper-list-r#cat_1_t3_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "③마물이 강해지기 시작했다면\n강화·진화로 더욱 강해지자!\n\n메인 스토리를 진행하다 보면 캐릭터의 레벨도 올라갑니다. 도중에 드롭이나 미션 등으로 열쇠를 얻을 수 있습니다.\n최소 권장 레벨 15인 요일 퀘스트나 획득한 열쇠로 입장하는 열쇠 던전에서 강화 소재와 진화 소재를 모으면 더욱 효율적으로 캐릭터를 육성할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6400aeb1c5e690be650e9bd28282f51bc444e945e8b5ca268251719dcc57e15f",
+      "source_jp": "攻略のヒント「バトル編」",
+      "source_sha256": "3a8189c50598b8bc081dfce0f28770644422f047c79fc8ce835c02048e9e5f93",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t4_title",
+        "scene/helper:helper-list-r#cat_1_t4_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공략 힌트 「배틀 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fcb9bf072c9fc75a97bbd09e91e958383b5d6c6806268d95463814afdb7473ea",
+      "source_jp": "【1】スキルを使いこなそう\nスキルはCTがあり、溜まることでそのスキルを発動することが出来ます。\n",
+      "source_sha256": "1ef1e21f4d6ead61a7cb983270f3a380563608487b382ef4bb1a296affc16070",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t4_c0",
+        "scene/helper:helper-list-r#cat_1_t4_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【1】스킬을 능숙하게 다루자\n스킬에는 CT가 있으며, 가득 차면 해당 스킬을 발동할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dae588f4b8bdf9ef20df72124e98268b60a821c567d155d2219797f044a75af0",
+      "source_jp": "【2】便利な機能を使いこなそう\nバトルには下記の機能があります。使いこなしてバトルを有利に進めましょう。",
+      "source_sha256": "94f671e2131bd4919c58dfc74f00c2871842b70e0b0b39b8243e6246b4301e03",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t4_c1",
+        "scene/helper:helper-list-r#cat_1_t4_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【2】편리한 기능을 활용하자\n배틀에는 다음과 같은 기능이 있습니다. 잘 활용하여 배틀을 유리하게 이끌어 봅시다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "afab5691b78ba08da6fd349a258ff4888cec3b2a90ee82242c255336c34b13f7",
+      "source_jp": "\n【3】手動とオートを使い分けよう\n闘う敵が弱い場合はオートで自動的にスキルを使いサクサク進みましょう。\nしかし、敵が強い場合は戦況にあったスキルを手動で使う事でオートでは倒せなかった敵も倒せるようになります。\n使い分けを行う事が攻略の重要なポイントになります。\n",
+      "source_sha256": "ad142bf37ea6e0b4525cce3f3b876345e5b8c8a25b854fa6bf8afa61903df369",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t4_c3",
+        "scene/helper:helper-list-r#cat_1_t4_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "\n【3】수동과 오토를 상황에 맞게 활용하자\n상대하는 적이 약할 때는 오토로 자동 스킬을 사용하며 쾌적하게 진행합시다.\n하지만 적이 강할 때는 전황에 맞는 스킬을 수동으로 사용하면 오토로는 쓰러뜨리지 못했던 적도 쓰러뜨릴 수 있습니다.\n상황에 맞게 구분해 사용하는 것이 공략의 중요한 포인트입니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28e0cae4ac92b373202d122a851491660ad9815ef05020981f514aec2b6b15c8",
+      "source_jp": "【4】どうぐを駆使しよう\n持っていくことのできる道具は全部で４種類です。\n必要となりそうな道具をしっかり吟味し、ここぞというタイミングで使ってバトルを優位に進めましょう！",
+      "source_sha256": "2fc5147f1fd7cc6852091dc37ddec398e48acd97c74dd750225659e22f661d0f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t4_c4",
+        "scene/helper:helper-list-r#cat_1_t4_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【4】도구를 적극 활용하자\n가져갈 수 있는 도구는 총 4종류입니다.\n필요할 것 같은 도구를 신중히 골라 결정적인 타이밍에 사용하여 배틀을 유리하게 진행합시다!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "４"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80cc5806a018f3706f2c21af102eefe25c8ef9360cad513f69d7879997cded7d",
+      "source_jp": "まずは初心者ミッション",
+      "source_sha256": "9c879f9bd233742cedd15e0117cd8d010be70e2f0131e61e4648c1853c776d99",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t5_title",
+        "scene/helper:helper-list-r#cat_1_t6_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "우선은 초보자 미션",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ac7e997e83cd1578900de89d9745abd505a3f94b4f5470bf5b0c07d7516b66f7",
+      "source_jp": "ゲームを始めたばかりで何をやって良いのか分からない。\nそんな場合は初心者ミッションをチェックしましょう。\n初心者ミッションでは次にやるべき事がミッションになっており、\nミッション達成で豪華な報酬ももらえるのでどんどん挑んでみましょう。\n初心者ミッションに慣れてきたらデイリーミッションやウィークリーミッション、\n実績ミッションに挑んでみましょう。",
+      "source_sha256": "d0679f08c99ab9df5821d6c206e8700b20be07f471c0d84f5ec735b9d1ebe5e9",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_1_t5_c0",
+        "scene/helper:helper-list-r#cat_1_t6_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "게임을 막 시작해서 무엇을 해야 할지 모르겠다면,\n우선 초보자 미션을 확인해 봅시다.\n초보자 미션에는 다음에 해야 할 일이 미션으로 준비되어 있으며,\n미션 달성 시 호화로운 보상도 받을 수 있으니 적극적으로 도전해 봅시다.\n초보자 미션에 익숙해졌다면 일일 미션이나 주간 미션,\n업적 미션에 도전해 봅시다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d86e9329ea9a730b92d91d25afc16babd49bea7901c99ef72fcf8f52c4e7eddc",
+      "source_jp": "オトギ世界の美少女",
+      "source_sha256": "edda809f630385889beff1e0278a2f3e3b565eb6e09c9728c14b6bf5a857e4a6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2",
+        "scene/helper:helper-list-r#cat_2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기 세계의 미소녀",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e36b8a03de031248f74c7dbab2e18f893fee6b271d3d288d5419cb499e737d23",
+      "source_jp": "おとぎ話から飛び出た誰もが知っている美少女たち",
+      "source_sha256": "bf65b01d5c1ba91d4c210392ca5b0469d12fbcdff19fb075223db8f91339c36f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t0_title",
+        "scene/helper:helper-list-r#cat_2_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "동화에서 튀어나온 누구나 아는 미소녀들",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0b666ec41742c54adf52321ca61687947de89f6e82f27cae3acb0ee4ff45b35",
+      "source_jp": "オトギの美少女たちは誰もが知っているオトギ話に出てくるキャラクターのことです。\n「シンデレラ」や「赤ずきん」、「アリス」などおとぎ話に出てくるキャラクターがオトギノクニというおとぎ話の世界の異変に立ち向かい、平和を取り戻す冒険に旅立ちます。\n\nオトギノクニは様々なおとぎ話を舞台に構成された国で大陸ごとに分かれています。\n",
+      "source_sha256": "38932177e0ee4c47b3b659c5324815b1e036fb2acd2089583b1810c4845e44ca",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t0_c0",
+        "scene/helper:helper-list-r#cat_2_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기의 미소녀들은 누구나 잘 아는 동화 속에 등장하는 캐릭터들입니다.\n「신데렐라」나 「빨간 모자」, 「앨리스」 등 동화 속 캐릭터들이 오토기노쿠니라는 동화 세계의 이변에 맞서 평화를 되찾기 위한 모험을 떠납니다.\n\n오토기노쿠니는 다양한 동화를 무대로 구성된 세계로, 대륙마다 나뉘어 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "764e3c3f42b84a94be71872fd12d0ec36fad4107925e1632d97675056d32277b",
+      "source_jp": "（オズの国）\nオズが統治している国。\n都市ごとの自治が発達しており、国家としての統治はほぼ行われていない。\nまた人々も都市単位での帰属意識だけで、国家という概念はあまり持っていない。\n\n（ネバーランド）\n海賊たちが徘徊を行う無法地帯。\nいわゆる国家ではなく、強いて言うならギルドに近い。\nただし組織的な行動は海賊だけに限られている。\n",
+      "source_sha256": "d4405ae1e04efd09409cd1bf9f464f3001df52f01544fb484e1f705c063c441b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t0_c1",
+        "scene/helper:helper-list-r#cat_2_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "(오즈의 나라)\n오즈가 통치하는 나라.\n도시별 자치가 발달해 있어 국가 차원의 통치는 거의 이루어지지 않습니다.\n사람들 또한 도시 단위의 소속감만 가질 뿐, 국가라는 개념은 그다지 가지고 있지 않습니다.\n\n(네버랜드)\n해적들이 배회하는 무법지대.\n소위 말하는 국가가 아니며, 굳이 말하자면 길드에 가깝습니다.\n다만 조직적인 행동은 해적들에게만 국한되어 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bc0c3e693ad123b1f993fc3fdeceef1f96910c948c7ee5e1fe6f5a45275b364f",
+      "source_jp": "（魔法の国）\n島中心部のシンデレラ帝国を軸として、小規模な都市が多く属する連邦制国家。\n絶対君主制を敷いており、女王シンデレラの意向は絶対である。\n近隣海域では比較的大きな島となる。\n\nそのほかに、（海底の国）（いばらの国）（りんごの国）（ワンダーランド）など、オトギノクニは多くの国々や島がある広い世界なのです。",
+      "source_sha256": "20c75677fb1665b4f5ba47f45a0aeae6a407f5e40f88e5aa051bccafa451536c",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t0_c2",
+        "scene/helper:helper-list-r#cat_2_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "(마법의 나라)\n섬 중심부의 신데렐라 제국을 축으로 소규모 도시들이 다수 속해 있는 연방제 국가.\n절대군주제를 시행하고 있으며, 여왕 신데렐라의 뜻은 절대적입니다.\n인근 해역에서는 비교적 큰 섬에 해당합니다.\n\n그 밖에도 (해저의 나라), (가시나무의 나라), (사과의 나라), (원더랜드) 등 오토기노쿠니는 수많은 나라와 섬이 존재하는 넓은 세계입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e51733c2cfadb1fb9c4786c735d6fea6026ca2d8f7c45966ac5fd93b6e0da54",
+      "source_jp": "基本キャラ情報",
+      "source_sha256": "7643b803a5e9fe2ba6031bc49f917b46e0e0f70ed5d7db8b0cfe1ffdca6da221",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t1_title",
+        "scene/helper:helper-list-r#cat_2_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "기본 캐릭터 정보",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "68af63a326aa58ffc0c3832c65c91f903e2cea3b504b81c61535222024857d79",
+      "source_jp": "オトギの女の子たちはそれぞれ強さに個性があり、個性を知ってあげる事でオトギの女の子たちもどんどん活躍してくれます。\n",
+      "source_sha256": "92f88c53c96c9db547154733734a831a1af80d1ad99e778cb585fb3a4b74e9db",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t1_c1",
+        "scene/helper:helper-list-r#cat_2_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기의 소녀들은 각자의 강점과 개성이 있으며, 개성을 잘 파악해 주면 소녀들도 더욱 큰 활약을 펼쳐 줍니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "588e14e1680d462a5c4ebafc30ea2f6bab9ab83ac31313817efd346c78720561",
+      "source_jp": "【レベル】キャラのレベル。レアリティ毎に上限値があり進化で上げる事も出来ます。\n【レアリティ】★の数が多い程高レアリティのキャラです。\n【属性】火、水、樹、光、闇の5属性。必ずどの属性かに属し、属性の相性で有利・不利があります。\n【得意武器】キャラが得意とする武器です。全８種類あります。装備できる武器種類でもあります。\n",
+      "source_sha256": "d3f540bab33b3f5ad35c432d2e3168486cd065eed7e33f68c5bcdb065ab3b0aa",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t1_c2",
+        "scene/helper:helper-list-r#cat_2_t1_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【레벨】캐릭터의 레벨. 레어도마다 상한치가 있으며 진화로 높일 수도 있습니다.\n【레어도】★의 수가 많을수록 높은 레어도의 캐릭터입니다.\n【속성】화, 수, 목, 광, 암의 5속성. 반드시 어느 한 속성에 속하며, 속성 상성에 따른 유불리가 있습니다.\n【특기 무기】캐릭터가 특기로 삼는 무기입니다. 총 8종류가 있으며, 장비할 수 있는 무기 종류이기도 합니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "８"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b1c7d1dc172d1a13e4d61aba77faaeb9c734afac7b18d5393fe7d2741aff9487",
+      "source_jp": "【HP】キャラの耐久力の数字。0になるとバトルから離脱します。\n【攻撃力】数字が大きい程相手に与えるダメージが大きくなります。\n【防御力】数字が大きい程相手から受けるダメージが小さくなります。\n【攻撃魔力】数字が大きい程攻撃魔法スキルを使用した時に与えるダメージが大きくなります。\n【回復魔力】数字が大きい程回復補助スキルを使用した時に与える威力が大きくなります。\n【すばやさ】通常攻撃を行う速度。数字が多い程相手よりも早く攻撃が出来ます。\n",
+      "source_sha256": "053fdc60a04b6d6703c5ad26e59ce3c8ed3c23a80d72cdfde90acaf7b31e01f1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t1_c3",
+        "scene/helper:helper-list-r#cat_2_t1_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【HP】캐릭터의 내구력을 나타내는 수치. 0이 되면 배틀에서 이탈합니다.\n【공격력】수치가 클수록 상대에게 주는 대미지가 커집니다.\n【방어력】수치가 클수록 상대에게서 받는 대미지가 작아집니다.\n【공격 마력】수치가 클수록 공격 마법 스킬을 사용했을 때 주는 대미지가 커집니다.\n【회복 마력】수치가 클수록 회복 보조 스킬을 사용했을 때의 위력이 커집니다.\n【민첩】일반 공격을 행하는 속도. 수치가 높을수록 상대보다 먼저 공격할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e99620259ccc650beafba7256c2a2d42f09562c39250acc0cd5fdedecf02f5b",
+      "source_jp": "【固有スキル】キャラ毎に持つ特殊な技。取り外しができない。外したい場合はスキル転生を行うほかないが、キャラはいなくなってしまう。\n【サブスキル】キャラ毎に設定できるスキル。取り外し可能。持てるスキルは枠の内容により種類とレアリティーが異なる。",
+      "source_sha256": "5352104bc942a8a50c39295e581d78313f597dbfb20e905decff9f06dbd941ab",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t1_c4",
+        "scene/helper:helper-list-r#cat_2_t1_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【고유 스킬】캐릭터마다 보유한 특수한 기술. 해제할 수 없습니다. 빼내고 싶다면 스킬 전생을 하는 수밖에 없으나, 대신 캐릭터는 사라지게 됩니다.\n【서브 스킬】캐릭터마다 설정할 수 있는 스킬. 해제가 가능합니다. 장착할 수 있는 스킬은 슬롯 내용에 따라 종류와 레어도가 다릅니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a445a4dc8223b79b78079cbc3bbda7c2719432943c248f3b5fb6ebf3bf6592f9",
+      "source_jp": "５つの属性と関係",
+      "source_sha256": "d7e4855116fb4d891bc5ea1e14249d4c28c209b05e6b6a3f21ca7ad860475198",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t2_title",
+        "scene/helper:helper-list-r#cat_2_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "5가지 속성과 상성 관계",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b86751559816d744f1cd1aa979ca81d77746549f96185b40186a3c4917cc5a79",
+      "source_jp": "キャラも敵も全てそれぞれ属性を持っています。\n属性を上手く使う事でバトルを有利に進めましょう。\n\n【火】……「水」に弱く、「樹」に強い\n【水】……「樹」に弱く、「火」に強い\n【樹】……「火」に弱く、「水」に強い\n【光】……「闇」に有利\n【闇】……「光」に有利",
+      "source_sha256": "acaaf79dddb7cb6589c9f9f351738fd626eb78600771b3d7714a266f6f229a3f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t2_c0",
+        "scene/helper:helper-list-r#cat_2_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터도 적도 모두 각자의 속성을 가지고 있습니다.\n속성을 잘 활용하여 배틀을 유리하게 이끌어 봅시다.\n\n【화】……「수」에 약하고, 「목」에 강함\n【수】……「목」에 약하고, 「화」에 강함\n【목】……「화」에 약하고, 「수」에 강함\n【광】……「암」에 유리\n【암】……「광」에 유리",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a00d215ab4256949a90c59e192611a922f6a9de2ba190f799efdb54f34e589e",
+      "source_jp": "得意武器",
+      "source_sha256": "f61a40f39625e05c1a2392f4a76261fd0cbb8c4ffb84180dd9f329407f88c7ce",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t3_title",
+        "scene/helper:helper-list-r#cat_2_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "특기 무기",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d0c35ddc2379ef4f2a31ae050938f4720e0b3351f7a14979c91ae4a90992a014",
+      "source_jp": "オトギの女の子たち（キャラ）にはそれぞれ得意武器が設定されています。\n\n得意武器には、敵に与えるダメージが変わることと、装備できる武器が限定されるという特徴があります。\n\nバトルにおいて、敵にも同じように弱点武器が設定されています。\n剣が得意なキャラは、剣が弱点の敵に攻撃することで、ダメージ量が変わります。\n敵の系統により弱点武器が設定されている為、弱点を見抜いて攻撃するとより効率良く敵を倒すことが出来ます。\n\nキャラの得意武器とは、装備できる武器のことも指しています。\n剣が得意なキャラは、剣しか武器を装備することが出来ません。",
+      "source_sha256": "1927c9c83e7b85ef48bf945856b0f5a7384f43561d78563b1d0609497cf8a027",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t3_c0",
+        "scene/helper:helper-list-r#cat_2_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기의 소녀들(캐릭터)에게는 각자 특기 무기가 설정되어 있습니다.\n\n특기 무기에는 적에게 주는 대미지가 달라진다는 점과 장비할 수 있는 무기가 제한된다는 특징이 있습니다.\n\n배틀에서는 적에게도 마찬가지로 약점 무기가 설정되어 있습니다.\n검이 특기인 캐릭터는 검이 약점인 적을 공격할 때 대미지량이 증가합니다.\n적의 계통에 따라 약점 무기가 설정되어 있으므로, 약점을 간파해 공격하면 더욱 효율적으로 적을 쓰러뜨릴 수 있습니다.\n\n또한 캐릭터의 특기 무기란 장비할 수 있는 무기를 뜻하기도 합니다.\n검이 특기인 캐릭터는 검 종류의 무기만 장비할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "68b760c03f5a5b12f87a1f8f28c9ba1fc9584fb0c35080dd2dbed89456cf39cb",
+      "source_jp": "育成「強化編」",
+      "source_sha256": "75b8c43693be65a884df2f793a5672f1d0e508629b4959c74287e887bce8157e",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t4_title",
+        "scene/helper:helper-list-r#cat_2_t4_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "육성 「강화 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "53f3946483e6970333c304fbf6749c86638152b17b7793e7b732713361538336",
+      "source_jp": "キャラは強化でどんどんレベルが上がり強くなります。\nクエスト周回しても上がりますが、強化の方が圧倒的に早く上がります。\n\n◇強化のやり方\n他のキャラや強化専用素材を素材として合成する事でキャラのレベルをアップ出来ます。\n「キャラ一覧→強化したいキャラ」を選択後、キャラ詳細ページで「強化」を選択。\n素材箇所を押すと素材選択ページへ移動しますので、素材を選んで選択し強化開始を押すと開始出来ます。\n",
+      "source_sha256": "427ded2eb4d507e208eb3f5fe48290a40bf2588cddad9b2a767306be90de1caf",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t4_c0",
+        "scene/helper:helper-list-r#cat_2_t4_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터는 강화를 통해 빠르게 레벨이 오르고 강해집니다.\n퀘스트를 반복 클리어해도 오르지만, 강화 쪽이 압도적으로 빠르게 오릅니다.\n\n◇강화 방법\n다른 캐릭터나 강화 전용 소재를 소재로 합성하면 캐릭터의 레벨을 올릴 수 있습니다.\n「캐릭터 목록→강화할 캐릭터」를 선택한 뒤, 캐릭터 상세 페이지에서 「강화」를 선택합니다.\n소재 칸을 누르면 소재 선택 페이지로 이동하므로, 소재를 선택하고 강화 시작을 누르면 시작할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e482a51eaf322e45b33ddcbbc259069f84cdf957f258536144e8b5c491fb94d",
+      "source_jp": "◇レベルが上がると\nレベルが上がると「HP」「攻撃力」「守備力」「攻撃魔力」「回復魔力」「すばやさ」の数値が上がります。\n上昇する値はキャラによって異なりますが、レアリティが高いもの程上がる値は大きくなりやすいです。\n\n◇強化専用素材はどこで手に入るの？\n強化専用素材を早く手に入れたい場合は、カギ付きクエストの「強化の道しるべ」で入手できます。\n\n◇注意点\n・素材に使用したキャラは無くなります。\n・ロックしているキャラ、パーティに編成しているキャラは素材に出来ません。",
+      "source_sha256": "1cea4eb40592cc73ef0d2b596a0a621013c15bd37a03fb9ba9a263c1a6660b94",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t4_c1",
+        "scene/helper:helper-list-r#cat_2_t4_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇레벨이 오르면\n레벨이 오르면 「HP」「공격력」「방어력」「공격 마력」「회복 마력」「민첩」 수치가 상승합니다.\n상승하는 수치는 캐릭터에 따라 다르지만, 레어도가 높을수록 상승 폭이 커지기 쉽습니다.\n\n◇강화 전용 소재는 어디서 얻나요?\n강화 전용 소재를 빠르게 모으고 싶다면 열쇠 퀘스트인 「강화의 이정표」에서 입수할 수 있습니다.\n\n◇주의점\n・소재로 사용한 캐릭터는 사라집니다.\n・잠금 상태인 캐릭터, 파티에 편성 중인 캐릭터는 소재로 사용할 수 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21349f13fe8c44db8c46ac67dc04dbc67d1060d48b37cbed7b8b7f7e9aa81a32",
+      "source_jp": "育成「進化編」",
+      "source_sha256": "c4d9d8e2787c362d57a41ca9c8edb1398c60f70ecb497ad1a6023b6840a25217",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t5_title",
+        "scene/helper:helper-list-r#cat_2_t5_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "육성 「진화 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6d11a9022633de92aca9d5b4b54e953753fab31f10c383379b79ab057c8e63b8",
+      "source_jp": "キャラは進化することで見た目やパラメーターが大幅に変更します。\n\n◇進化のやり方\n進化するにはレベルを最大にするという条件と２つのパターンがあります。\n\n（同一キャラを使用して進化する場合）\n同一キャラとゴールドを使用する事で、レベルが最大になったキャラを進化させる事ができます。\n「キャラ一覧→進化したいキャラ」を選択後、キャラ詳細ページで「進化」を選択。\nページ内のタブ「同一キャラ」を選択。\n同一キャラを持っている場合、進化を開始する事ができます。\n進化にて使用した同一キャラは無くなってしまいます。\n",
+      "source_sha256": "78abac0aa984b02a9ca50ca5709bef6fed48929f90e48b79468836d9c2f2dd25",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t5_c0",
+        "scene/helper:helper-list-r#cat_2_t5_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터는 진화하면 외형과 파라미터가 대폭 변화합니다.\n\n◇진화 방법\n진화하기 위해서는 레벨을 최대로 올려야 한다는 조건과 2가지 방식이 있습니다.\n\n(동일 캐릭터를 사용하여 진화하는 경우)\n동일 캐릭터와 골드를 사용하여 레벨이 최대가 된 캐릭터를 진화시킬 수 있습니다.\n「캐릭터 목록→진화할 캐릭터」를 선택한 뒤, 캐릭터 상세 페이지에서 「진화」를 선택합니다.\n페이지 내의 탭에서 「동일 캐릭터」를 선택합니다.\n동일 캐릭터를 보유하고 있다면 진화를 시작할 수 있습니다.\n진화에 사용한 동일 캐릭터는 사라집니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "２"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "130630c393b84b27145ac8227c4527b877e8a443f6f7a9ea8ce377560ee01768",
+      "source_jp": "（進化素材を使用して進化する場合）\n進化専用素材とゴールドを使用する事で、レベルが最大になったキャラを進化させる事ができます。\n「キャラ一覧→進化したいキャラ」を選択後、キャラ詳細ページで「進化」を選択。\n素材箇所にある進化専用素材が必要数ある場合、進化を開始する事ができます。\n素材が不足している場合、進化することができません。\n進化素材を手っ取り早く集める場合は、カギ付きクエストがオススメです。\n",
+      "source_sha256": "0597a33502c0632653250cce259e3978fd72f0d433e80332af6f469260fe47dd",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t5_c1",
+        "scene/helper:helper-list-r#cat_2_t5_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "(진화 소재를 사용하여 진화하는 경우)\n진화 전용 소재와 골드를 사용하여 레벨이 최대가 된 캐릭터를 진화시킬 수 있습니다.\n「캐릭터 목록→진화할 캐릭터」를 선택한 뒤, 캐릭터 상세 페이지에서 「진화」를 선택합니다.\n소재 칸의 진화 전용 소재가 필요 수량만큼 있다면 진화를 시작할 수 있습니다.\n소재가 부족한 경우 진화할 수 없습니다.\n진화 소재를 빠르게 모으고 싶다면 열쇠 퀘스트를 추천합니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "143526153dcf90eea9fb95c6c32806e49cffbd810f0dcb0bc8f98110d57867da",
+      "source_jp": "◇進化をすると・・・\n進化をするとレベルの最大値が上昇し能力も大幅にアップします。\nサブスキル枠の装備できるレアリティーも上がります。\n進化を行うと見た目も変わります。\n進化後はレベル引き継がれます。\nまた進化するとキャラ固有のエピソードが解放される場合があります。\nエピソードはキャラクターごとの過去やバックグランドなどを紹介し、バトルもあります。\n\n◇進化素材\n進化に必要な素材はカギ付きクエストの「進化の道しるべ」で入手出来ます。\n\n◇注意点\n進化回数は各レアリティにより異なります。\n★2キャラ：1回\n★3キャラ：2回\n★4キャラ：3回\n★5キャラ：4回",
+      "source_sha256": "343e696f0c0c304549592cb46da418ab5bc54cf824452437dae5b6c34496937d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t5_c2",
+        "scene/helper:helper-list-r#cat_2_t5_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇진화를 하면・・・\n진화를 하면 레벨 최대치가 상승하고 능력도 대폭 증가합니다.\n서브 스킬 슬롯에 장비할 수 있는 레어도도 올라갑니다.\n진화를 진행하면 외형도 바뀝니다.\n진화 후에도 레벨은 그대로 인계됩니다.\n또한 진화하면 캐릭터 고유의 에피소드가 해방되는 경우가 있습니다.\n에피소드에서는 캐릭터별 과거와 배경 이야기 등이 소개되며, 배틀도 포함되어 있습니다.\n\n◇진화 소재\n진화에 필요한 소재는 열쇠 퀘스트인 「진화의 이정표」에서 입수할 수 있습니다.\n\n◇주의점\n진화 가능 횟수는 각 레어도에 따라 다릅니다.\n★2 캐릭터: 1회\n★3 캐릭터: 2회\n★4 캐릭터: 3회\n★5 캐릭터: 4회",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "3",
+          "4",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f943e0df8fce3dabec52b5f0e3f870e9aa0eef49132ae895df6169275f4a9cfb",
+      "source_jp": "固有スキルとサブスキル",
+      "source_sha256": "1a5ae8d397133e8df5ec4683d009b22f88d8b58d519cd0efbc4b675ff5756fb5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t6_title",
+        "scene/helper:helper-list-r#cat_2_t6_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "고유 스킬과 서브 스킬",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5973c193230f1aeea542a6836968d016f485d52ba5c119390e190628cce14e4f",
+      "source_jp": "スキルにはキャラ固有のスキルとサブスキルとあります。\n\n・固有スキル ………… キャラ専用のスキル\n\n・サブスキル ………… キャラが固有スキルに以外に装備できるスキル\n\n固有スキルとサブスキルにはそれぞれ特徴があります。\n\n（固有スキル）\n固有スキルはキャラ専用のスキルとなり、取り外しができません。\n外したい場合は「スキル転生」を行い、キャラから固有スキルを取り出す必要があります。\n取り出したスキルは、ほかのキャラクターにサブスキルとして装備できますが、スキル転生した場合は、取り出す代わりにキャラもいなくなってしまうというデメリットもあります。\n",
+      "source_sha256": "75bbcd999e551333857266e8a91d9eed03d5581cefdca7e207a725f38d378bf1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t6_c0",
+        "scene/helper:helper-list-r#cat_2_t6_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬에는 캐릭터 고유의 스킬과 서브 스킬이 있습니다.\n\n・고유 스킬 ………… 캐릭터 전용 스킬\n\n・서브 스킬 ………… 캐릭터가 고유 스킬 외에 장비할 수 있는 스킬\n\n고유 스킬과 서브 스킬에는 각각 특징이 있습니다.\n\n(고유 스킬)\n고유 스킬은 캐릭터 전용 스킬이며 해제할 수 없습니다.\n빼내고 싶다면 「스킬 전생」을 진행해 캐릭터로부터 고유 스킬을 추출해야 합니다.\n추출한 스킬은 다른 캐릭터에게 서브 스킬로 장비할 수 있지만, 스킬 전생을 하면 스킬을 얻는 대신 캐릭터가 사라진다는 단점도 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10d651fd7b7d5fad0413e39c40c751e6a61f5644cc85faaab1a3f5530fec204d",
+      "source_jp": "（サブスキル）\nキャラが固有スキル以外に装備できるスキルですが、キャラ毎にサブスキルに装備できるスキルには制限があります。\nスキル種とレアリティーの制限です。",
+      "source_sha256": "4c078b9c030f964bcf10c2e54cdaf1f9c5a3088142c886609d7e58d27b3d0291",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t6_c1",
+        "scene/helper:helper-list-r#cat_2_t6_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "(서브 스킬)\n캐릭터가 고유 스킬 외에 장비할 수 있는 스킬이지만, 캐릭터마다 서브 스킬로 장비할 수 있는 스킬에는 제한이 있습니다.\n스킬 종류와 레어도의 제한입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ce0a7242ce52e3648eb97ae6c1b140233b55cfa7afe4059f43cd597c7a75e23",
+      "source_jp": "スキルセットとスキル種とサブスキル枠",
+      "source_sha256": "d023603e153efb359445f11caa03d52bb182e994dc9baf6efd4fbe6436c70494",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t7_title",
+        "scene/helper:helper-list-r#cat_2_t7_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬 세트와 스킬 종류 및 서브 스킬 슬롯",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fdf8f7419c27ad521a94cb247188849ec6c85528a394c790953afd29192d83c6",
+      "source_jp": "スキルの中でサブスキルはちゃんとスキルセットしていないとバトルでは使用できません。\n\n◇スキルセットのやり方\nスキルセットを行いスキル枠にスキルをセットして準備を整えましょう！\n「キャラ一覧→スキルセットしたいキャラ」を選択後、キャラ詳細ページで「スキルセット」を選択。\nサブスキル枠にスキルセットされていない箇所を選択し、スキル一覧の中からスキルセットできるスキルを選択し装備しましょう。\n\n◇スキル種について\nスキルには大きく５つの種類が存在します。",
+      "source_sha256": "033ac85cc64ba0ab4f89f0e72d0b94ddcf88f0ad4c0a69cf4f24c6a5c09a40ce",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t7_c0",
+        "scene/helper:helper-list-r#cat_2_t7_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬 중 서브 스킬은 제대로 스킬 세트를 해 두지 않으면 배틀에서 사용할 수 없습니다.\n\n◇스킬 세트 방법\n스킬 세트를 통해 스킬 슬롯에 스킬을 장착하여 준비를 갖춥시다!\n「캐릭터 목록→스킬 세트를 할 캐릭터」를 선택한 뒤, 캐릭터 상세 페이지에서 「스킬 세트」를 선택합니다.\n서브 스킬 슬롯 중 비어 있는 곳을 선택하고, 스킬 목록에서 장착 가능한 스킬을 골라 장비합시다.\n\n◇스킬 종류에 대해\n스킬에는 크게 5가지 종류가 존재합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7293d7f8f4e351eb45cb32ed4472554d9fc8b2520a17b1cd7897476b5064c10e",
+      "source_jp": "◇サブスキル枠について\nサブスキル枠にもスキルセットできる属性とレアリティーが存在します。\n装備できるスキル種とレアリティーを確認して、サブスキルとしてスキルセットするスキルを選択しましょう。",
+      "source_sha256": "582d598fd43591b6b4de7dc0bb3818f25d606d47b9008a42680fc71c3b990880",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t7_c2",
+        "scene/helper:helper-list-r#cat_2_t7_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇서브 스킬 슬롯에 대해\n서브 스킬 슬롯에도 스킬을 장착할 수 있는 속성과 레어도가 존재합니다.\n장비 가능한 스킬 종류와 레어도를 확인하고 서브 스킬로 장착할 스킬을 선택합시다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ccf7c9b259089eefd655f72e98565ef609225f4e0fe07787c5047572ffd315d",
+      "source_jp": "育成「スキル強化」",
+      "source_sha256": "7ef2ec495599048388adc56a25d536340f36acd94fcfd345a26103684eced08f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t8_title",
+        "scene/helper:helper-list-r#cat_2_t8_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "육성 「스킬 강화」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f274d8370c2742228f260ccef71de9cebd23a24e1abda4ca7eadb1578ad249fd",
+      "source_jp": "スキルにもスキル毎にレベルが存在します。\n\n（スキル強化の特徴）\nスキル強化はキャラの強化と比べて、経験値が存在しません。\n確率でレベルが１ずつ上がります。\nスキル強化毎に最大１ずつしかレベルがあがりません。\n\n◇スキル強化のやり方\nスキル強化にはスキル専用強化素材、もしくは同一スキル素材として合成する事でスキルレベルをアップする事が出来ます。\n「HOME→スキル」を選択後、キャラorスキルタブからスキルを選択します。\n素材箇所を押すと素材選択ページへ移動しますので、素材を選んで選択し強化開始を押すと開始出来ます。\n",
+      "source_sha256": "81f2c9c4882e4902cf74d698b2dc62e450ebabaeedd0a368295425824f6da5f0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t8_c0",
+        "scene/helper:helper-list-r#cat_2_t8_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬에도 스킬마다 레벨이 존재합니다.\n\n(스킬 강화의 특징)\n스킬 강화는 캐릭터 강화와 달리 경험치가 존재하지 않습니다.\n확률에 따라 레벨이 1씩 오릅니다.\n스킬 강화 1회당 최대 1씩만 레벨이 오릅니다.\n\n◇스킬 강화 방법\n스킬 강화는 스킬 전용 강화 소재 또는 동일 스킬을 소재로 합성하여 스킬 레벨을 올릴 수 있습니다.\n「HOME→스킬」을 선택한 뒤, 캐릭터 or 스킬 탭에서 스킬을 선택합니다.\n소재 칸을 누르면 소재 선택 페이지로 이동하므로, 소재를 선택하고 강화 시작을 누르면 시작할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c8064e28c293878443ea90a3d231e02915083efce07431f21b94c850ac2e9868",
+      "source_jp": "◇スキルレベルが上がると\nスキルレベルが上がるとダメージや回復などの威力が上がります。\nまたCTもチャージに関わる秒数が短くなります。\n\n◇スキル専用強化素材はどこで手に入るの？\nスキル専用強化素材を早く手に入れたい場合は、カギ付きクエストの「妖精の楽園」で入手できます。\n\n◇注意点\n・素材に使用したキャラは無くなります。\n・確率でレベルUP判定が行われるため、レベルUPしない場合でも使用した素材は無くなります。",
+      "source_sha256": "bea0e6936eb15f5ea1bbb1654d32220dcd0872c4081fff5e4adafad465190cca",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t8_c1",
+        "scene/helper:helper-list-r#cat_2_t8_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇스킬 레벨이 오르면\n스킬 레벨이 오르면 대미지나 회복 등의 위력이 상승합니다.\n또한 CT 충전에 걸리는 시간(초)도 짧아집니다.\n\n◇스킬 전용 강화 소재는 어디서 얻나요?\n스킬 전용 강화 소재를 빠르게 모으고 싶다면 열쇠 퀘스트인 「요정의 낙원」에서 입수할 수 있습니다.\n\n◇주의점\n・소재로 사용한 캐릭터는 사라집니다.\n・확률에 따라 레벨 UP 판정이 이루어지므로, 레벨 UP에 실패하더라도 사용한 소재는 사라집니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "498f05f78ba8098cbff1ad92df45a80869d8461fa5e73e3af28c15aca41eb93b",
+      "source_jp": "スキル転生",
+      "source_sha256": "195d4d12ea98842b668660c65df2d784464ad8f3517c9f67fcd0cdeb7d0e749f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t9_title",
+        "scene/helper:helper-list-r#cat_2_t9_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬 전생",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ad7a2d97f92402e2d8340867d5cae8d106c955022a9752d34194b4d377cf146",
+      "source_jp": "スキル転生とは、キャラが持っている固有スキルを取り出す機能の事です。\n\nキャラの固有スキルを取り出し、ほかのキャラのサブスキルとして使用したい場合はスキル転生を行い、固有スキルを取り出しましょう。\nキャラを進化させることで、固有スキルは固有の昇華スキルとなりますが、\nスキル転生の際取り出されるスキルは昇華前の固有スキルとなります。\n\n固有スキルを取り出されたキャラは無くなってしまいます。",
+      "source_sha256": "10a4274afb8aac6e4b539e774e220e2b2e8765ea2c597a492bfd17385c80c36c",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t9_c0",
+        "scene/helper:helper-list-r#cat_2_t9_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬 전생이란 캐릭터가 보유한 고유 스킬을 추출하는 기능입니다.\n\n캐릭터의 고유 스킬을 추출해 다른 캐릭터의 서브 스킬로 사용하고 싶을 때는 스킬 전생을 진행하여 고유 스킬을 추출합시다.\n캐릭터를 진화시키면 고유 스킬이 고유의 승화 스킬이 되지만,\n스킬 전생 시 추출되는 스킬은 승화 전의 고유 스킬이 됩니다.\n\n고유 스킬을 추출한 캐릭터는 사라집니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9c00a31e6cb28ccc717081ccac853d2b2183a987da4eeaba4885f6b72f02205",
+      "source_jp": "キャラ枠",
+      "source_sha256": "82d8cbf6dc51af9efcd8da0a28c4ffe88672ec5a8f0d29115ee0ee6355ca91ae",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t10_title",
+        "scene/helper:helper-list-r#cat_2_t10_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 칸",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d35e092f40a5a60bd76cc7c1d003d3cb070d45e6ca5d79e077c5bcd7a4b60ce1",
+      "source_jp": "キャラ枠とは、キャラを保有できる数を示すものです。\nキャラ枠がいっぱいの場合、それ以上手に入れたキャラは強制的にプレゼントボックスに送られます。\nキャラ枠がいっぱいだからといって、なくなることはありません。\n\n◇キャラ枠を拡張するメリット\n拡張させることで、所持枠が増えてより育てたいキャラを所持しておくことが出来ます。。\n\n◇キャラ枠はどこで拡張するの？\nショップのキャラ枠拡張からキャラ枠を拡張することが出来ます。\n拡張するためにはスタージェムが必要です。",
+      "source_sha256": "5fefbac5bdf381aadf6762e041aa651d573e4914e5e3e2162d7a0d6dd2b3a62d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_2_t10_c0",
+        "scene/helper:helper-list-r#cat_2_t10_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 칸이란 캐릭터를 보유할 수 있는 수를 나타냅니다.\n캐릭터 칸이 가득 찬 경우, 추가로 획득한 캐릭터는 자동으로 선물함으로 보내집니다.\n캐릭터 칸이 가득 찼다고 해서 캐릭터가 사라지지는 않습니다.\n\n◇캐릭터 칸 확장의 장점\n확장하면 보유 슬롯이 늘어나 육성하고 싶은 캐릭터를 더 많이 보유해 둘 수 있습니다.\n\n◇캐릭터 칸은 어디서 확장하나요?\n상점의 캐릭터 칸 확장에서 캐릭터 칸을 확장할 수 있습니다.\n확장하려면 스타 젬이 필요합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a86b908f0dcd6e8f404d81705cb6587d40625871af22040beebeb73340ca0b0d",
+      "source_jp": "装備",
+      "source_sha256": "1ae67cfcaf80a821cd0255763b8224b0743b26acd16a205b6883f8f786186cf6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3",
+        "scene/helper:helper-list-r#cat_3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "장비",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b181b1a92bdb4d72a6a8786dbf151e9da2fbb93a44eadf29af433d9a15eda406",
+      "source_jp": "装備の種類",
+      "source_sha256": "b4c327715878e2c2e1b1c86124e92e6035ffd3adfc4c6f460bec934342554c59",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t0_title",
+        "scene/helper:helper-list-r#cat_3_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "장비의 종류",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f104c7f7cee6f80f0f40f5ec07adba7597ec34ae102946f08f998513a1778427",
+      "source_jp": "キャラには２つの武器とアクセサリーを装備する事ができます。\n装備する事で各スターテスに補正がかかり、レアな装備であれば、専用のスキルが装備されています。またレアリティーの高いキャラには専用の武器も存在します。\n\n装備には武器とアクセサリーと２種類存在しますが、どちらにもレベルという概念はないため、その装備の素体そのままが最大値という値になります。\n\n",
+      "source_sha256": "3245f97f862a2cacf84942dd3832aeff0fa5ee6a04efd51693afe25db6af27ba",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t0_c0",
+        "scene/helper:helper-list-r#cat_3_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터에게는 무기와 액세서리 2가지를 장비할 수 있습니다.\n장비하면 각 스테이터스에 보정이 걸리며, 희귀한 장비에는 전용 스킬이 부여되어 있습니다. 또한 레어도가 높은 캐릭터에게는 전용 무기도 존재합니다.\n\n장비에는 무기와 액세서리 2종류가 존재하며, 두 가지 모두 레벨이라는 개념이 없으므로 장비 자체의 기본 성능이 곧 최대치가 됩니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "２"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16270027ecf73d29664cdad86eb27f00c2bc6a44d0c8d15b1a3cf849a5b48746",
+      "source_jp": "（武器の種類）\n武器には８種の種類があります。\n剣　…………　得意武器が剣のキャラのみ装備できる武器です。\n斧　…………　得意武器が斧のキャラのみ装備できる武器です。\n槍　…………　得意武器が槍のキャラのみ装備できる武器です。\n杖　…………　得意武器が杖のキャラのみ装備できる武器です。\n本　…………　得意武器が本のキャラのみ装備できる武器です。\n弓　…………　得意武器が弓のキャラのみ装備できる武器です。\n短剣　………　得意武器が短剣のキャラのみ装備できる武器です。\nバングル　…　得意武器が特殊のキャラのみ装備できる武器です。\n",
+      "source_sha256": "4747721dca42f7d3a62400f944909869f233eb20705f5c15e4ebaccec7752fd7",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t0_c1",
+        "scene/helper:helper-list-r#cat_3_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "(무기의 종류)\n무기에는 8가지 종류가 있습니다.\n검　…………　특기 무기가 검인 캐릭터만 장비할 수 있는 무기입니다.\n도끼　………　특기 무기가 도끼인 캐릭터만 장비할 수 있는 무기입니다.\n창　…………　특기 무기가 창인 캐릭터만 장비할 수 있는 무기입니다.\n지팡이　……　특기 무기가 지팡이인 캐릭터만 장비할 수 있는 무기입니다.\n책　…………　특기 무기가 책인 캐릭터만 장비할 수 있는 무기입니다.\n활　…………　특기 무기가 활인 캐릭터만 장비할 수 있는 무기입니다.\n단검　………　특기 무기가 단검인 캐릭터만 장비할 수 있는 무기입니다.\n뱅글　………　특기 무기가 특수인 캐릭터만 장비할 수 있는 무기입니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "８"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7fc1a3e6f0a383ee6a83a4ebb3240e8f19200f59f7e3b4106c5ebeca1afee63e",
+      "source_jp": "（アクセサリーの種類）\nアクセサリーには５種の種類が存在します。\n指輪、髪飾り、化粧、首飾り、耳飾り",
+      "source_sha256": "590a07941fbb76831933af390df6d040c04602e42c4a94f7205c2e6189ffcb3d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t0_c2",
+        "scene/helper:helper-list#cat_3_t0_c4",
+        "scene/helper:helper-list-r#cat_3_t0_c2",
+        "scene/helper:helper-list-r#cat_3_t0_c4"
+      ],
+      "entity_ref_count": 4,
+      "translation_ko": "(액세서리의 종류)\n액세서리에는 5가지 종류가 존재합니다.\n반지, 머리장식, 화장품, 목걸이, 귀걸이",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23d37a912195daefd9f502c52753ce47f3a7c6ee66350845714aa589a44df1ee",
+      "source_jp": "武器基本情報",
+      "source_sha256": "a4747bcaa5b801ece38e74a28b2ec70d823cad3226bc4beebe6077ae4b6390ae",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t1_title",
+        "scene/helper:helper-list-r#cat_3_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "무기 기본 정보",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d956b55980a6bedd87f4c36294cf7cfb7b1ad127f82153f9ffd64cd5a716df8",
+      "source_jp": "武器には攻撃力のパラメーターをあげるものが多く、キャラの得意武器の種類のみキャラには装備する事ができます。\n",
+      "source_sha256": "b7039d8ed74a560ef0a9f14edfa37c7593933b1ba1ae48886d4da9136244e54b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t1_c0",
+        "scene/helper:helper-list-r#cat_3_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "무기는 공격력 파라미터를 올려 주는 것이 많으며, 캐릭터의 특기 무기 종류만 해당 캐릭터에게 장비할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "64fa3fdfccd7a854ea26bd8618ecc2bed8ecac0e0bd1e323db964bb7041897ee",
+      "source_jp": "【レアリティ】………★1～★5までの装備が存在する。キャラとは違いレベルは無い。\n【HP】…………………キャラの耐久力の数字。0になるとバトルから離脱します。\n【攻撃力】……………数字が大きい程相手に与えるダメージが大きくなります。\n【防御力】……………数字が大きい程相手から受けるダメージが小さくなります。\n【攻撃魔力】…………数字が大きい程攻撃魔法スキルを使用した時に与えるダメージが大きくなります。\n【回復魔力】…………数字が大きい程回復補助スキルを使用した時に与える威力が大きくなります。\n【すばやさ】…………通常攻撃を行う速度。数字が多い程相手よりも早く攻撃が出来ます。\n【武器専用スキル】…武器毎に持つ特殊な技。取り外しができない。\n",
+      "source_sha256": "3a4ea96a01cda8a244b21fec11598909f8aa709afb62e77612a8e168ce01da08",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t1_c1",
+        "scene/helper:helper-list-r#cat_3_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【레어도】…………★1~★5까지의 장비가 존재합니다. 캐릭터와 달리 레벨은 없습니다.\n【HP】………………캐릭터의 내구력을 나타내는 수치. 0이 되면 배틀에서 이탈합니다.\n【공격력】…………수치가 클수록 상대에게 주는 대미지가 커집니다.\n【방어력】…………수치가 클수록 상대에게서 받는 대미지가 작아집니다.\n【공격 마력】……수치가 클수록 공격 마법 스킬을 사용했을 때 주는 대미지가 커집니다.\n【회복 마력】……수치가 클수록 회복 보조 스킬을 사용했을 때의 위력이 커집니다.\n【민첩】……………일반 공격을 행하는 속도. 수치가 높을수록 상대보다 먼저 공격할 수 있습니다.\n【무기 전용 스킬】…무기마다 보유한 특수한 기술. 해제할 수 없습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "0"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "712a387805346949d5158eb057bb6417165e282c18e100cb449f8b32a773fdea",
+      "source_jp": "◇武器の種類は大きく３種類\n\n【ノーマル武器】……得意武器種であれば誰でも装備できます。\n【専用スキル付き】…ノーマル武器に武器専用スキルが付いています。\n【キャラ固有武器】…キャラ専用の武器。固定キャラしか装備できません。",
+      "source_sha256": "2834e78c905886508bb6c01a1dbb1aac490265232fb50462cbf3188a1f6c2a6f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t1_c2",
+        "scene/helper:helper-list-r#cat_3_t1_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇무기의 종류는 크게 3종류\n\n【노멀 무기】…………특기 무기 종류가 맞으면 누구나 장비할 수 있습니다.\n【전용 스킬 보유】…노멀 무기에 무기 전용 스킬이 부여되어 있습니다.\n【캐릭터 고유 무기】…캐릭터 전용 무기. 지정된 캐릭터만 장비할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "３"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed628641f210d368687d9d83bef50a90532fddbbb887ab4c74fea27725ec5a6a",
+      "source_jp": "武器専用スキル",
+      "source_sha256": "8739c9c6538021dbf31c40dd30813453eea136d3847ee27b262ff3cd4a4e1c2c",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t2_title",
+        "scene/helper:helper-list-r#cat_3_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "무기 전용 스킬",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4955f2709d98124d25b4f73672dd2f5cfee5b0791265e496fd50eef61a2d4cce",
+      "source_jp": "武器には、武器に宿っているスキルが存在します。\n武器専用スキルとはその武器にみ宿っているスキルの事です。\n\n武器専用スキルはキャラに武器を装備させている状態でバトルに挑んだ場合に、バトル中に使用できます。\n武器専用スキルを使用したい場合、使用したいキャラに装備させてバトルに挑みましょう。\nまたキャラのスキルとは違い、武器専用スキルは取り出す事ができません。\nそのため、サブスキルとしてキャラに装備させる事は不可能です。",
+      "source_sha256": "96486e5f81cda2e0312af2a863462cc682d13fd0d5aa288f53ee5cc0756e7f95",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t2_c0",
+        "scene/helper:helper-list-r#cat_3_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "무기에는 무기에 깃들어 있는 스킬이 존재합니다.\n무기 전용 스킬이란 그 무기에만 깃들어 있는 스킬을 말합니다.\n\n무기 전용 스킬은 캐릭터에게 무기를 장비시킨 상태로 배틀에 도전했을 때 배틀 중에 사용할 수 있습니다.\n무기 전용 스킬을 사용하고 싶다면, 사용할 캐릭터에게 장비시키고 배틀에 도전합시다.\n또한 캐릭터 스킬과 달리 무기 전용 스킬은 추출할 수 없습니다.\n따라서 서브 스킬로서 캐릭터에게 장비시키는 것은 불가능합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5988cdb725d0391e94752cadf35b0a36e265d61c4bc9b9fec27a1c12a76401c1",
+      "source_jp": "キャラ固有武器",
+      "source_sha256": "55bb6b43bab7ca33a895b27b7ad1a7e827d40d6f3deeaa80ca94e440a739776a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t3_title",
+        "scene/helper:helper-list-r#cat_3_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 고유 무기",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b16a7fc33161bffc10f38c01a4a1eb30fc2ce2e35a7eea26df04e1ced2c5a2ba",
+      "source_jp": "キャラ固有武器とは、固定のキャラのみしか装備する事のできない武器の事です。\n\nキャラ専用の武器のため、そのキャラ以外のキャラが装備するはできません。\nキャラ専用の武器になるため、キャラの相性にあった長所を伸ばす性能でもあり、キャラの弱点を補うような性能でもあるため、手に入れた際は装備必須です。",
+      "source_sha256": "e6f0eed032d00e95b32bfc29e720b156179165978683a3051574ef8f74459fdf",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t3_c0",
+        "scene/helper:helper-list-r#cat_3_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 고유 무기란 지정된 캐릭터만 장비할 수 있는 무기를 말합니다.\n\n캐릭터 전용 무기이므로 해당 캐릭터 외의 캐릭터는 장비할 수 없습니다.\n캐릭터 전용 무기인 만큼 캐릭터와의 상성에 맞춰 장점을 살려 주거나 약점을 보완해 주는 성능을 지니고 있으므로, 획득했다면 필수로 장비하는 것이 좋습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14695b1af582b7fd87331a60c5f3410a6c4a8c751a2e2dd435272378e97c1a19",
+      "source_jp": "アクセサリー",
+      "source_sha256": "153efbde2506fca611cf91c6880565d922130a171d0a437a75a2938d66040e00",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t4_title",
+        "scene/helper:helper-list-r#cat_3_t4_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "액세서리",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9389f5a93f24c0c324164bf649a1aab20749de4131e210762c02bc7487c5a136",
+      "source_jp": "アクセサリーにはパラメーターも上がるが、デバフから守る効果が多くあります。\n武器とは違い、全キャラ誰でも装備する事が可能です。\n\n【レアリティ】………★1～★5までの装備が存在する。キャラとは違いレベルは無い。",
+      "source_sha256": "472678f15cdf366eb135ec31976c2d6ad11314279983db67da66af8d6e956b26",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t4_c0",
+        "scene/helper:helper-list-r#cat_3_t4_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "액세서리는 파라미터도 올라가지만, 디버프로부터 보호해 주는 효과가 많습니다.\n무기와 달리 모든 캐릭터가 제한 없이 장비할 수 있습니다.\n\n【레어도】………★1~★5까지의 장비가 존재합니다. 캐릭터와 달리 레벨은 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "38e4cdcc912ea93e95dea0a4b7d2acd89548d3bdd7f6c23ca2159e2a013efe0d",
+      "source_jp": "【HP】…………………キャラの耐久力の数字。0になるとバトルから離脱します。\n【攻撃力】……………数字が大きい程相手に与えるダメージが大きくなります。\n【防御力】……………数字が大きい程相手から受けるダメージが小さくなります。\n【攻撃魔力】…………数字が大きい程攻撃魔法スキルを使用した時に与えるダメージが大きくなります。\n【回復魔力】…………数字が大きい程回復補助スキルを使用した時に与える威力が大きくなります。\n【すばやさ】…………通常攻撃を行う速度。数字が多い程相手よりも早く攻撃が出来ます。\n【状態異常耐性】……アクセサリーの主な特徴は状態異常の耐性が上がることです。",
+      "source_sha256": "350b2eff23e317470562a85fb98aff522e18a3e3342ca9d79bb7d85c00718e99",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t4_c1",
+        "scene/helper:helper-list-r#cat_3_t4_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "【HP】…………………캐릭터의 내구력을 나타내는 수치. 0이 되면 배틀에서 이탈합니다.\n【공격력】……………수치가 클수록 상대에게 주는 대미지가 커집니다.\n【방어력】……………수치가 클수록 상대에게서 받는 대미지가 작아집니다.\n【공격 마력】………수치가 클수록 공격 마법 스킬을 사용했을 때 주는 대미지가 커집니다.\n【회복 마력】………수치가 클수록 회복 보조 스킬을 사용했을 때의 위력이 커집니다.\n【민첩】………………일반 공격을 행하는 속도. 수치가 높을수록 상대보다 먼저 공격할 수 있습니다.\n【상태이상 내성】…액세서리의 주요 특징은 상태이상 내성이 올라간다는 점입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b9c500f803ab3b3d373c4a7804c7e34d383388957730070259bf11eef324dfd",
+      "source_jp": "装備枠",
+      "source_sha256": "5bde00e40fe1645b7a811594f371ec8f22602f36636d814fdd74ed9f3e940905",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t5_title",
+        "scene/helper:helper-list-r#cat_3_t5_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "장비 슬롯",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0d17f46fb9f8b4b4986d9770b763d872d71daef53408840b5bba5c7c6768c56",
+      "source_jp": "装備枠とは、装備を保有できる数を示すものです。\n装備枠にはそれぞれ武器枠とアクセ枠があります。\n武器枠・アクセ枠共にいっぱいの場合、それ以上武器・アクセを増やす事ができなくなってしまいます。\n\n◇武器枠・アクセ枠を拡張する\nそのために拡張機能がついており、武器枠・アクセ枠を拡張させたい場合、装備枠を拡張で共に拡張して保有数を増やす事ができます。\n装備枠を増やす場合は、スタージェムが必要となります。\n\n◇装備枠がいっぱいの場合に表示されます。\n装備枠いっぱいの状態で装備を手に入れた場合、プレゼントボックスに内に保管され、プレゼントボックスより受け取りに行く事が可能です。\nその際は装備枠を空けた状態で受け取りに行きましょう！",
+      "source_sha256": "cbadca3532bcf1e5ab1719df1a24744ba94cea973036f8e8033ca23c3f59c6c6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_3_t5_c0",
+        "scene/helper:helper-list-r#cat_3_t5_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "장비 슬롯이란 장비를 보유할 수 있는 수를 나타냅니다.\n장비 슬롯에는 각각 무기 슬롯과 액세서리 슬롯이 있습니다.\n무기 슬롯·액세서리 슬롯 모두 가득 찬 경우, 그 이상 무기·액세서리를 늘릴 수 없게 됩니다.\n\n◇무기 슬롯·액세서리 슬롯 확장하기\n이를 위해 확장 기능이 제공되며, 무기 슬롯·액세서리 슬롯을 늘리고 싶을 때는 장비 슬롯 확장으로 함께 확장하여 보유 수를 늘릴 수 있습니다.\n장비 슬롯을 늘릴 때는 스타 젬이 필요합니다.\n\n◇장비 슬롯이 가득 찬 경우 표시됩니다.\n장비 슬롯이 가득 찬 상태에서 장비를 획득하면 선물함에 보관되며, 선물함에서 수령할 수 있습니다.\n그럴 때는 장비 슬롯을 비운 상태에서 수령하도록 합시다!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "696cae65bfe4498647c54bfddddc9fdc8f99523826c1da38aa1f2a4239a6a30e",
+      "source_jp": "戦闘",
+      "source_sha256": "03fa1b51ce2207cd58bcf28323809fe145ec72afb9bcfebdfa750db9295daf18",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4",
+        "scene/helper:helper-list-r#cat_4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전투",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9ceea31e5b1a8763edb124359d1bf79cb8da15f91b7243ca7af77486e7a31f94",
+      "source_jp": "戦闘概要",
+      "source_sha256": "07aa615c2c61c4ee3b2b006123c2d5cad1ac8cdcb8f2159a4ed5f839ba223cc6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t0_title",
+        "scene/helper:helper-list-r#cat_4_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전투 개요",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e79445da7e37c1183125ff7b2f28e3568d16a4c6dc73bcee9d31d310c2e0c5d4",
+      "source_jp": "クエスト選択後、出発するを押すとバトルが始まります。\n自パーティー６人＋フレンド１人の最大合計７人でバトルに挑みます。\nバトルスタート時は最大５人がバトルに出ていて、２人は控えに回っています。\nバトルに出ているキャラのHPが０になった場合、２人控えの内、１名がバトルに入れ替わりで参加します。\n\n全ての敵のHPを0にすると勝利、味方パーティー（最大７人）のHPが０になると敗北となります。\n戦闘に勝利すると経験値(プレイヤー、キャラ共に)やゴールド、アイテム等が手に入ります。\n",
+      "source_sha256": "e4381c2687c619d84de33b2cd7a5e074bf43d40bdfd5829d37d7ba28b95f9fd4",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t0_c0",
+        "scene/helper:helper-list-r#cat_4_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "퀘스트 선택 후 출발하기를 누르면 배틀이 시작됩니다.\n내 파티 6명 + 친구 1명, 최대 총 7명으로 배틀에 도전합니다.\n배틀 시작 시에는 최대 5명이 전장에 나서며, 2명은 대기 멤버로 배치됩니다.\n전장에 나와 있는 캐릭터의 HP가 0이 되면 대기 중인 2명 중 1명이 교체되어 배틀에 참가합니다.\n\n모든 적의 HP를 0으로 만들면 승리하며, 아군 파티(최대 7명)의 HP가 모두 0이 되면 패배합니다.\n전투에서 승리하면 경험치(플레이어, 캐릭터 모두)와 골드, 아이템 등을 얻을 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "６",
+          "１",
+          "７",
+          "５",
+          "２",
+          "０",
+          "0"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57402139fe60828aea65902b114e87b70a488a1a35334b8f5beceed20f1705fe",
+      "source_jp": "◇戦闘の流れ\n戦闘開始→ウェーブバトルもしくはボスバトル→勝利or敗北→戦闘終了→リザルト(戦闘結果)\n\n◇攻撃順番\nオートバトルで攻撃を行います。\nその際の順番はパラメーターの「すばやさ」値の高い順に通常攻撃を行います。\nスキルはスキルを使用した際に通常攻撃に割り込む形で発動されます。\n\n◇オートターン進行\nターン進行は敵味方問わず１キャラが１回通常攻撃を行ったら１ターン消費。",
+      "source_sha256": "833ae7d058e90742910bb570f590e6cd232942f3bbe489d08f2cbb0780d715ac",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t0_c1",
+        "scene/helper:helper-list-r#cat_4_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇전투의 흐름\n전투 시작→웨이브 배틀 또는 보스 배틀→승리 or 패배→전투 종료→리절트(전투 결과)\n\n◇공격 순서\n오토 배틀로 공격을 진행합니다.\n이때 공격 순서는 파라미터의 「민첩」 수치가 높은 순서대로 일반 공격을 행합니다.\n스킬은 스킬을 사용했을 때 일반 공격 사이에 끼어드는 형태로 발동됩니다.\n\n◇오토 턴 진행\n턴 진행은 적과 아군에 관계없이 캐릭터 1명이 일반 공격을 1회 행하면 1턴이 소비됩니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c9e22b0834e211f3df70d2b474824a839b434c98cbd70ceb726b61cd7ba31ec",
+      "source_jp": "戦闘画面説明",
+      "source_sha256": "72bcf955ad646fb06964f1452b0e340ef3b3cff47bbbc453fffa2558f7b958e9",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t1_title",
+        "scene/helper:helper-list-r#cat_4_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전투 화면 설명",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ca669939dc054ea1684b78824e0d25277b2e33c0056d093d20c4be816620022",
+      "source_jp": "①　スキル\nクリックする事でスキルを発動出来ます。\nスキル毎にCTが設定されており、CTが満タンになるとスキルを発動することが出来ます。\nスキルを発動後、チェイン受付時間があり、そのチェイン受付時間内に、ほかのキャラがスキルを使った場合、チェインが発生します。\nスキルは最大５個までチェインすることができます。\nスキルをチェインすることで、チェインスキルのゲージが溜まり、右側にある「チェインスキル発動」ボタンをクリックにて使うことが出来ます。\n",
+      "source_sha256": "307a0ac38297712e32fc46f097c6f3e3621029f107ce970b66901f9e7fe62816",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t1_c1",
+        "scene/helper:helper-list-r#cat_4_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "①　스킬\n클릭하면 스킬을 발동할 수 있습니다.\n스킬마다 CT가 설정되어 있으며, CT가 가득 차면 스킬을 발동할 수 있습니다.\n스킬 발동 후에는 체인 입력 시간이 주어지며, 그 시간 내에 다른 캐릭터가 스킬을 사용하면 체인이 발생합니다.\n스킬은 최대 5개까지 체인할 수 있습니다.\n스킬을 체인하면 체인 스킬 게이지가 차오르며, 오른쪽에 있는 「체인 스킬 발동」 버튼을 클릭하여 사용할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80d9c85929f9a27d388a2b44b5d37dfe9aa520f6ed44853eda3baa50dfaa8b7b",
+      "source_jp": "スキルは、１キャラ最大５個までセットすることができます。\n１個使用すると、他のスキルCTは減少しますので、バトルでは戦略を考えて\nスキルを有効的に使いましょう！\n\n②　チェインスキル発動\nスキルをチェインすることで、チェインスキルを発動する為のゲージが溜まっていきます。\nゲージが満タンになると、超攻撃「チェインスキル」を使うことができ、敵への大ダメージが期待できます。\n\n③　属性アンコンとHPバー\nキャラの属性とHPの残りを表すバー。\n敵味方共に表示されており、相性を見抜き、残りのHPを計算することが出来ます。\n",
+      "source_sha256": "85cf47abfdfb16f5b837340f23785aba516811ba19c753d9aff774621ea6cfe0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t1_c2",
+        "scene/helper:helper-list-r#cat_4_t1_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬은 캐릭터 1명당 최대 5개까지 장착할 수 있습니다.\n1개를 사용하면 다른 스킬의 CT가 감소하므로, 배틀에서는 전략을 세워\n스킬을 효과적으로 사용합시다!\n\n②　체인 스킬 발동\n스킬을 체인하면 체인 스킬을 발동하기 위한 게이지가 차오릅니다.\n게이지가 가득 차면 초강력 공격 「체인 스킬」을 사용할 수 있어 적에게 큰 대미지를 기대할 수 있습니다.\n\n③　속성 아이콘과 HP 바\n캐릭터의 속성과 남은 HP를 나타내는 바.\n적과 아군 모두 표시되므로 상성을 파악하고 남은 HP를 가늠할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１",
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de43464c677e97f353b9be83b948247245867cfcf00d82752453336fe576ca56",
+      "source_jp": "④　WAVE\n現在のWAVE数と最大WAVE数。\n\n⑤　倍速\n戦闘スピードを調整出来ます。\n\n⑥オートチェイン\nチェインスキルゲージが溜まった際にチェインスキルの使用を手動かオートか選べます。\n\n⑦　オートスキル\nスキルCTが溜まったスキルの使用を手動かオートか選べます。\n\n⑧　設定マーク\n戦闘を中断できます。中断中はリタイアか再開かを選べます。\n\n⑧　ドロップ\n敵がドロップしたゴールド、キャラクター、アイテムの数。\n\n⑨　属性相性図\n属性アイコンを確認して、アイコン確認を行いましょう\n",
+      "source_sha256": "8ecb06bb323055c4a814b815c27c55b059a57bb6e868ed0e6cf61e3bbecb1772",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t1_c3",
+        "scene/helper:helper-list-r#cat_4_t1_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "④　WAVE\n현재 WAVE 수와 최대 WAVE 수.\n\n⑤　배속\n전투 속도를 조절할 수 있습니다.\n\n⑥오토 체인\n체인 스킬 게이지가 찼을 때 체인 스킬 사용을 수동으로 할지 오토로 할지 선택할 수 있습니다.\n\n⑦　오토 스킬\n스킬 CT가 찬 스킬의 사용을 수동으로 할지 오토로 할지 선택할 수 있습니다.\n\n⑧　설정 마크\n전투를 일시 중단할 수 있습니다. 중단 중에는 포기할지 재개할지 선택할 수 있습니다.\n\n⑧　드롭\n적이 드롭한 골드, 캐릭터, 아이템의 수.\n\n⑨　속성 상성도\n속성 아이콘을 보고 상성을 확인합시다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a65bf285c32c8d87d9e733ae23e2b849a8d2d18608006456bf4e7c1016aa71f0",
+      "source_jp": "⑪　どうぐ\nどうぐをセットしてバトルを開始した場合、どうぐ専用のCTがあり、\nCTが溜まるとどうぐを使用することが出来ます。\n最大４つまで持っていくことが出来ますが、１つ使用すると、CTが０になり、CTが再度溜まるとどうぐを使用することが出来ます。",
+      "source_sha256": "c1dc9b6cad3a91d7e53b6aaad2be140c34339a7ecc5f59aba562e74dfe452b01",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t1_c4",
+        "scene/helper:helper-list-r#cat_4_t1_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "⑪　도구\n도구를 장착하고 배틀을 시작한 경우 도구 전용 CT가 있으며,\nCT가 차면 도구를 사용할 수 있습니다.\n최대 4개까지 가져갈 수 있으며, 1개를 사용하면 CT가 0이 되고 다시 CT가 차면 도구를 사용할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "４",
+          "１",
+          "０"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88f4bda2a03ebdfaf19d21ac364db18442dbb3b1b2c7b465d879b4e644f5abb5",
+      "source_jp": "バフ・デバフ（状態異常）",
+      "source_sha256": "fc10fc451fe4b33f3e32fe34845110f87ccd1db0dac8a195616791829ddefa19",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t2_title",
+        "scene/helper:helper-list-r#cat_4_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "버프·디버프(상태이상)",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2dbddf140fd3490d1ffcef27e3cfacb87632fe942bd11f7e79ef21135a8dd6fa",
+      "source_jp": "戦闘では様々なバフ・デバフ（状態異常）があり戦闘の戦況を左右します。\n\n◇基本的な状態異常の種類",
+      "source_sha256": "9fb9b366a9a5c50ec70edfd48c159f53025bafb61067f4b7278f2d25db85c35e",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t2_c0",
+        "scene/helper:helper-list-r#cat_4_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전투에는 다양한 버프·디버프(상태이상)가 존재하여 전황을 좌우합니다.\n\n◇기본적인 상태이상의 종류",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2745de678d651ef5f24b76f92f4c050bdb28284b1ad458faad8d00d806b4194",
+      "source_jp": "\n◇基本的なデバフの種類",
+      "source_sha256": "3237872a5f282eb6783af6752dc94497b878397115ae2eba8dc21f889125ae3a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t2_c2",
+        "scene/helper:helper-list-r#cat_4_t2_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "\n◇기본적인 디버프의 종류",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2158e7fb464bff9dfba1e35dd1260c216e9dee6bca18085acfd19c1f98b67b23",
+      "source_jp": "\n◇基本的なバフの種類",
+      "source_sha256": "84d927fc262322ebca7e30d131c8319423ac39cc8f07a37d21c1f72618dc62fa",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t2_c4",
+        "scene/helper:helper-list-r#cat_4_t2_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "\n◇기본적인 버프의 종류",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "644e42e33991f744e996cfc863fd939a9bb74933b5bae198de65ff395a681a33",
+      "source_jp": "\nこの他にも複合されたバフやデバフがあり、組合せや使うタイミングで戦闘を有利に進める事が出来ます。",
+      "source_sha256": "cee5e76088c33055a46c39966c0361b23df934d6e9de5755e165125a6c3aad27",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t2_c6",
+        "scene/helper:helper-list-r#cat_4_t2_c6"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "\n이 밖에도 복합적인 버프와 디버프가 있으며, 조합과 사용 타이밍에 따라 전투를 유리하게 이끌 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b5c76915bcdbea444e5e252f33091ebebf16864f3a3489f041b80c1683491b67",
+      "source_jp": "スキルチェイン",
+      "source_sha256": "f8d7b9ace581bd34a76a1e4affb3d3eae8f35104440b19590579f79cc3851d5f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t3_title",
+        "scene/helper:helper-list-r#cat_4_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬 체인",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f167697f54edb232564c11903e3a2212e2d4499dfd652ac1a864d19b3df93210",
+      "source_jp": "スキルをチェインさせると２つの効力！\n\nクリックする事でスキルを発動出来ます。\nスキル毎にCTが設定されており、CTが満タンになるとスキルを発動することが出来ます。\nスキルを発動後、チェイン受付時間があり、そのチェイン受付時間内に、ほかのキャラがスキルを使った場合、チェインが発生します。\nスキルは最大５個までチェインすることができます。\n",
+      "source_sha256": "c748464d1501d5e2fd9ad78b7415fcfd8595857a5490f53da455d8638552c590",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t3_c0",
+        "scene/helper:helper-list-r#cat_4_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬을 체인시키면 2가지 효과가!\n\n클릭하면 스킬을 발동할 수 있습니다.\n스킬마다 CT가 설정되어 있으며, CT가 가득 차면 스킬을 발동할 수 있습니다.\n스킬 발동 후에는 체인 입력 시간이 주어지며, 그 시간 내에 다른 캐릭터가 스킬을 사용하면 체인이 발생합니다.\n스킬은 최대 5개까지 체인할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "２",
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f19fecd9e9377cdf97fed57a6555ee0a0c1aea9853282bca49f67505b1bc7f3c",
+      "source_jp": "◇スキルをチェインで発動CTが溜まる！\nスキルをチェインすることで、チェインスキルのゲージが溜まり、右側にある「チェインスキル発動」ボタンをクリックにて使うことが出来ます。\n\n◇スキルのチェインを連続させることでダメージ量UP！\n2チェイン　→　1.2倍\n3チェイン　→　1.3倍\n4チェイン　→　1.4倍\n5チェイン　→　1.5倍",
+      "source_sha256": "1ba14ae1e274768a7d22d1d84e38c4eead12b5f673a0d838f88d7899a51e69a0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t3_c1",
+        "scene/helper:helper-list-r#cat_4_t3_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇스킬 체인으로 발동 게이지 충전!\n스킬을 체인하면 체인 스킬 게이지가 차오르며, 오른쪽에 있는 「체인 스킬 발동」 버튼을 클릭하여 사용할 수 있습니다.\n\n◇스킬 체인을 연속으로 이어 가면 대미지량 UP!\n2체인　→　1.2배\n3체인　→　1.3배\n4체인　→　1.4배\n5체인　→　1.5배",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1.2",
+          "3",
+          "1.3",
+          "4",
+          "1.4",
+          "5",
+          "1.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "405c0b51d2d8bff6f0678ac7c32a42ca9c847d0f2caff6216e436edad14f44aa",
+      "source_jp": "チェインスキル",
+      "source_sha256": "0ab84c965bb63cc0ef0966dd633ea04f40383e282536edaa17698c30ff38865f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t4_title",
+        "scene/helper:helper-list-r#cat_4_t4_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "체인 스킬",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d998412830af0c9a4d1cf412e6f80edfee77c071af862b6a3e431242c682e30e",
+      "source_jp": "スキルをチェインさせると発動ボタンがMAXになります。\nそこで発動できるのが「チェインスキル」です。\n\n",
+      "source_sha256": "f25de5011e1daf68add4256a9458c8642b526924710b3022f67f05266f6667e6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t4_c0",
+        "scene/helper:helper-list-r#cat_4_t4_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "스킬을 체인시키면 발동 버튼이 MAX가 됩니다.\n이때 발동할 수 있는 것이 바로 「체인 스킬」입니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c3b8c21b5f5000b8b826331f175c21ae5ec49db6887c8c1a6b8b38d42fd560c",
+      "source_jp": "チェインスキルはリーダーキャラの属性に応じた強力スキルです。",
+      "source_sha256": "c4192093ab31a46addf0855c5fb5daa88afdca1fb22dcfc110c1603fa690f9be",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_4_t4_c1",
+        "scene/helper:helper-list-r#cat_4_t4_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "체인 스킬은 리더 캐릭터의 속성에 따른 강력한 스킬입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "002f2ad20ac99f84ced53c233e1369cfeb837334f916131f09e1eba763b4926d",
+      "source_jp": "ホーム画面",
+      "source_sha256": "d73822b0e8036f704d4f4701bfe93a98f76b73b90cec8626e4b114fed721da00",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5",
+        "scene/helper:helper-list-r#cat_5"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "홈 화면",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d88da76633c8cf2cc2ec5350b435ed49da4cc78f23033b3f85ed794f41e78d25",
+      "source_jp": "画面説明",
+      "source_sha256": "6f47949c82c9e025b4258bd7f76786ffb0ce1ea14b6fc8061bd9fa14c3d5d306",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_title",
+        "scene/helper:helper-list-r#cat_5_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "화면 설명",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "da41bbee86d7534f15f602858bfddfbf4ee1b0c250f8434a7350f901005e48e1",
+      "source_jp": "①プレイヤーランク\n100％までゲージが溜まるとプレイヤーランクが上がります。\n",
+      "source_sha256": "b0edf91136654df6218a3cc91ea16da392571958b8a8c3d7e32a42a95f4cb125",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c1",
+        "scene/helper:helper-list-r#cat_5_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "①플레이어 랭크\n게이지가 100%까지 차면 플레이어 랭크가 오릅니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a6116a9c5fe6dae578b2088c5d11603aa5eb2767a8097728ecbeb4c835bba62c",
+      "source_jp": "②AP\nものがたりを進行する際に使用します。3分間で1回復します。\n",
+      "source_sha256": "a92d3f400eb63d32224db744dab43b96eec514845c040bc068875aa1b0ac7cf3",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c2",
+        "scene/helper:helper-list-r#cat_5_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "②AP\n이야기를 진행할 때 사용합니다. 3분마다 1 회복됩니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21dcac239def819f16568435e9522902c6639578dc74d6972a718cf4d4ecdccd",
+      "source_jp": "③BP\nレイドに行く際に使用します。30分間で1回復します。\n",
+      "source_sha256": "ed25b7d9f703684d338ebc59a59de05a942f52a03316eed013511cf2f3395360",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c3",
+        "scene/helper:helper-list-r#cat_5_t0_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "③BP\n레이드에 참여할 때 사용합니다. 30분마다 1 회복됩니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "500ae6ea92fa58fd706ee33c19faba41bcd3f6e73f1ff35c046569ff34a847fa",
+      "source_jp": "④各所持数と所持枠\nキャラ・武器・アクセサリー・スキルの所持数と所持枠\n",
+      "source_sha256": "1b18827230e7e8eba6b27aa3e030f8635870728be2bcf0b0460bb5e0228c0463",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c4",
+        "scene/helper:helper-list-r#cat_5_t0_c4"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "④각 보유 수와 보유 슬롯\n캐릭터·무기·액세서리·스킬의 보유 수와 보유 슬롯\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cf71b8f49d98604508618484b92bada9b8410d664f74e195231dd3511db2740",
+      "source_jp": "⑤スタージェム・ゴールド\nガチャを回したり、APやBPの回復、キャラや装備の所持枠の拡張に使えるスタージェム数と現在所持しているゴールド。\n",
+      "source_sha256": "6d4bdc43c350ac2fc8e250d8f44eb46e25868d9e8bfc7394580d5d50582870c1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c5",
+        "scene/helper:helper-list-r#cat_5_t0_c5"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "⑤스타 젬·골드\n가챠를 뽑거나 AP·BP 회복, 캐릭터 및 장비의 보유 슬롯 확장에 사용할 수 있는 스타 젬 수와 현재 보유 중인 골드.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c686459aa79b135add71b247e0b7c1fa1f209ddde0fab71a89bcf1d8fea7029",
+      "source_jp": "⑥メニュー\n闇市・図鑑・持ち物一覧・ヘルプ・売却・設定・シリアルコード入力機能などの機能があり、確認や各種変更が出来ます。",
+      "source_sha256": "e66e279387aabb9f33e3564cd8db8ca555e2bb8b627e7c41bf4b1423d39084cb",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_5_t0_c6",
+        "scene/helper:helper-list-r#cat_5_t0_c6"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "⑥메뉴\n암시장·도감·소지품 목록·도움말·판매·설정·시리얼 코드 입력 기능 등이 있으며, 각종 확인 및 변경을 할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bddcfdd80ca97dc366bd17440928f9420df056652218cc088bb0652272d6fd73",
+      "source_jp": "物語",
+      "source_sha256": "846c39b0bcb51f41f7a9b92e4d3452d15b86f3e1cd153f8d3d2ba8ef55219731",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6",
+        "scene/helper:helper-list-r#cat_6"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "이야기",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "53561e87104f99701d2cf760b3590ec3f6fcd745ffeea8b790c3a452879e27eb",
+      "source_jp": "メインストーリー",
+      "source_sha256": "83c1e0d5ae51811c7b09010fb6da20e276ee478ea77cb4005b8844c040eb1280",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6_t0_title",
+        "scene/helper:helper-list-r#cat_6_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "메인 스토리",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ef29deaf51abecd1b352edc81fd4e2aff6557e1c5902430123a080d727dc8bc9",
+      "source_jp": "メインストーリーは「オトギフロンティア」の壮大な世界を冒険します。\n様々なオトギノクニの住人との出会いや世界異変の真実に迫るおとぎ話の女の子たちと共に冒険しましょう。\n\n◇メインストーリーの進め方\n「ものがたり→大陸マップ」を選択後、ステージとクエストを選択する事でメインストーリーに出発出来ます。\nメインストーリーに出発するにはAPを使用します。\n",
+      "source_sha256": "5d89d1d334fe1f1e0b758e496e24c0c891b996dac3266a8efc225d33a7741b2d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6_t0_c0",
+        "scene/helper:helper-list-r#cat_6_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "메인 스토리에서는 「오토기 프론티어」의 장대한 세계를 모험합니다.\n다양한 오토기노쿠니 주민들과의 만남과 세계 이변의 진실에 다가가는 동화 속 소녀들과 함께 모험을 떠납시다.\n\n◇메인 스토리 진행 방법\n「이야기→대륙 맵」을 선택한 뒤, 스테이지와 퀘스트를 선택하면 메인 스토리로 출발할 수 있습니다.\n메인 스토리로 출발하려면 AP를 사용합니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "415f916d009fdc69fbd056fae5d6a90990a7b2b8fce903909961e2a9e01d0268",
+      "source_jp": "◇クリア報酬とミッション\nメインストーリーをクリアするとクリア報酬が貰えます。ミッションという条件をクリアしても報酬が貰えます。",
+      "source_sha256": "85f8c1eff12af3d7e6eed26a5cf2103d14590a5ebccaa59c8a292a922e99ac10",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6_t0_c1",
+        "scene/helper:helper-list-r#cat_6_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇클리어 보상과 미션\n메인 스토리를 클리어하면 클리어 보상을 받을 수 있습니다. 미션 조건을 달성해도 보상을 받을 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e66394280bd6a812bac13675660b8a59544155864dbe1df2a3fdf4b9c697266f",
+      "source_jp": "キャラエピソード",
+      "source_sha256": "d00d74aac9378d06f439b5cd39d2dec90d86e800ac6230a74fd670d85ca7ce1d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6_t1_title",
+        "scene/helper:helper-list-r#cat_6_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 에피소드",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcfdfa581cf44bf8c6372ca0ec8ef5da7222e6c27e32d6de8b61e0f4425cff48",
+      "source_jp": "◇キャラエピソードとは\nオトギ話の女の子達とのもう1つの物語。\n「ifストーリー」が楽しめるコンテンツとなります。\n\n過去にあった出来事やおとぎ話の実際の裏側などおとぎ話の本編では語られた事のないアナザーストーリーをプレイヤーの皆様にお届けいたします。",
+      "source_sha256": "79101dc0270bc999e6377e0a315f6b6526bf4ec7ac6866e0b918a22d75bd1c2d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_6_t1_c0",
+        "scene/helper:helper-list-r#cat_6_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇캐릭터 에피소드란\n동화 속 소녀들과의 또 다른 1가지 이야기.\n「if 스토리」를 즐길 수 있는 콘텐츠입니다.\n\n과거에 있었던 일이나 동화의 숨겨진 뒷이야기 등 본편에서는 다뤄지지 않았던 어나더 스토리를 플레이어 여러분께 선사합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee98c8044e4ec0cf6c3368b99186332ba2d8f55768dd5a0445cea21828d45fd9",
+      "source_jp": "クエスト",
+      "source_sha256": "5c50162a1facc09a3407a54ebef9978298825b241beac4e2eb8f2bf178579f5f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_7",
+        "scene/helper:helper-list-r#cat_7"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "퀘스트",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8a5242f5606b81e633bad95aef3dc196783677805e4a571bbbd5a54fad556a0f",
+      "source_jp": "曜日クエスト",
+      "source_sha256": "7baf59ca6897eb7c1a6fda2f09ffb16dcabf442524c2a9c28564330cf0670805",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_7_t0_title",
+        "scene/helper:helper-list-r#cat_7_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "요일 퀘스트",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e17bf61470f5a5abe132af66e8aa4046ec029005f9aa8c8daaa39929c6bfb371",
+      "source_jp": "曜日クエストとは曜日により移動することのできるクエストが異なります。",
+      "source_sha256": "9ad6fd5724751721beeb0ed183cd41bc00b4e830afdefcff3e5231d46dfd4f96",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_7_t0_c0",
+        "scene/helper:helper-list-r#cat_7_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "요일 퀘스트란 요일에 따라 입장할 수 있는 퀘스트가 달라지는 콘텐츠입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c3c5da1ad6fe25df1391e4b3f6469a7d121a443522eb83075758d1cc841be9b",
+      "source_jp": "カギ付きクエスト",
+      "source_sha256": "d652458d30c03dfe8bcc6f6b35faa5c7ea9da6906a60f98b45b6a84d6085bfa3",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_7_t1_title",
+        "scene/helper:helper-list-r#cat_7_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "열쇠 퀘스트",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6d176eed3e186918dd1f70cf0bb52a07f1cbc7f2f2e23f7562d43a4b9d937b92",
+      "source_jp": "カギ付きクエストは鍵を使用して、あらゆるドロップアイテムを獲得する特別なクエストです。\nクエスト毎に入手できるアイテムやゴールドなど集中的に入手したい場合におすすめなお得なクエストです。",
+      "source_sha256": "80a43171ce21578f47bef4d51f3fc209fe40258be77f0cfb8b745cd307566793",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_7_t1_c0",
+        "scene/helper:helper-list-r#cat_7_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "열쇠 퀘스트는 열쇠를 사용하여 다양한 드롭 아이템을 획득하는 특별한 퀘스트입니다.\n퀘스트별로 획득할 수 있는 아이템이나 골드 등을 집중적으로 모으고 싶을 때 추천하는 유익한 퀘스트입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14116b8742a051e3e674a0064f29b37c2f9fb755e19300bb28e1b28c1877a516",
+      "source_jp": "イベント",
+      "source_sha256": "8092ea181101f1490818cf0373a616acb312537ac8b1774ffc0862c5b55b149d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8",
+        "scene/helper:helper-list-r#cat_8"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "이벤트",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f049ef98fc255f3145fab25beee212b2671d8822833bfbe401acdc0af5d38d09",
+      "source_jp": "各種イベントについて",
+      "source_sha256": "f475870def756e142b885ba1ed83f7a413fc0e17d93c4773df09cc0798587024",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t0_title",
+        "scene/helper:helper-list-r#cat_8_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "각종 이벤트에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb6e6f9cd85d19860c3b4c91a4c34d4654b8b74d060ea4fa4bb5849c4d7011ae",
+      "source_jp": "オトギフロンティアでは、様々なイベントが用意されています。\n期間限定のイベントではクエストを周回して交換アイテムをゲットするようなタイプやクエストをクリアして報酬を受け取るものなど様々なイベントを用意しています。\nイベントでしか手に入れることのできない限定キャラやスキル、武器、アクセサリーなどがあり、とても希少なものばかりです。\n",
+      "source_sha256": "2a7a6903800259c2f95be07bdb9a97e0c80759079bd8f4caac4ad833449eb4b6",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t0_c0",
+        "scene/helper:helper-list-r#cat_8_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기 프론티어에는 다양한 이벤트가 준비되어 있습니다.\n기간 한정 이벤트로는 퀘스트를 반복 플레이해 교환 아이템을 모으는 방식이나, 퀘스트를 클리어하고 보상을 받는 방식 등 다채로운 이벤트가 마련되어 있습니다.\n이벤트에서만 얻을 수 있는 한정 캐릭터와 스킬, 무기, 액세서리 등이 있으며 모두 매우 희귀한 보상들입니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cec96d564e91dfd76c283eed761d0272e785937b3cd027e02cad0711038610b0",
+      "source_jp": "季節もののネタや個性あふれるキャラクターの掛け合いなども含めて、\n\n魅力あふれるコンテンツです。",
+      "source_sha256": "9a38685a53f6bd7ddcf21eab1f621804ad080379970d6e53694580352c553ecc",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t0_c1",
+        "scene/helper:helper-list-r#cat_8_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "계절감 넘치는 소재와 개성 만점 캐릭터들의 티키타카까지 더해져,\n\n매력이 가득한 콘텐츠입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "366b9bee704a17e32bb58bc20590e76c536d82a01f41a92762cbf19ffd1ab72a",
+      "source_jp": "ディマイト討伐戦",
+      "source_sha256": "fe83a78046a25d491b3020c7106438323b0d6428753b15bae1801cb497068671",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t1_title",
+        "scene/helper:helper-list-r#cat_8_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "디마이트 토벌전",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a8f1e8b11340883a7a444ec62d2f8b316dc73d460f161e1100da3cd196872a8",
+      "source_jp": "目的はボスが持っているスキルを手に入れること！\n強ボスを倒しボスの持っているスキルをドロップしよう！",
+      "source_sha256": "2a825e6e583aa2e51f55db382b5961fdbecbfc0a4419ddf8fd9a6c94588b2247",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t1_c0",
+        "scene/helper:helper-list-r#cat_8_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "목표는 보스가 가진 스킬을 손에 넣는 것!\n강력한 보스를 쓰러뜨리고 보스가 보유한 스킬을 드롭으로 획득하자!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "263de878af946f04be1cc39594820940d229f1258e201030a91709dad3bc4e17",
+      "source_jp": "ユニゾンについて",
+      "source_sha256": "aafecaff2c04a059347b0eb25521bae9eef796450da1a947e9b8ab8e26c29eef",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t2_title",
+        "scene/helper:helper-list-r#cat_8_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "유니즌에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "829e16b88532689f64829acc1c8afe16caa4fd8a1c325bbaa4189532fe751be5",
+      "source_jp": "レイドについて",
+      "source_sha256": "8cf1f3a7fb9ae313d3db3035393604646f01606ce6afc36cfbc896f6fdf16dd9",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_8_t3_title",
+        "scene/helper:helper-list-r#cat_8_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "레이드에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f532dc6a619345aee4b11e0621ac4f841611953897094e48306695aac0b5ec88",
+      "source_jp": "編成",
+      "source_sha256": "03072807003b674f847a69903dc8f20fccb8f65513a531fca9d8cd154d4df6b5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9",
+        "scene/helper:helper-list-r#cat_9"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "편성",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2edd95f1fa795fa8ad2378827ef9d8145e914ffa2d9d9c30d8aafa98aeeaa922",
+      "source_jp": "パーティー編成",
+      "source_sha256": "58aebab3fb5324cfe9d8d55cafc85544bd089769662c20ee67b9eb483ffda1bf",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t0_title",
+        "scene/helper:helper-list-r#cat_9_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "파티 편성",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dfd4e6ba850487482482161b1d7d85b4c02bc970ff4f73656b8706de44b01239",
+      "source_jp": "編成ではオトギの女の子たちをパーティー編成や装備変更をする事が出来ます。\n\n◇パーティー\n1つのパーティーにつき6人のキャラを編成する事が出来、キャラ1人につき最大5つのスキル・最大2つの装備が可能です。\n",
+      "source_sha256": "e7808b2e30a36cbb9e6f3200f7a414c41ffc415f6eac073f8f2e6b038a7608d5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t0_c0",
+        "scene/helper:helper-list-r#cat_9_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "편성에서는 오토기의 소녀들로 파티를 편성하거나 장비를 변경할 수 있습니다.\n\n◇파티\n1개의 파티당 6명의 캐릭터를 편성할 수 있으며, 캐릭터 1명당 최대 5개의 스킬·최대 2개의 장비를 장착할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "6",
+          "5",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f75ecabfb5e81dbfe01ee721643d0781284de8dccb4e08cd0fe9178a2964b1f",
+      "source_jp": "◇できること\n・最大で５つのパーティーまで編成することが出来ます。\n・総合値でパーティーの総合的な強さを確認することが出来ます。\n・リーダースキルを確認することが出来ます。\n・編成しているキャラのスキルアイコンにマウスオンすることで詳細を確認することが出来ます。\n",
+      "source_sha256": "447b6ce8d7e9a727f3ec356ef714a0048263ec5efdcf60b3f6aba74d728c9441",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t0_c1",
+        "scene/helper:helper-list-r#cat_9_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇할 수 있는 기능\n・최대 5개의 파티까지 편성할 수 있습니다.\n・종합치로 파티의 종합적인 전투력을 확인할 수 있습니다.\n・리더 스킬을 확인할 수 있습니다.\n・편성 중인 캐릭터의 스킬 아이콘에 마우스를 올리면 상세 정보를 확인할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74199165fb6da08ddc14d8aecd4604a4f64d86d76afd0a632b488dee2ae067a7",
+      "source_jp": "・編成しているキャラの武器やアクセサリーアイコンにマウスオンすることで詳細を確認することが出来ます。\n・編成画面内で、スキル、武器、アクセサリーのアイコンをクリックすると装備変更することが出来ます。\n・パーティー内のキャラ全てのスキル、武器、アクセサリーを一括で外すことが出来ます。\n・クエストに持っていく持ち物をセットすることが出来ます。\n・編成機能で各属性や以前に記憶したパーティ編成を呼び出すことが出来ます。\n\n◇注意点\n同じキャラを同じパーティーに編成する事は出来ません。",
+      "source_sha256": "f4cbb2c41e6d19f3216429da0b72c10112f0bf07baac9486a172c1eddbe18a89",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t0_c2",
+        "scene/helper:helper-list-r#cat_9_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・편성 중인 캐릭터의 무기나 액세서리 아이콘에 마우스를 올리면 상세 정보를 확인할 수 있습니다.\n・편성 화면 내에서 스킬, 무기, 액세서리 아이콘을 클릭하면 장비를 변경할 수 있습니다.\n・파티 내 모든 캐릭터의 스킬, 무기, 액세서리를 일괄 해제할 수 있습니다.\n・퀘스트에 가져갈 소지품을 장착할 수 있습니다.\n・편성 기능으로 각 속성별 편성이나 이전에 기억해 둔 파티 편성을 불러올 수 있습니다.\n\n◇주의점\n같은 캐릭터를 같은 파티에 편성할 수는 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "994e339294a4d43ff3665c68a648c545a0af3295db7f61b193d459c0b82b9dc1",
+      "source_jp": "一括装備外し",
+      "source_sha256": "b67887b1ad9e15794914c736f40577301216e4180f5b274527203cd79b771944",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t1_title",
+        "scene/helper:helper-list-r#cat_9_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "일괄 장비 해제",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94801408277396e9c1d49e996744e1f2d922ef5a1e8a7413be38eed972cc030f",
+      "source_jp": "各パーティーごとに編成されているキャラクターに装備しているサブスキル、武器、アクセサリーを一括で外すことのできる機能です。",
+      "source_sha256": "8741a2b712e733d887acc7691fb6264c6afcce7cadcb29aa318eff11a194e090",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t1_c0",
+        "scene/helper:helper-list-r#cat_9_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "각 파티별로 편성된 캐릭터에게 장비 중인 서브 스킬, 무기, 액세서리를 한꺼번에 해제할 수 있는 기능입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2ab67518920422616f0a1d09c064e9e005e67956f1c7208c003a49462a8ee029",
+      "source_jp": "編成機能の説明",
+      "source_sha256": "8aef428734ffe5c7cc1793601230f492c54cf3f632fdf45df0fa5f1d803b5e96",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t2_title",
+        "scene/helper:helper-list-r#cat_9_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "편성 기능 설명",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37dfe1c429c5e9596094551ee44d930bd04aa9c5c8d9217f833dd55380623942",
+      "source_jp": "編成記憶機能では、「各属性」「総合値」で呼び出すことのできるおまかせ機能と、「以前記憶したパーティー」の呼び出しと現在のパーティーを「記憶」する機能の編成記憶機能があります。\n\n◇おまかせ記憶機能\n火水樹光闇の５属性とステータス値の高いキャラ順に編成を呼び出す機能です。\n５属性で呼び出す場合、呼び出し順はその属性のステータス値の高い順となります。\n\n◇編成記憶機能\n火水樹光闇の５属性とステータス値の高いキャラ順に編成を呼び出す機能です。\n現在のパーティーを記憶させる機能と過去に記憶したパーティを呼び出す機能です。５つ以上のパーティー記憶は出来ません。",
+      "source_sha256": "facd9a6f15f22cb12de7f090ddc1526db18d6503d1431d29b035ad0491621021",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t2_c0",
+        "scene/helper:helper-list-r#cat_9_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "편성 기억 기능에는 「각 속성」「종합치」 기준으로 불러올 수 있는 자동 기능과, 「이전에 기억한 파티」를 불러오거나 현재 파티를 「기억」하는 편성 기억 기능이 있습니다.\n\n◇자동 편성 기능\n화·수·목·광·암의 5속성과 스테이터스 수치가 높은 캐릭터 순서대로 편성을 불러오는 기능입니다.\n5속성으로 불러올 경우, 해당 속성 중 스테이터스 수치가 높은 순서대로 편성됩니다.\n\n◇편성 기억 기능\n현재 파티를 기억해 두는 기능과 과거에 기억해 둔 파티를 불러오는 기능입니다. 5개 이상의 파티는 기억할 수 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76bf3780f295b4b84d2a83e4be4e2cfd89569901b921f8318e8741aa0c4d246d",
+      "source_jp": "持ち物の説明",
+      "source_sha256": "11cc426ba1edab74c3077ced43b85b24b7a9cadc8af976fcc48cfdd25ac3a995",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t3_title",
+        "scene/helper:helper-list-r#cat_9_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "소지품 설명",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c88f580c58836fe55f179052be424ddf5d01613c03c6426265f1487b96542063",
+      "source_jp": "クエストや各種バトルに持っていくことのできる「持ち物」と「食べ物」を編成内でもセットすることが出来ます。\n持ち物は【４つセット】、食べ物は【１つセット】することが出来ます。",
+      "source_sha256": "c80b33df49bc4d582c9ad78a277603844faebe10e4c32d953d9250a56ad2ca92",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_9_t3_c0",
+        "scene/helper:helper-list-r#cat_9_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "퀘스트나 각종 배틀에 가져갈 수 있는 「소지품」과 「음식」을 편성 화면에서도 장착할 수 있습니다.\n소지품은 【4개 장착】, 음식은 【1개 장착】할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "４",
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b87779ba86feda1fea00b659008702603792b18659d2b83b592d9bd9eddda8e4",
+      "source_jp": "キャラ一覧",
+      "source_sha256": "98ddb1535b0a14592bc71dd0be36b14595f70b0ff7e0b7110b1f7f0b90e26e20",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_10",
+        "scene/helper:helper-list-r#cat_10"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 목록",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e4c98f7d91708f5e890c394e24f4df9832e5a1eb1716c58481b7d18f34bc793",
+      "source_jp": "キャラ一覧について",
+      "source_sha256": "b32460ada3880e658a7f488f1a3bffa35fb7789b067f71ce3f78255d1060b197",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_10_t0_title",
+        "scene/helper:helper-list-r#cat_10_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "캐릭터 목록에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "79547bf1199a8434b72e2359ec968f2186615df29dee0efe30489cbff0059c45",
+      "source_jp": "仲間にしているオトギの女の子たちの一覧です。\nこの画面からキャラ毎の詳細ページに移動したり、売却が可能です。\nレアリティや属性や得意武器など表示切替のフィルターもあります。\n\n◇キャラ一覧からキャラ詳細・育成へ\nキャラ一覧で育成したいキャラを選択する事で各育成ページへ移動する事が出来ます。",
+      "source_sha256": "b537ecadbf01c1206e423024af417abc46cbf62bc11b9689a0fac23f469a504a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_10_t0_c0",
+        "scene/helper:helper-list-r#cat_10_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "동료로 맞이한 오토기 소녀들의 목록입니다.\n이 화면에서 캐릭터별 상세 페이지로 이동하거나 판매할 수 있습니다.\n레어도와 속성, 특기 무기 등 표시 전환 필터도 제공됩니다.\n\n◇캐릭터 목록에서 캐릭터 상세·육성으로\n캐릭터 목록에서 육성하고 싶은 캐릭터를 선택하면 각 육성 페이지로 이동할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "621995051470b5ae4f6415d216746ee0c5dd17c7e29e6d4e0864f3230a189873",
+      "source_jp": "工房",
+      "source_sha256": "ce553204d6ff2671cea2272cb75eef6f6186d72999142a82a5755937880f4c2f",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_11",
+        "scene/helper:helper-list-r#cat_11"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공방",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1daf4679248ede13e2aea7eccbe0533b792f8ed26c24fd755dd06788be27ed7",
+      "source_jp": "工房について",
+      "source_sha256": "045cc7ef55b7fc7356ef0c418fe5abcebe741afb28c5e778ce394fad2e598f6b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_11_t0_title",
+        "scene/helper:helper-list-r#cat_11_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공방에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1880211eb033a15cd17362c03c6c438e1c7b283a7e999569db9b47fef46840cc",
+      "source_jp": "工房では、「武器の生産」「アクセサリーの生産」「どうぐの生産」「たべものの生産」を行う事が出来ます。\n生産にはレシピを必要とし、レシピとそのレシピに必要な素材があれば工房で作れちゃいます！\n生産には生産するための時間が必要となり、すぐに生産したい場合はゴールドが必要となります。\n",
+      "source_sha256": "9383489a80a0abf3be8f504ae9bf7b7a72b397826d531c5da27ca9c2a473e5b1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_11_t0_c0",
+        "scene/helper:helper-list-r#cat_11_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "공방에서는 「무기 생산」「액세서리 생산」「도구 생산」「음식 생산」을 진행할 수 있습니다.\n생산에는 레시피가 필요하며, 레시피와 해당 레시피에 필요한 소재가 있으면 공방에서 제작할 수 있습니다!\n생산에는 제작 시간이 소요되며, 즉시 생산하고 싶을 때는 골드가 필요합니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "757562e0075bd7ec6fb4b9470f739e492115934efa5e207bb564944b2c4ce9ac",
+      "source_jp": "◇工房の機能\n・装備工房………武器・アクセサリーを生産する事が出来ます。\n・どうぐ工房……クエストに持っていく事のできる「アイテム」を生産する事が出来ます。\n・キッチン………クエストに持っていく事のできる「たべもの」を生産する事が出来ます。\n\n◇工房の一括生産の特徴\n・同一の生産物を最大４つまで同時に生産できる\n・出来上がったものを一括受け取りで受け取ることができる\n・同一の生産物であればゴールドを使用して即時生産することができる",
+      "source_sha256": "2cb287685dff69db7cd4142b0f6ffc5a14882641cb5433aed8936b3daf30de4d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_11_t0_c1",
+        "scene/helper:helper-list-r#cat_11_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇공방의 기능\n・장비 공방………무기·액세서리를 생산할 수 있습니다.\n・도구 공방………퀘스트에 가져갈 수 있는 「아이템」을 생산할 수 있습니다.\n・키친………………퀘스트에 가져갈 수 있는 「음식」을 생산할 수 있습니다.\n\n◇공방 일괄 생산의 특징\n・동일한 생산물을 최대 4개까지 동시에 생산 가능\n・완성된 생산물을 일괄 수령으로 한 번에 수령 가능\n・동일한 생산물이라면 골드를 사용하여 즉시 생산 가능",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "４"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a35efca4797b03a0dda78306e69e87361a2cba76aa2ea40d4ed47230be6196ae",
+      "source_jp": "ガチャ",
+      "source_sha256": "db1ed45a1bc0472ed71bc5d1969f1d6660d1bdfe8929f5c6d936faf21babc89a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_12",
+        "scene/helper:helper-list-r#cat_12"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "가챠",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e934818e47f20f460435e4cf695d1e7fb20eea59c140fd5ddf29520d5fe03d04",
+      "source_jp": "ガチャについて",
+      "source_sha256": "1035838cc9308cb590a6568efbe14560b7791559f99312f14400c6372a47ac6d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_12_t0_title",
+        "scene/helper:helper-list-r#cat_12_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "가챠에 대해",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "560381b73cc9615f700f869ee42582f5975ecbe1a502267eb6ec9d5bc2251de9",
+      "source_jp": "「スタージェム」、「DMMポイント」、「ゴールド」、「ガチャチケット」等を使用してガチャを引く事が出来ます。ガチャからはあの有名なオトギキャラクターや希少なアイテムなどが出現します。",
+      "source_sha256": "e44f6ab76f40898f530eabe424a652d11629e68c1cb8f57a3794be40808bf8d5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_12_t0_c0",
+        "scene/helper:helper-list-r#cat_12_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "「스타 젬」, 「DMM 포인트」, 「골드」, 「가챠 티켓」 등을 사용하여 가챠를 뽑을 수 있습니다. 가챠에서는 유명한 오토기 캐릭터와 희귀한 아이템 등이 출현합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7625f7866cd7b502f0fdb91df1481cfb28176d8b55aec7c11399427eaaf9506a",
+      "source_jp": "ミッション",
+      "source_sha256": "951d3322a702ed38d1d23a2ced31ca9d57c4d92e9ab4c6a00b42f6b42ceba6bc",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_13",
+        "scene/helper:helper-list-r#cat_13"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "미션",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f176f88569ff35e97bc9e72cadf86c056fe0d6e858178f0de861edb5de516e8",
+      "source_jp": "ミッションについて",
+      "source_sha256": "fbcfe643f4f65d9d4eef3d62c45f63f3254aa04068c2fdce23730a73a6420e64",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_13_t0_title",
+        "scene/helper:helper-list-r#cat_13_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "미션에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d1aaa99e20cc810e639241c5fafb3cb10da9246c61740cd4ac6cf32fc6475f8",
+      "source_jp": "ミッションでは、ゲーム内の特定条件を満たす事で報酬がもらえます。\n\n◇ミッションの種類\n実績　………………　ゲーム内の様々な条件があるミッションです。\nデイリー　…………　毎日更新されるミッションです。\nウィークリー　……　毎週月曜日に更新されるミッションです。\nイベント　…………　イベント開催時などのみ行われる期間限定のミッションです。\n初心者　……………　ゲームを始めたばかりのプレイヤーにぴったりのミッションです。",
+      "source_sha256": "f3aff3bbe5d80b0620bfc39538201d825fd1ed7e27eb1fac685a654248dbc3ce",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_13_t0_c0",
+        "scene/helper:helper-list-r#cat_13_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "미션에서는 게임 내의 특정 조건을 달성하면 보상을 받을 수 있습니다.\n\n◇미션의 종류\n업적　………………　게임 내의 다양한 조건으로 구성된 미션입니다.\n일일　………………　매일 갱신되는 미션입니다.\n주간　………………　매주 월요일에 갱신되는 미션입니다.\n이벤트　……………　이벤트 개최 시 등에만 진행되는 기간 한정 미션입니다.\n초보자　……………　게임을 막 시작한 플레이어에게 안성맞춤인 미션입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "858cf4eb6523d7dc474a93e156d5f45a7e85d65f5dc5e8454a97d3fd5e1c4762",
+      "source_jp": "ショップ",
+      "source_sha256": "5ec8fc5aaa27dbba345806e618c24e58b5e15f3e55eef375c551850540f1f3f3",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_14",
+        "scene/helper:helper-list-r#cat_14"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "상점",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "55afab026786ddf960fdceac3a8894aa8b065eac7fb7d9dce2ebee8e90e9331b",
+      "source_jp": "ショップについて",
+      "source_sha256": "d9e8ab9cf2ceb5e9a585bd4628f2c53cae92934a84a29fe3f24595eeaec3df09",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_14_t0_title",
+        "scene/helper:helper-list-r#cat_14_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "상점에 대하여",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46434fe771fec49decd720ff19c5fe8ff29d8472dd5790589ec737e96dd39599",
+      "source_jp": "ショップではスタージェムをDMMポイントで購入したり、スタージェムを使い所持枠の拡張や、回復が行えます。\n\n◇スタージェムとは\nレアガチャを回したり、キャラや装備の所持枠の拡張やAPやBPの回復を行えるアイテムです。\nDMMポイントで購入する事ができゲーム内のミッションやログインボーナス、ものがたりのクリア報酬等で貰える事も出来ます。\n",
+      "source_sha256": "08b6d9d4a3746d4aa2e952166d596cd15dfad480daead610547ba08aa1b29b84",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_14_t0_c0",
+        "scene/helper:helper-list-r#cat_14_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "상점에서는 DMM 포인트로 스타 젬을 구매하거나, 스타 젬을 사용해 보유 슬롯 확장 및 회복을 진행할 수 있습니다.\n\n◇스타 젬이란\n레어 가챠를 뽑거나 캐릭터·장비의 보유 슬롯 확장, AP·BP 회복을 할 수 있는 아이템입니다.\nDMM 포인트로 구매할 수 있으며, 게임 내 미션이나 로그인 보너스, 이야기 클리어 보상 등으로도 얻을 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed3867c8ab56916f74aac7630e9d8e9fede6164cecfb22ccfc529cf906431898",
+      "source_jp": "◇スタージェムの購入方法\n100DMMポイントで10つのスタージェムを購入する事が出来ます。まとめ買いをするとさらにお得になります。\n\n◇ショップ機能\n・スタージェム購入\n・AP回復\n・BP回復\n・キャラ所持枠の拡張\n・装備所持枠の拡張\n・スキル所持枠拡張\n\n◇注意点\nスタージェムの利用期限は購入から180日となっております。",
+      "source_sha256": "ad792aa806f06005c57eb5844de5221981de448b0ab98256254bbc16cf79c865",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_14_t0_c1",
+        "scene/helper:helper-list-r#cat_14_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "◇스타 젬 구매 방법\n100 DMM 포인트로 스타 젬 10개를 구매할 수 있습니다. 묶음 구매를 하면 더욱 이득입니다.\n\n◇상점 기능\n・스타 젬 구매\n・AP 회복\n・BP 회복\n・캐릭터 보유 슬롯 확장\n・장비 보유 슬롯 확장\n・스킬 보유 슬롯 확장\n\n◇주의점\n스타 젬의 이용 기한은 구매일로부터 180일입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "10",
+          "180"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4ead965fe25ec74f0b5c92f8a3e08bbde45f0605760169247a686d3f0fa1872",
+      "source_jp": "メニュー",
+      "source_sha256": "6f3443ca32a16492ca004f31a9b9534dc5ec9e9cf07633b9aa0be2086f8907c7",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_15",
+        "scene/helper:helper-list-r#cat_15"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "메뉴",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b465654cabbc86a085896ff90780797e171a353080c8b40481f447ad23ebdd22",
+      "source_jp": "メニュー機能",
+      "source_sha256": "b0f9b8b1823e775a7a237ad21b34a9807671319709a3f3fa659c2846cd5ffa95",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_15_t0_title",
+        "scene/helper:helper-list-r#cat_15_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "메뉴 기능",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6e72817dff7e09dcea036c041eaee80cf4ab4bffa7451e5523a49018622ee1b4",
+      "source_jp": "メニュー機能は、どの画面からでも開く事が出来ます。\n様々なページへ移動する事ができるため大変便利な機能です。\n\n◇メニューから移動出来るページ\n・サウンド ……………………………   BGMやSEなど音をワンタッチでON／OFFすることが出来ます。\n・売却  ……………………………………  キャラや装備、食べ物やどうぐなどをゴールドにする事が出来ます。\n",
+      "source_sha256": "7f0caf43dd5563257a20a74a8a5fa3c0aa7a6ab98cf350bdb30bed7b99459ca7",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_15_t0_c0",
+        "scene/helper:helper-list-r#cat_15_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "메뉴 기능은 어느 화면에서든 열 수 있습니다.\n다양한 페이지로 바로 이동할 수 있어 매우 편리한 기능입니다.\n\n◇메뉴에서 이동할 수 있는 페이지\n・사운드 ……………………………   BGM이나 SE 등 소리를 원터치로 ON/OFF할 수 있습니다.\n・판매  ………………………………  캐릭터나 장비, 음식, 도구 등을 판매해 골드로 바꿀 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c8f12fdd0a41478e0a34b13a4a1df07f4c302d4248c40f39178f5bfa5f9c38c2",
+      "source_jp": "・図鑑  ……………………………………  キャラ・武器・アクセサリー・どうぐ・そざい・たべものの全てデータが入っています。未取得のものについては、詳細を見ることが出来ません。\n・会話スキップ機能  ………  一度見た会話を自動的にスキップする機能\n・お知らせ  …………………………  現在開催されているイベントやガチャ、告知画像などを再度確認できる機能です。\n",
+      "source_sha256": "6a693f88ff4a1f2e3aa76586dafcbd8b66b8d83416b8133504fc93ee460a364a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_15_t0_c1",
+        "scene/helper:helper-list-r#cat_15_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・도감  ………………………………  캐릭터·무기·액세서리·도구·소재·음식의 모든 데이터가 수록되어 있습니다. 미획득 항목은 상세 정보를 볼 수 없습니다.\n・대화 스킵 기능  ……………  한 번 본 대화를 자동으로 스킵하는 기능\n・공지사항  ………………………  현재 진행 중인 이벤트와 가챠, 공지 이미지 등을 다시 확인할 수 있는 기능입니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80d9522a9f3acac18e2bbb8654c21dee05f71deea1b05fb77ea1899d747c0273",
+      "source_jp": "・自動ロック機能  ……………  星４と星５のキャラを手に入れたときに自動的にロックする機能です。設定ないで選択することが出来ます。\n・ヘルプ  ………………………………   チュートリアルで紹介された各機能の説明を確認することが出来ます。\n・シリアルコード入力機能  シリアルコードを入力することで特定のアイテムを入手するための入力機能です。\nシリアルコードがわかったらこの機能で入力を行い、アイテムをゲットしましょう。",
+      "source_sha256": "ffb6f5336541d3231412215cbc04dfe43d1900d4e96da595b062fb7ad1294f54",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_15_t0_c2",
+        "scene/helper:helper-list-r#cat_15_t0_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・자동 잠금 기능  ……………  ★4와 ★5 캐릭터를 획득했을 때 자동으로 잠그는 기능입니다. 설정 내에서 선택할 수 있습니다.\n・도움말  ……………………………   튜토리얼에서 소개된 각 기능의 설명을 확인할 수 있습니다.\n・시리얼 코드 입력 기능  시리얼 코드를 입력하여 특정 아이템을 입수하는 입력 기능입니다.\n시리얼 코드를 알게 되었다면 이 기능으로 입력하여 아이템을 획득합시다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "４",
+          "５"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8962703515ff2905a9efc4c1207fa73f60ac1a6348426b521fd380494ed0645",
+      "source_jp": "フレンド",
+      "source_sha256": "f71f2f31c6d1e3a469e15943e05c39d648df1da76c073eb2c09c661fbadac3dd",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_16",
+        "scene/helper:helper-list-r#cat_16"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "친구",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "74279c083b781f872e54bb19bd9ec9d7392c36a296350a0c783285314bd77e54",
+      "source_jp": "フレンドについて",
+      "source_sha256": "170d9da0464a351fc19a8a05fbd5138d839197c9518778f17d3d8a5e591dd216",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_16_t0_title",
+        "scene/helper:helper-list-r#cat_16_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "친구에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "64bdaea57e251cce6eb695a8c1664d1953b3d03b6e26121664399635d6f36500",
+      "source_jp": "フレンドでは、フレンドの一覧や検索、現在行っているフレンド申請や申請されている一覧を確認出来ます。\nサポートで選ばれるフレンドはランダムでLvの高い順で表示されます。\nキャンセルした場合、再度フレンドの抽選を行います。\n\nフレンドを助っ人キャラに使用した場合、すぐにまた助っ人選択出来ません。",
+      "source_sha256": "ace3153c17ed852dc9b1454dd7638f1688451cb0f30a469f03d48c43ac3eccb0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_16_t0_c0",
+        "scene/helper:helper-list-r#cat_16_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "친구 메뉴에서는 친구 목록 및 검색, 현재 보낸 친구 신청과 받은 신청 목록을 확인할 수 있습니다.\n서포트로 표시되는 친구는 무작위로 추출되어 Lv이 높은 순서대로 표시됩니다.\n취소할 경우 다시 친구를 추첨합니다.\n\n친구를 서포트 캐릭터로 사용한 경우, 곧바로 다시 서포트로 선택할 수는 없습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "55c1d77b23d78dc25d294b1e1fb941756a1e0c4c6e1f886d8b67683185910ce5",
+      "source_jp": "アカデミー",
+      "source_sha256": "7615d718674330cc003f034a63139416bab9d93331fa5de17d2d62e3ce8b87b0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_17",
+        "scene/helper:helper-list-r#cat_17"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "아카데미",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1902112b741a76fa7915d6a64946e908642bc07841ca9b4834391ea22a27528b",
+      "source_jp": "アカデミーについて",
+      "source_sha256": "2dc6624f5efd83e0f766d2b5ee94e9ed51cfa8d01aef0da47e2eba82858a17ad",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_17_t0_title",
+        "scene/helper:helper-list-r#cat_17_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "아카데미에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "38e622be5619cf2117b279e88d2a4c7abafbe68b8fcc70a64a9dbf2c90876888",
+      "source_jp": "オトギフロンティアに登録して間もないユーザーにもっと機能の理解をしてもらうためにゲーム内に建設されたアカデミーです。\nクエストをクリアしながら、各機能の説明を受けます。\n\n",
+      "source_sha256": "8576792abdc5054a90d1b9c7adae526fc69db5b1f7f43faf2029fcf4b6f440ae",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_17_t0_c0",
+        "scene/helper:helper-list-r#cat_17_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "오토기 프론티어에 가입한 지 얼마 되지 않은 유저가 게임 기능을 더 잘 이해할 수 있도록 게임 내에 설립된 아카데미입니다.\n퀘스트를 클리어하면서 각 기능에 대한 설명을 듣게 됩니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a00b3ad985b2c19b34034b70f221c2a2f60000169df4a9de4f3c6e6f45e5a8a",
+      "source_jp": "一番の特徴はアカデミーを卒業する時には、戦力が大きく高くなっています。\nアカデミーの入学の際に「星５キャラ４体の中から１体ガチャにてもらう」ことができ、卒用のあかつきには、「星５確定チケット」を受け取ることができます。\n\n機能の理解と戦力UPの両方を兼ね添えたアカデミーでは多くの卒業生を輩出しており、よりオトギフロンティアを満喫できるように考えられた機能です。",
+      "source_sha256": "27ad88e3c22fd9de87b1f4b2a14e5e94df5cd091705ca7e84a1730a974576748",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_17_t0_c1",
+        "scene/helper:helper-list-r#cat_17_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "가장 큰 특징은 아카데미를 졸업할 무렵에는 전력이 크게 상승한다는 점입니다.\n아카데미 입학 시 「★5 캐릭터 4명 중 1명을 가챠로 획득」할 수 있으며, 졸업 시에는 「★5 확정 티켓」을 받을 수 있습니다.\n\n기능 이해와 전력 UP을 동시에 챙길 수 있는 아카데미는 수많은 졸업생을 배출하고 있으며, 오토기 프론티어를 더욱 알차게 즐길 수 있도록 고안된 기능입니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "５",
+          "４",
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b25eda4e569125757663e8549e129d0559a6021fd39ea8328d03f4b0a943914",
+      "source_jp": "交換所について",
+      "source_sha256": "c4ce0c93c2cf002b789895bae79cbd7d72dd338ed475134db68711c07a4e70d5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_20",
+        "scene/helper:helper-list-r#cat_20"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "교환소에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a3bf5476616d539d3539645ed584328807c66353ddfadfbb1e65a6521d406f6",
+      "source_jp": "お菓子な交換所",
+      "source_sha256": "8b1a20af51532b4ecc6df1299f3f7bb12e3f85f8d2cf27807767834b8db7f215",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_20_t0_title",
+        "scene/helper:helper-list-r#cat_20_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "과자 교환소",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "89c32cf97b3d33eba3bc554276924a23ca6e3bfd79f324548b1c81aea6a84fbf",
+      "source_jp": "お菓子な交換所とは、お菓子なコインでアイテムなどと交換できる専用の交換所です。\nお菓子なコインは主にプレミアムガチャ・属性ガチャ・ステップアップガチャなどでおまけとして取得することが出来ます。\n\nお菓子なコインで受け取れるラインナップは定期的に更新され、過去に受け取れなかった貴重なキャラやアイテムなどと交換することができます。",
+      "source_sha256": "67c64b7284dffad8e5b2d1cdd5412ec7baba40c38f867722040492d10cf36200",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_20_t0_c0",
+        "scene/helper:helper-list-r#cat_20_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "과자 교환소란 과자 코인으로 아이템 등과 교환할 수 있는 전용 교환소입니다.\n과자 코인은 주로 프리미엄 가챠·속성 가챠·스텝업 가챠 등에서 보너스로 획득할 수 있습니다.\n\n과자 코인으로 교환할 수 있는 라인업은 정기적으로 갱신되며, 과거에 얻지 못했던 귀중한 캐릭터나 아이템 등으로 교환할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a33cde29bae344678d8924fe31cfc1ee2a4f6972d3c1578e44f6c8834bc94d55",
+      "source_jp": "闇市について",
+      "source_sha256": "9c0238f47e390650faa23479e475330b898d84427232f346e6aa275bad7367de",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_21",
+        "scene/helper:helper-list-r#cat_21"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "암시장에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "daecfd2b06370e726509a7420af6a452c7321e132ac886bd54d10b4692746bb1",
+      "source_jp": "略奪王の闇市",
+      "source_sha256": "45852e0221f769f98b6ae9e806ef98f6deb8748e2079121d9ca8fe6ef958d295",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_21_t0_title",
+        "scene/helper:helper-list-r#cat_21_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "약탈왕의 암시장",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "046e87c211d54d478ae4eca4a7a82b781e63ae53cae9b30d077f759a4d6956fc",
+      "source_jp": "海賊「フック」が裏で営んでいる闇市。\n盗品を裏で高値で販売しているとっても悪いやつ！\nフックならではのとっても貴重なアイテムを販売していて、なかなか手に入れることのできない希少なアイテムなどもあります。\n\nラインナップは１時間に１回更新されます。\nラインナップを即時更新したい場合、ジェムを２つ使って更新することも出来ます。",
+      "source_sha256": "b3c3401d56c769910bed03ff98237847784bb5302e0ecee8c9481b627d8fd4af",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_21_t0_c0",
+        "scene/helper:helper-list-r#cat_21_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "해적 「후크」가 뒷골목에서 운영하는 암시장.\n장물을 뒤에서 비싼 값에 파는 아주 못된 녀석!\n하지만 후크답게 무척 귀중한 아이템을 취급하며, 좀처럼 손에 넣기 힘든 희귀 아이템도 판매합니다.\n\n라인업은 1시간에 1회 갱신됩니다.\n라인업을 즉시 갱신하고 싶다면 젬 2개를 사용해 갱신할 수도 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１",
+          "２"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c32fb2f078a3ae43320533b3c3219bc49d2f9656a872ee86bb1f6325c5de2c04",
+      "source_jp": "精霊について",
+      "source_sha256": "26e24d2c36347cd331a4997e0000ea98da4e3ed54a26427a2042ee67fadfbadf",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22",
+        "scene/helper:helper-list-r#cat_22"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령에 대해",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1a33c0fe3536eda0bc8af8af56145787222f0c51f3d69f05eac49a5cbfa543b1",
+      "source_jp": "精霊基本情報",
+      "source_sha256": "d28aeec0484fa972fb0a39fd23fdc97a21ac6924bb3a1161c32b44d97c4fe9f1",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t0_title",
+        "scene/helper:helper-list-r#cat_22_t0_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령 기본 정보",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ea1ddee4232125d9645fc9a4fd729ec8c6aa0f6e107be7be1ae24cb7dc91fb32",
+      "source_jp": "精霊一覧では精霊の強さや進化段階などを確認することができます。\nさらに精霊の詳細を確認したいときは、見たい精霊をクリックしましょう。\n精霊詳細からは現在の精霊の強さや、精霊のボイスが聞けたり、\n強化と進化をすることで解放されるキャラエピソードを楽しむことができます。\n\n",
+      "source_sha256": "1c6809dfc88edc746419995313c837c77f1414c14883d816a0be9129efebedf4",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t0_c0",
+        "scene/helper:helper-list-r#cat_22_t0_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령 목록에서는 정령의 능력치와 진화 단계 등을 확인할 수 있습니다.\n정령의 상세 정보를 확인하고 싶을 때는 보고 싶은 정령을 클릭합시다.\n정령 상세에서는 현재 정령의 능력치를 확인하거나 정령의 보이스를 들을 수 있으며,\n강화와 진화를 통해 해방되는 캐릭터 에피소드를 감상할 수 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dfcf2a82afaeb5b6c9ce6265e736f38116d8b81510c0ba57dc21faa34e8fbe76",
+      "source_jp": "精霊の強化や進化についても詳細画面から『精霊強化』、『チェインスキル』、『精霊進化』を選択することで各育成ページに移動することができます。",
+      "source_sha256": "7a0fb806cd2c8bd4d695c536f3fc9060d1b8d2cfe8e240438e461216a98f7664",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t0_c1",
+        "scene/helper:helper-list-r#cat_22_t0_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령의 강화와 진화 역시 상세 화면에서 『정령 강화』, 『체인 스킬』, 『정령 진화』를 선택하여 각 육성 페이지로 이동할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d2732ce895663a54b751de6f22255d9b794654bd7fe2d4d6ca77913320196202",
+      "source_jp": "育成「精霊編」",
+      "source_sha256": "8bc8bbab69a3550b015926b4fb5b33b6f7dbff842c9ff82626e5bd646a9109ed",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t1_title",
+        "scene/helper:helper-list-r#cat_22_t1_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "육성 「정령 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5f8bb8666c41176b42a68bf174df69bcbf523bc527c541252640edf5dbf2bc9f",
+      "source_jp": "・精霊強化について\n精霊を強化するには、精霊専用の強化素材「ソーラーコア」が必要になります。\nまたキャラ同様バトルによる経験値獲得でもレベルを上げることができます。",
+      "source_sha256": "ebfbc033672dfbd6b0446071daff49a4c2c82dd0dfd963641bbce07e435667b3",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t1_c0",
+        "scene/helper:helper-list-r#cat_22_t1_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・정령 강화에 대해\n정령을 강화하려면 정령 전용 강화 소재인 「솔라 코어」가 필요합니다.\n또한 캐릭터와 마찬가지로 배틀을 통한 경험치 획득으로도 레벨을 올릴 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ccaa8cbf83456e99144e2f230763bad91636b20fb83f043f31ec94a6d50d9ace",
+      "source_jp": "・精霊進化について\n精霊の進化は、精霊専用の進化素材「スタークラスター」や「スーパークラスター」を使用することで進化が可能です。",
+      "source_sha256": "adf805162bd678cd7f88769db1c7ab142e5ed4280898e682278730062fdf71b5",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t1_c1",
+        "scene/helper:helper-list-r#cat_22_t1_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・정령 진화에 대해\n정령의 진화는 정령 전용 진화 소재인 「스타 클러스터」나 「슈퍼 클러스터」를 사용하여 진행할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d57c5bbd757c5e333dc309e03d4e333a24914f98dea9087c5fb1bc80b8adbe6",
+      "source_jp": "精霊を進化させることによって、新たな強いチェインスキルを使えるようになります。",
+      "source_sha256": "999d1a06f0f30fa3b5623674e16249d2327beed251d749708c60de500015df3a",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t1_c2",
+        "scene/helper:helper-list-r#cat_22_t1_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령을 진화시키면 새로운 강력한 체인 스킬을 사용할 수 있게 됩니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "189b70afc00ffa32f811190e4099c2f5c5d6024deec65abd3dd0467588cfd8d9",
+      "source_jp": "精霊スキル",
+      "source_sha256": "c8313544e47e8767765534b9e60bfd7c1f43b65c2a5cf5253a5edf1492224af0",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t2_title",
+        "scene/helper:helper-list-r#cat_22_t2_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령 스킬",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5f28509fcb4f9a97a9c218862b6a52106aa6d368c6404b87cb71bc140480f1c9",
+      "source_jp": "・精霊の加護\nキャラのリーダースキルと同じで味方全体に効果があるスキルになります。各精霊が個性のあるスキルを持っています。\n\n・チェインスキル\n精霊が使用することのできる強力なスキルになります。\n最大３つのチェインスキルの段階が存在します。",
+      "source_sha256": "66afdf79f0b31539617780e52993caced52e03a17665ff61cb82cd11fd02160e",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t2_c0",
+        "scene/helper:helper-list-r#cat_22_t2_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・정령의 가호\n캐릭터의 리더 스킬과 마찬가지로 아군 전체에 효과가 적용되는 스킬입니다. 각 정령마다 개성 있는 스킬을 보유하고 있습니다.\n\n・체인 스킬\n정령이 사용할 수 있는 강력한 스킬입니다.\n최대 3단계의 체인 스킬이 존재합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "３"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e294329f4f9b112194c848c1f4990428fca8bc769cc656a1afda772aa393f33",
+      "source_jp": "育成「精霊スキル編」",
+      "source_sha256": "fb418138d9adb85e948e99eaffe9c4beb8e8d5e0ed51459adb7f9fb3847179b4",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t3_title",
+        "scene/helper:helper-list-r#cat_22_t3_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "육성 「정령 스킬 편」",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae669e537eb1e72174c84f045cbc7aec971e46a57e7c99e376b7d18a34aa3a3b",
+      "source_jp": "精霊のチェインスキルのレベルは、キャラとは違い2パターン強化する方法があります。\n",
+      "source_sha256": "574348cc3cfbd24dbabeec9f003decee913376517f434ecc1f0f54e389edc55b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t3_c0",
+        "scene/helper:helper-list-r#cat_22_t3_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "정령의 체인 스킬 레벨은 캐릭터와 달리 2가지 방식으로 강화할 수 있습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "448e6c6e1a50e4dbdbf100d4d3f2f7590872b2e0df513abd8b2ffea8d7a6c61e",
+      "source_jp": "・素材によるスキル強化\n「ルナーギア」と呼ばれる素材を使用することで経験値を得てレベルを上げることができます。\n素材は、精霊を転生したり精霊のカギを使用してクエストをクリアすることで手にすることができます。\n\n",
+      "source_sha256": "f71e86b85a4ee299587a1bf5fca7956e9350acd6e5a9882fad7786d3050a0a5b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t3_c1",
+        "scene/helper:helper-list-r#cat_22_t3_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・소재를 통한 스킬 강화\n「루나 기어」라고 불리는 소재를 사용하면 경험치를 얻어 레벨을 올릴 수 있습니다.\n소재는 정령을 전생시키거나 정령의 열쇠를 사용해 퀘스트를 클리어하면 얻을 수 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "13be17c581103eecfe8449965199b5b952f67d5471ed7833c985888724316923",
+      "source_jp": "・バトルによるスキル強化\nさらに精霊のチェインスキルはバトルで獲得できる経験値でもレベルを上げることができます。\nバトルにたくさん挑戦してチェインスキルのレベルをあげましょう。\n\n",
+      "source_sha256": "6b6f2286e13c8569798f6a08af2d1039cdda3830d4a4b83095fa5071561a8893",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t3_c2",
+        "scene/helper:helper-list-r#cat_22_t3_c2"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・배틀을 통한 스킬 강화\n또한 정령의 체인 스킬은 배틀에서 획득하는 경험치로도 레벨을 올릴 수 있습니다.\n배틀에 많이 도전하여 체인 스킬의 레벨을 올려 봅시다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "610a61678003964f62f94c0f27d5da0094fc34c4ef9e494c5e1a926e7cc8ad9c",
+      "source_jp": "・精霊転生\n手に入れた精霊を転生することで、精霊の育成に必要な素材を獲得することができます。\n転生された精霊は存在しなくなるのでご注意ください。",
+      "source_sha256": "fbaa38a6d6a808e7c567b577579ea441f290c2c12d2700bf63fef5b1a1e6cf6d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t3_c3",
+        "scene/helper:helper-list-r#cat_22_t3_c3"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・정령 전생\n획득한 정령을 전생시키면 정령 육성에 필요한 소재를 획득할 수 있습니다.\n전생한 정령은 사라지므로 주의해 주세요.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80c4d62a7e01101dae3c313c6c01dc5f56ed6448d006b8f8f296fffeb8b39d42",
+      "source_jp": "バトル",
+      "source_sha256": "25f1f6f6f9cb7eabf0328ac52b35e99cf9eeedddb83cba7a7d27978d79bdcfc9",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t4_title",
+        "scene/helper:helper-list-r#cat_22_t4_title"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "전투",
+      "publication": "publish",
+      "review_status": "reused_verified",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ffb452643fe5764f97477c644523161960474486b4a8286060b98626b539b06",
+      "source_jp": "・精霊の加護\nキャラのリーダースキルと同じで味方全体に効果があるスキルになります。\n各精霊が個性のあるスキルを持っています。\n\n",
+      "source_sha256": "b616b4584a8681217dcfe45ab3576c88fdaf2b619062619dadd7389558784104",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t4_c0",
+        "scene/helper:helper-list-r#cat_22_t4_c0"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・정령의 가호\n캐릭터의 리더 스킬과 마찬가지로 아군 전체에 효과가 적용되는 스킬입니다.\n각 정령마다 개성 있는 스킬을 보유하고 있습니다.\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ca84f732e176a4d98a433699f253001cd47a2f9258e7a76cde89fdd94ec44c62",
+      "source_jp": "・チェインスキル\n精霊が使用することのできる強力なスキルになります。\n最大３つのチェインスキルの段階が存在します。",
+      "source_sha256": "5cad6e4cdcaf48cb2fb4962e0cb05ebf71550415936c716fb0edbaddc95f8579",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list#cat_22_t4_c1",
+        "scene/helper:helper-list-r#cat_22_t4_c1"
+      ],
+      "entity_ref_count": 2,
+      "translation_ko": "・체인 스킬\n정령이 사용할 수 있는 강력한 스킬입니다.\n최대 3단계의 체인 스킬이 존재합니다.",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "３"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2747b95510de250cdac2680b5a9537794ae2eff38a4169519cecef63a2a82643",
+      "source_jp": "行き詰っても全然平気！強化や進化などの育成を駆使して女の子をパワーアップ！\n\n強化で強くなり！進化で見た目変化も上限解放も！\n\n進化でエピソードを進めるとHシーンが解放される！\n\n",
+      "source_sha256": "dbfe4af7d27651ce7184c8dd76cc0ab955afe268c7eb00d2b75d6f328dfca19d",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list-r#cat_0_t2_c1"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "막히더라도 전혀 걱정 끝! 강화와 진화 등 육성을 활용해 소녀들을 파워업!\n\n강화로 강해지고! 진화로 외형 변화와 상한 해방까지!\n\n진화로 에피소드를 진행하면 H씬이 해방된다!\n\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d26c3bccf3e2584c72a25b5864ad58768611c29bf19cb60ed80eff8ea3d0a4e",
+      "source_jp": "登場する女の子は全てフルボイス・フルアニメーションの特別なHシーンがある！\n\n中には空間音響（バイノーラル）でHシーンを楽しむ事も出来ます！ イヤホン必須です！",
+      "source_sha256": "65af05a45e56b7e278e7b87166c71f18290c9e46c8a1f21c1c619981812aab87",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list-r#cat_0_t2_c2"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "등장하는 모든 소녀들에게 풀 보이스·풀 애니메이션의 특별한 H씬이 준비되어 있습니다!\n\n그중에는 공간 음향(바이노럴)으로 H씬을 즐길 수 있는 캐릭터도 있습니다! 이어폰은 필수입니다!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "390f61149b041daba38b2f9fb36bdc80a1940f2c6e7c790b16cf61ccefd8adc9",
+      "source_jp": "進化でHシーンを解放しよう",
+      "source_sha256": "201451b613de90f3c17ebe8f6a5323886971ffadcb2b7644c6a703288cc1ac7b",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list-r#cat_1_t5_title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화로 H씬을 해방하자",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cf000e03eae9587e0aafcdac497a6e465083e811f6b5c0cbe3db3b966772d8db",
+      "source_jp": "キャラクターを進化させるとエピソードが解放されます。\nそのエピソードを進めていくことで、Hシーンが解放されます。\n\nでは、進化させるためにはどのような手段があるかをご説明します。\n",
+      "source_sha256": "d8113683ba89e6df185da05c950ef491ffbbb847a42fd8bd027adaee64082fbe",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list-r#cat_1_t5_c0"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터를 진화시키면 에피소드가 해방됩니다.\n그 에피소드를 진행해 나가면 H씬이 해방됩니다.\n\n그럼 진화시키기 위해 어떤 방법이 있는지 설명해 드리겠습니다.\n",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2b9680600d3dd20458931d771ed676b62eb018a901afcce6a03cf6426d826183",
+      "source_jp": "【1】同じキャラと使用し進化させる！\n同じキャラを使用することで進化させることができます。\n\n【2】進化素材を集めて進化させる！\n進化に必要な進化素材を集めて進化させることができます。\n\nいろいろなキャラクターを進化させてHシーンを解放しよう！",
+      "source_sha256": "e4abc12d5f7baf8197d19f4a586394fe7b954a5a1df809edb75721a6cb085a13",
+      "source_asset": "Assets/scene/helper",
+      "field_role": "help_guide_text",
+      "entity_refs": [
+        "scene/helper:helper-list-r#cat_1_t5_c1"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "【1】같은 캐릭터를 사용해 진화시키기!\n같은 캐릭터를 사용하여 진화시킬 수 있습니다.\n\n【2】진화 소재를 모아 진화시키기!\n진화에 필요한 진화 소재를 모아서 진화시킬 수 있습니다.\n\n다양한 캐릭터를 진화시켜 H씬을 해방해 봅시다!",
+      "publication": "publish",
+      "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

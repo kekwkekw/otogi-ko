@@ -2,14 +2,16 @@
   "schema": 1,
   "game": "otogi-frontier-r",
   "package": "jp.co.dmm.dmmgames.kms",
-  "extracted_at": "2026-12-07T07:11:07Z",
+  "extracted_at": "2026-12-07T11:23:02Z",
   "totals": {
     "master_unique_entries": 116075,
     "master_translatable_entries": 114517,
     "apk_code_literals": 1375,
     "apk_ui_prefabs": 303,
-    "ui_plus_code_total": 1678,
-    "grand_total_entries": 117753
+    "asset_ui_bundles": 869,
+    "asset_help_guide": 206,
+    "ui_plus_code_total": 2753,
+    "grand_total_entries": 118828
   },
   "masterdata": {
     "MMonsters": {
@@ -142,5 +144,14 @@
     "monobehaviours_scanned": 5540,
     "unique_entries": 303,
     "file": "authoring/ko/ui/apk_ui_prefabs.json"
+  },
+  "asset_ui_bundles": {
+    "bundles_scanned": 90,
+    "ui_entries": 869,
+    "help_entries": 206,
+    "files": [
+      "authoring/ko/ui/asset_ui_bundles.json",
+      "authoring/ko/ui/asset_help_guide.json"
+    ]
   }
 }

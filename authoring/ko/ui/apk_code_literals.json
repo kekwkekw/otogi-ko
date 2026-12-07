@@ -151,8 +151,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -214,8 +214,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -258,8 +258,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -321,8 +321,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -346,8 +346,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -371,8 +371,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -396,8 +396,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -421,8 +421,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -446,8 +446,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -469,8 +469,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -553,8 +553,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -578,8 +578,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -603,8 +603,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -648,8 +648,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -669,8 +669,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -737,8 +737,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -760,8 +760,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1091,8 +1091,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1594,8 +1594,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1615,8 +1615,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1636,8 +1636,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1657,8 +1657,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1678,8 +1678,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1701,8 +1701,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -1726,8 +1726,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -2444,8 +2444,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2551,8 +2551,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2574,8 +2574,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2597,8 +2597,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -2733,8 +2733,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2756,8 +2756,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2777,8 +2777,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2798,8 +2798,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2819,8 +2819,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -2845,8 +2845,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -4655,8 +4655,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -4703,8 +4703,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4745,8 +4745,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4766,8 +4766,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6359,8 +6359,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -7183,8 +7183,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9025,8 +9025,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9245,8 +9245,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9587,8 +9587,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9608,8 +9608,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -11158,8 +11158,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -11182,8 +11182,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -12495,8 +12495,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15175,8 +15175,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15428,8 +15428,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15661,8 +15661,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16041,8 +16041,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16213,8 +16213,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16234,8 +16234,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16662,8 +16662,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16683,8 +16683,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -17409,8 +17409,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -18099,8 +18099,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -19998,8 +19998,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20044,8 +20044,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20596,8 +20596,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20617,8 +20617,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20638,8 +20638,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22719,8 +22719,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22740,8 +22740,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22761,8 +22761,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22803,8 +22803,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22824,8 +22824,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22845,8 +22845,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25348,8 +25348,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25560,8 +25560,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25669,8 +25669,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25692,8 +25692,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25778,8 +25778,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25799,8 +25799,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -25822,8 +25822,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -26040,8 +26040,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -26061,8 +26061,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -26082,8 +26082,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -26107,8 +26107,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -26361,8 +26361,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -27336,8 +27336,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -27361,8 +27361,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27384,8 +27384,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27468,8 +27468,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27915,8 +27915,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27936,8 +27936,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27959,8 +27959,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27982,8 +27982,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [
@@ -29016,8 +29016,8 @@
       ],
       "entity_ref_count": 1,
       "translation_ko": "",
-      "publication": "hold",
-      "review_status": "hold_non_ui",
+      "publication": "untranslated",
+      "review_status": "extracted",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

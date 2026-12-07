@@ -1,11 +1,11 @@
 {
   "schema": "otogi-authoring-v1",
   "game": "otogi-frontier-r",
-  "generated_at": "2026-12-07T07:36:02Z",
-  "file_count": 35,
+  "generated_at": "2026-12-07T11:56:28Z",
+  "file_count": 38,
   "totals": {
-    "ui_and_code_extracted": 1678,
-    "ui_and_code_published": 1488,
+    "ui_and_code_extracted": 2998,
+    "ui_and_code_published": 2794,
     "master_extracted": 116075,
     "master_translatable": 114517,
     "master_published": 35,
@@ -103,7 +103,10 @@
     "authoring/ko/master/SkillFilters.json",
     "authoring/ko/ui/apk_code_literals.json",
     "authoring/ko/ui/apk_ui_prefabs.json",
+    "authoring/ko/ui/asset_help_guide.json",
+    "authoring/ko/ui/asset_ui_bundles.json",
     "authoring/ko/ui/compositions.json",
-    "authoring/ko/ui/patterns.json"
+    "authoring/ko/ui/patterns.json",
+    "authoring/ko/ui/runtime_observed_ui.json"
   ]
 }

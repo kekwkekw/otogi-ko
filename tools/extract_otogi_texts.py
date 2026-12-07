@@ -32,6 +32,7 @@ import UnityPy
 
 DEFAULT_MASTERDATA_DIR = Path(r"d:\Otogi_workspace\data\MasterData")
 DEFAULT_APK_PATH = Path(r"d:\Otogi_workspace\apk\base.apk")
+DEFAULT_ASSETS_DIR = Path(r"d:\Otogi_workspace\Assets")
 DEFAULT_REPO_DIR = Path(__file__).resolve().parent.parent
 
 JP_RE = re.compile(r"[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]")
@@ -386,10 +387,128 @@ def extract_apk_ui_prefabs(
     }
 
 
+# =============================================================================
+# 4. Downloaded UI & Scene AssetBundles (TypeTree m_Text + Help Guide JSON)
+# =============================================================================
+DUMMY_STRINGS = {
+    "あいうえおかきくけこさしす",
+    "たいとる",
+    "なまえ",
+    "火属性キャ火属性キャ火属性キャ火属性キャ火属性キャ火属性キャ火属性キャ火属性キャ火属性キャ",
+}
+
+
+def extract_asset_ui_bundles(
+    assets_dir: Path,
+    out_ui_dir: Path,
+    preserved: Dict[str, Dict[str, Any]],
+) -> Dict[str, Any]:
+    bundle_files: List[Path] = []
+    for sub in ("scene", "ui", "etc"):
+        d = assets_dir / sub
+        if d.is_dir():
+            bundle_files.extend(sorted(p for p in d.rglob("*") if p.is_file() and not p.name.endswith(".md5")))
+    for top in ("common_ui", "organization", "mission_result", "ability_icon", "skill_icon", "none_icon"):
+        p = assets_dir / top
+        if p.is_file():
+            bundle_files.append(p)
+
+    grouped_ui: "OrderedDict[str, List[str]]" = OrderedDict()
+    grouped_help: "OrderedDict[str, List[str]]" = OrderedDict()
+    scanned = 0
+
+    for bf in bundle_files:
+        rel = str(bf.relative_to(assets_dir)).replace("\\", "/")
+        try:
+            env = UnityPy.load(str(bf))
+        except Exception:
+            continue
+        scanned += 1
+
+        go_names: Dict[int, str] = {}
+        for o in env.objects:
+            if o.type.name == "GameObject":
+                try:
+                    go_names[o.path_id] = o.read().m_Name
+                except Exception:
+                    pass
+            elif o.type.name == "TextAsset" and rel in ("scene/helper", "scene/otinder"):
+                try:
+                    d = o.read()
+                    scr = d.m_Script
+                    if isinstance(scr, (bytes, bytearray, memoryview)):
+                        scr = bytes(scr).decode("utf-8-sig", errors="ignore")
+                    if d.m_Name in ("helper-list", "helper-list-r"):
+                        arr = json.loads(scr)
+                        for cat in arr:
+                            cid = cat.get("Id", 0)
+                            cname = (cat.get("Name") or "").replace("\r\n", "\n")
+                            if JP_RE.search(cname):
+                                grouped_help.setdefault(cname, []).append(f"{rel}:{d.m_Name}#cat_{cid}")
+                            for tidx, tbl in enumerate(cat.get("Table") or []):
+                                ttitle = (tbl.get("Title") or "").replace("\r\n", "\n")
+                                if JP_RE.search(ttitle):
+                                    grouped_help.setdefault(ttitle, []).append(f"{rel}:{d.m_Name}#cat_{cid}_t{tidx}_title")
+                                for cidx, c in enumerate(tbl.get("Content") or []):
+                                    if c.get("Type") == "String":
+                                        ctext = (c.get("Text") or "").replace("\r\n", "\n")
+                                        if JP_RE.search(ctext):
+                                            grouped_help.setdefault(ctext, []).append(f"{rel}:{d.m_Name}#cat_{cid}_t{tidx}_c{cidx}")
+                except Exception:
+                    pass
+
+        for o in env.objects:
+            if o.type.name != "MonoBehaviour":
+                continue
+            try:
+                tt = o.read_typetree()
+            except Exception:
+                continue
+            txt = tt.get("m_Text")
+            if not isinstance(txt, str):
+                continue
+            norm = txt.replace("\r\n", "\n")
+            if not JP_RE.search(norm):
+                continue
+            if set(norm.strip()) <= {"あ", "え", "い", "テスト", "ダミー"} or norm.strip() in DUMMY_STRINGS:
+                continue
+            go_pid = (tt.get("m_GameObject") or {}).get("m_PathID", 0)
+            go_name = go_names.get(go_pid, f"go_{go_pid}")
+            ref = f"{rel}:{go_name}"
+            if norm not in grouped_ui:
+                grouped_ui[norm] = [ref]
+            elif ref not in grouped_ui[norm]:
+                grouped_ui[norm].append(ref)
+
+    ui_entries = [
+        build_entry("ui/asset_ui_bundles", "Assets/scene+ui", "bundle_ui_text", txt, refs, preserved)
+        for txt, refs in grouped_ui.items()
+    ]
+    ui_file = out_ui_dir / "asset_ui_bundles.json"
+    write_authoring_file(ui_file, "Assets/scene+ui", ui_entries, meta={"bundles_scanned": scanned})
+    print(f"  [Asset UI ] Assets/scene+ui     : {scanned:6d} bundles -> {len(ui_entries):6d} unique UI.Text strings")
+
+    help_entries = [
+        build_entry("ui/asset_help_guide", "Assets/scene/helper", "help_guide_text", txt, refs, preserved)
+        for txt, refs in grouped_help.items()
+    ]
+    help_file = out_ui_dir / "asset_help_guide.json"
+    write_authoring_file(help_file, "Assets/scene/helper", help_entries, meta={"source": "helper-list / helper-list-r"})
+    print(f"  [HelpGuide] Assets/scene/helper :      2 tables  -> {len(help_entries):6d} unique Help Guide strings")
+
+    return {
+        "bundles_scanned": scanned,
+        "ui_entries": len(ui_entries),
+        "help_entries": len(help_entries),
+        "files": ["authoring/ko/ui/asset_ui_bundles.json", "authoring/ko/ui/asset_help_guide.json"],
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extract all static Japanese texts for Otogi Frontier R into otogi-ko authoring/")
     parser.add_argument("--masterdata", type=Path, default=DEFAULT_MASTERDATA_DIR)
     parser.add_argument("--apk", type=Path, default=DEFAULT_APK_PATH)
+    parser.add_argument("--assets", type=Path, default=DEFAULT_ASSETS_DIR)
     parser.add_argument("--repo", type=Path, default=DEFAULT_REPO_DIR)
     args = parser.parse_args()
 
@@ -400,9 +519,16 @@ def main() -> None:
     master_report = extract_masterdata(args.masterdata, authoring_ko / "master", preserved)
     code_report = extract_apk_code_literals(args.apk, authoring_ko / "ui", preserved)
     ui_report = extract_apk_ui_prefabs(args.apk, authoring_ko / "ui", preserved)
+    bundle_ui_report = extract_asset_ui_bundles(args.assets, authoring_ko / "ui", preserved)
 
     total_master = sum(v.get("unique_entries", 0) for v in master_report.values())
     total_master_translatable = sum(v.get("translatable_entries", 0) for v in master_report.values())
+    ui_total = (
+        code_report["unique_entries"]
+        + ui_report["unique_entries"]
+        + bundle_ui_report["ui_entries"]
+        + bundle_ui_report["help_entries"]
+    )
     summary = {
         "schema": 1,
         "game": "otogi-frontier-r",
@@ -413,12 +539,15 @@ def main() -> None:
             "master_translatable_entries": total_master_translatable,
             "apk_code_literals": code_report["unique_entries"],
             "apk_ui_prefabs": ui_report["unique_entries"],
-            "ui_plus_code_total": code_report["unique_entries"] + ui_report["unique_entries"],
-            "grand_total_entries": total_master + code_report["unique_entries"] + ui_report["unique_entries"],
+            "asset_ui_bundles": bundle_ui_report["ui_entries"],
+            "asset_help_guide": bundle_ui_report["help_entries"],
+            "ui_plus_code_total": ui_total,
+            "grand_total_entries": total_master + ui_total,
         },
         "masterdata": master_report,
         "apk_code_literals": code_report,
         "apk_ui_prefabs": ui_report,
+        "asset_ui_bundles": bundle_ui_report,
     }
     report_path = args.repo / "review" / "extraction_report.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
