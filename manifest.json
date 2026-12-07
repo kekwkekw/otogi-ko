@@ -2,26 +2,26 @@
   "schema": 1,
   "game": "otogi-frontier-r",
   "package": "jp.co.dmm.dmmgames.kms",
-  "generated_at": "2026-12-07T11:56:28Z",
-  "authoring_manifest_sha256": "34c857804d02fcbd8350cf602f5d1032e08aca091f18323b87fdafa2a57e86b8",
+  "generated_at": "2026-12-07T13:18:01Z",
+  "authoring_manifest_sha256": "62286c2eb9e7dc1ebe5f9b0a2224419d73d1307f6a89cc1545fa2fa1c7e616e5",
   "stats": {
-    "ui_extracted": 2998,
-    "ui_entries": 2625,
+    "ui_extracted": 3125,
+    "ui_entries": 2752,
     "ui_scoped_entries": 0,
-    "ui_templates_patterns": 19,
-    "names_entries": 0,
+    "ui_templates_patterns": 36,
+    "names_entries": 88,
     "master_extracted": 116075,
     "master_translatable": 114517,
-    "master_entries": 35,
-    "scenario_scripts": 0,
-    "scenario_lines": 0,
+    "master_entries": 260,
+    "scenario_scripts": 18,
+    "scenario_lines": 1076,
     "image_bindings": 0
   },
   "core": {
     "ui": {
       "path": "translations/ko/ui.json",
-      "sha256": "de48a69f54f6561be1f0fbe8af445b2bfc4b20183fe24ab3fa5fcbc1cf579c58",
-      "bytes": 347514
+      "sha256": "365518c6cbb88e8675ae0e15a1a05f290adef9b0e8333ab507ed5bfc777a2e72",
+      "bytes": 359184
     },
     "ui_scoped": {
       "path": "translations/ko/ui_scoped.json",
@@ -30,23 +30,23 @@
     },
     "ui_templates": {
       "path": "translations/ko/ui_templates.json",
-      "sha256": "4b5096a511dad4281d84ab857eeb31ecf3c59115a4565761062d8fa174e9be1d",
-      "bytes": 2767
+      "sha256": "5deb63e6de5fbe5700f64c22c163899ea061d0a79a77a9fa5cca91b6e29e61c6",
+      "bytes": 6140
     },
     "names": {
       "path": "translations/ko/names.json",
-      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-      "bytes": 3
+      "sha256": "7adc1f7bc891ed50deffa721e6c28122ec94d60a581bd71b54461931c63882f6",
+      "bytes": 3306
     },
     "master": {
       "path": "translations/ko/master.json",
-      "sha256": "68ae1c5e2b22cdbab69a210db855b035be8d2b44d2061545fa421df4705e7c22",
-      "bytes": 1755
+      "sha256": "00d7fc3ff03daacc9b03efb57b20e3ff75c0955acc225bdcc254d4b0d74b9f59",
+      "bytes": 34193
     },
     "scenario_index": {
       "path": "translations/ko/scenario_index.json",
-      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
-      "bytes": 3
+      "sha256": "ddd2de3b4593f5eb5755df254d8528654d08d491de981046b9f8c39e3825bce5",
+      "bytes": 3629
     }
   },
   "images": {

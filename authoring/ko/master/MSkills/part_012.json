@@ -86132,9 +86132,9 @@
         "MSkills:900802/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "저니의 가호",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -86154,9 +86154,9 @@
         "MSkills:900802/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "저니의 가호",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -86175,9 +86175,9 @@
         "MSkills:900801/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아군 전원: 모든 파라미터 160％ 상승·모든 상태 이상 내성 150 상승·받는 대미지 15％ 경감·아군 버프 효과 50％ 한계돌파·매 턴 시작 시 대미지 100％ 경감 실드 1장 부여·매 턴 시작 시 불리 효과 4개 리프레시, 광속성 캐릭터: 공격력&방어력&공격 마력&회복 마력&민첩 120％ 상승",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -92933,9 +92933,9 @@
         "MSkills:950875/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "슈팅스타 내비게이트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -92983,9 +92983,9 @@
         "MSkills:950875/d"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "적 전체에게 파티 멤버 전원 힘을 합쳐 광속성 절대 대미지를 주고, 아군 전원: 공격력&공격 마력 5.0배·은정(만능의 인장 3rd·발동 시 CT 100％ 증가) 부여·30％ 확률로 공격 회피",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -93013,9 +93013,9 @@
         "MSkills:950885/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "실버스텝 가이드",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -93063,9 +93063,9 @@
         "MSkills:950885/d"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "적 전체에게 파티 멤버 전원 힘을 합쳐 광속성 초극대 대미지를 주고, 아군 전원: 공격력&공격 마력 6.0배·은정(만능의 인장 3rd·발동 시 CT 100％ 증가) 부여·40％ 확률로 공격 회피",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -93093,9 +93093,9 @@
         "MSkills:950895/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아브니르 디렉션",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -93143,9 +93143,9 @@
         "MSkills:950895/d"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "적 전체에게 파티 멤버 전원 힘을 합쳐 광속성 초극대 대미지를 주고, 아군 전원: 공격력&공격 마력 7.0배·은정(만능의 인장 3rd·발동 시 CT 100％ 증가) 부여·50％ 확률로 공격 회피",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -109103,9 +109103,9 @@
         "MSkills:1100395/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아누",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -109124,9 +109124,9 @@
         "MSkills:1100395/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아누",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

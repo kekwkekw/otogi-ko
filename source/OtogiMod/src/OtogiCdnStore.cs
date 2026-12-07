@@ -41,6 +41,7 @@ namespace OtogiMod
         public static string FontFilePath => Path.Combine(CdnCacheDir ?? "", "fonts", "NotoSansKR-Regular.ttf");
 
         private static readonly HttpClient Http = new HttpClient { Timeout = TimeSpan.FromSeconds(15) };
+        private static readonly UTF8Encoding Utf8NoBom = new UTF8Encoding(false);
         private static readonly object DictLock = new object();
 
         private static Dictionary<string, string> _uiExact = new Dictionary<string, string>(StringComparer.Ordinal);
@@ -91,7 +92,7 @@ namespace OtogiMod
                 else
                 {
                     var opts = new JsonSerializerOptions { WriteIndented = true };
-                    File.WriteAllText(cfgPath, JsonSerializer.Serialize(Config, opts), Encoding.UTF8);
+                    File.WriteAllText(cfgPath, JsonSerializer.Serialize(Config, opts), Utf8NoBom);
                 }
             }
             catch (Exception ex)
@@ -235,25 +236,35 @@ namespace OtogiMod
 
                 try
                 {
-                    var sb = new StringBuilder("^");
                     var literalParts = new StringBuilder();
                     int lastIdx = 0;
                     foreach (Match m in matches)
                     {
-                        string lit = jp.Substring(lastIdx, m.Index - lastIdx);
-                        literalParts.Append(lit);
-                        sb.Append(Regex.Escape(lit));
-                        sb.Append("([^\r\n]{1,64}?)");
+                        literalParts.Append(jp.Substring(lastIdx, m.Index - lastIdx));
                         lastIdx = m.Index + m.Length;
                     }
-                    string tail = jp.Substring(lastIdx);
-                    literalParts.Append(tail);
-                    sb.Append(Regex.Escape(tail));
-                    sb.Append("$");
+                    literalParts.Append(jp.Substring(lastIdx));
 
                     string outsideLiterals = literalParts.ToString();
-                    if (outsideLiterals.Trim().Length < 2 || !ContainsJapanese(outsideLiterals))
+                    string trimmedLit = outsideLiterals.Trim();
+                    if (trimmedLit.Length < 2 || !ContainsJapanese(trimmedLit))
                         continue;
+
+                    // Short literals (<= 3 chars, e.g. "記憶{0}", "セット{0}", "{0}位") must only capture numbers/alnum
+                    // so they never hijack prose like "記憶に残る傷" -> "기억 に残る傷".
+                    string captureGroup = trimmedLit.Length <= 3 ? "([0-9,./+-]+)" : "([^\r\n]{1,64}?)";
+
+                    var sb = new StringBuilder("^");
+                    lastIdx = 0;
+                    foreach (Match m in matches)
+                    {
+                        string lit = jp.Substring(lastIdx, m.Index - lastIdx);
+                        sb.Append(Regex.Escape(lit));
+                        sb.Append(captureGroup);
+                        lastIdx = m.Index + m.Length;
+                    }
+                    sb.Append(Regex.Escape(jp.Substring(lastIdx)));
+                    sb.Append("$");
 
                     var rx = new Regex(sb.ToString(), RegexOptions.Compiled | RegexOptions.Singleline);
                     list.Add(new CompiledTemplate
@@ -320,7 +331,7 @@ namespace OtogiMod
                 }
 
                 string localManifest = Path.Combine(CdnCacheDir, "manifest.json");
-                File.WriteAllText(localManifest, rawManifest, Encoding.UTF8);
+                File.WriteAllText(localManifest, rawManifest, Utf8NoBom);
 
                 if (anyChanged)
                 {
@@ -483,6 +494,36 @@ namespace OtogiMod
                     }
                 }
 
+                // Line-wrap fallback for short icon labels (e.g. wrapped skill/item names like "アブ\nソルート\nヴォイス")
+                if (norm.Length <= 40 && norm.IndexOf('\n') >= 0 && ContainsJapanese(norm))
+                {
+                    string flat = norm.Replace("\n", "").Trim();
+                    if (flat.Length > 0)
+                    {
+                        if (Config.EnableUiTranslation && _uiExact.TryGetValue(flat, out translated))
+                            return true;
+                        if (Config.EnableMasterTranslation && (_masterExact.TryGetValue(flat, out translated) || _namesExact.TryGetValue(flat, out translated)))
+                            return true;
+                    }
+                }
+
+                // Truncated character name fallback (e.g. "マウラ真鯉ve..", "ノア花嫁202..")
+                if (Config.EnableMasterTranslation && norm.EndsWith("..", StringComparison.Ordinal) && norm.Length >= 5 && norm.Length <= 24 && _namesExact.Count > 0)
+                {
+                    string pref = norm.Substring(0, norm.Length - 2);
+                    if (pref.Length >= 3 && ContainsJapanese(pref))
+                    {
+                        foreach (var kv in _namesExact)
+                        {
+                            if (kv.Key.StartsWith(pref, StringComparison.Ordinal))
+                            {
+                                translated = kv.Value;
+                                return true;
+                            }
+                        }
+                    }
+                }
+
                 if (Config.EnableUiTranslation && _formatTemplates.Count > 0 && norm.Length <= 260 && ContainsJapanese(norm))
                 {
                     for (int i = 0; i < _formatTemplates.Count; i++)
@@ -521,7 +562,7 @@ namespace OtogiMod
                 string outPath = Path.Combine(dir, $"{safeId}.json");
                 if (!File.Exists(outPath))
                 {
-                    File.WriteAllText(outPath, rawJson, Encoding.UTF8);
+                    File.WriteAllText(outPath, rawJson, Utf8NoBom);
                     Log?.Msg($"[OTOGI-CAPTURE] Saved {kind}/{safeId}.json ({rawJson.Length} chars)");
                 }
             }
@@ -535,9 +576,14 @@ namespace OtogiMod
         {
             if (!Config.LogUntranslatedUi || string.IsNullOrEmpty(text)) return;
             if (!ContainsJapanese(text)) return;
-            // Suppress 1-by-1 typewriter substrings from dialogue text boxes
+            // Skip already-partially-translated strings or lines containing Korean player nicknames
+            if (ContainsHangul(text)) return;
+            // Suppress 1-by-1 typewriter substrings and other players' helper nicknames
             if (!string.IsNullOrEmpty(objectPath) &&
-                (objectPath.Contains("CharacterText") || objectPath.Contains("MessageText") && objectPath.Contains("Still")))
+                (objectPath.Contains("CharacterText") ||
+                 (objectPath.Contains("MessageText") && objectPath.Contains("Still")) ||
+                 objectPath.Contains("HeplerParts/NameLabel") ||
+                 objectPath.Contains("HelperParts/NameLabel")))
             {
                 return;
             }
@@ -555,7 +601,7 @@ namespace OtogiMod
                 });
                 lock (UntrLogLock)
                 {
-                    File.AppendAllText(_untranslatedLogPath, line + "\n", Encoding.UTF8);
+                    File.AppendAllText(_untranslatedLogPath, line + "\n", Utf8NoBom);
                 }
             }
             catch { }

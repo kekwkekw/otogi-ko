@@ -23,6 +23,7 @@ namespace OtogiMod
             TryHook(harmony, typeof(RichAdventureLogCell), "Initialize", prefix: nameof(RichLogInitPrefix));
 
             TryHook(harmony, typeof(AdventurePlayer), "Play", prefix: nameof(ClassicAdventurePlayPrefix));
+            TryHook(harmony, typeof(AdventurePlayer), "AdventurePlay", prefix: nameof(ClassicAdventurePlayListPrefix));
             TryHook(harmony, typeof(AdventureCharacterMessage), "Show", prefix: nameof(ClassicCharMsgShowPrefix));
             TryHook(harmony, typeof(AdventureNarrationMessage), "Show", prefix: nameof(ClassicNarrationShowPrefix));
 
@@ -71,20 +72,25 @@ namespace OtogiMod
                 if (mAdultViewModel == null || !OtogiCdnStore.Config.EnablePassiveScenarioCapture)
                     return;
 
-                string sid = mAdultViewModel.Id.ToString();
-                var details = mAdultViewModel.MAdultDetails;
-                if (details != null)
+                // Always prefer canonical mAdultId (matches FullList.csv chara/still/<id> and avoids StillPath collisions across episodes)
+                string sid = mAdultViewModel.Id > 0 ? mAdultViewModel.Id.ToString() : null;
+                if (string.IsNullOrEmpty(sid))
                 {
-                    for (int i = 0; i < details.Count; i++)
+                    var details = mAdultViewModel.MAdultDetails;
+                    if (details != null)
                     {
-                        string sp = details[i]?.StillPath;
-                        if (!string.IsNullOrEmpty(sp))
+                        for (int i = 0; i < details.Count; i++)
                         {
-                            var m = DigitsRx.Match(sp);
-                            if (m.Success) { sid = m.Groups[1].Value; break; }
+                            string sp = details[i]?.StillPath;
+                            if (!string.IsNullOrEmpty(sp))
+                            {
+                                var m = DigitsRx.Match(sp);
+                                if (m.Success) { sid = m.Groups[1].Value; break; }
+                            }
                         }
                     }
                 }
+                if (string.IsNullOrEmpty(sid)) sid = "unknown";
                 string json = mAdultViewModel.ToJson();
                 OtogiCdnStore.SaveCapturedScenarioJson("still", sid, json);
             }
@@ -160,15 +166,25 @@ namespace OtogiMod
         // -----------------------------------------------------------------
         private static void ClassicAdventurePlayPrefix(int mSceneId, Il2CppSystem.Collections.Generic.List<StoryDetailViewModel> storyDetailViewModels)
         {
+            CaptureClassicStoryList(mSceneId, storyDetailViewModels);
+        }
+
+        private static void ClassicAdventurePlayListPrefix(Il2CppSystem.Collections.Generic.List<StoryDetailViewModel> mSceneViewModels)
+        {
+            CaptureClassicStoryList(0, mSceneViewModels);
+        }
+
+        private static void CaptureClassicStoryList(int fallbackSceneId, Il2CppSystem.Collections.Generic.List<StoryDetailViewModel> list)
+        {
             try
             {
-                if (storyDetailViewModels == null || !OtogiCdnStore.Config.EnablePassiveScenarioCapture)
+                if (list == null || list.Count == 0 || !OtogiCdnStore.Config.EnablePassiveScenarioCapture)
                     return;
-                for (int i = 0; i < storyDetailViewModels.Count; i++)
+                for (int i = 0; i < list.Count; i++)
                 {
-                    var st = storyDetailViewModels[i];
+                    var st = list[i];
                     if (st == null) continue;
-                    string sid = st.MSceneId.HasValue ? st.MSceneId.Value.ToString() : $"{mSceneId}_{i}";
+                    string sid = st.MSceneId.HasValue ? st.MSceneId.Value.ToString() : $"{fallbackSceneId}_{i}";
                     OtogiCdnStore.SaveCapturedScenarioJson("adv", sid, st.ToJson());
                 }
             }

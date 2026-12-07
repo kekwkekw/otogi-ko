@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source_asset": "runtime/untranslated_ui.jsonl",
-  "entry_count": 245,
+  "entry_count": 372,
   "entries": [
     {
       "entry_id": "75f0e8791f4149a9309a81b35cd701cad29a72a8b7e8c8808808a8b91728dffa",
@@ -5329,6 +5329,2859 @@
       "translation_ko": "견습",
       "publication": "publish",
       "review_status": "phase1b_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "869b250bf4e73b1672fcae5aadd9992a95d46c6eceb595bc5c0c86fbfb787bb1",
+      "source_jp": "プロフィール1解放",
+      "source_sha256": "ae843c30f28bf8cd0afeb5a336fec4d33b52e8ede86088971038713d74c78ed6",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Content/Text(Clone)"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "프로필 1 해방",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fdc08c30ceb4bdedde87a851966021fcb3718fc1d7d378fbfa50ac92b3719044",
+      "source_jp": "全パラメータ+300",
+      "source_sha256": "be12565246b4e0e794fd098378456eb55a307c848d86ee21b9afaec80bb445c6",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Content/Text(Clone)"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "모든 파라미터 +300",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7817ae02db078c8cc86d8bd7fcf43e82ab72620d5e0812878c83bdaa199cbf5d",
+      "source_jp": "プロフィール2解放",
+      "source_sha256": "0eb3d159930e34d8714d152772239265005eeaa3dd7da0bee2d9f6ddc320d24f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Content/Text(Clone)"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "프로필 2 해방",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad504f328b6da31a2f57ee70ad8706f2a92768fbb66093442748f8c8a4aa312c",
+      "source_jp": "プロフィール3解放",
+      "source_sha256": "521dc68f83771325a729ec55d684a7e6843641307ac7c8c239b1917d41c3a5fa",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Content/Text(Clone)"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "프로필 3 해방",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0abbda2370c1a21b97109c0ed2388098e447af69dc9566ec21e4df7b365f9f1d",
+      "source_jp": "プロフィール4解放",
+      "source_sha256": "b08b53f67a07f218d42aca941dc39737679a741f61c862b8985103844fb3f3d7",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Content/Text(Clone)"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "프로필 4 해방",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "abb98464887e6a16d01a4f1afa1f4d34a34f12156dbae7134f53836217e55d6a",
+      "source_jp": "メインクエスト「1-9.2つ目の鍵」をクリア",
+      "source_sha256": "c602d25fc1a47afbbb17ab61bd96a79f2d46c28eeeb3b13e332be0c248101d6d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "BeginnerMissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "메인 퀘스트 「1-9. 두 번째 열쇠」 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "9",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1a0ca169f32f76c84d6b7e0273f4df9db4d17bf25495807a10e49ef0bfd7e2d",
+      "source_jp": "任意のキャラクターを1回強化",
+      "source_sha256": "a1d16b2db87a9b065fe7c99373fde9616632b698d23d45e2026509d9001029ac",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "BeginnerMissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "임의의 캐릭터 1회 강화",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b5861b979b45a04f798edd13fc2f822ca92568a0fba140358c51e0bf748d7ec",
+      "source_jp": "任意のキャラクターを1回進化",
+      "source_sha256": "d64c542394db5b3a35ea5e3f3b95b0cc3f03ff3747026a7fee9f166411e06802",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "BeginnerMissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "임의의 캐릭터 1회 진화",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d68a4e364a137938764c8b312290b7541551c1d2537b917f58e9be918fddd6cf",
+      "source_jp": "任意のキャラクターのキャラエピソードを1回閲覧",
+      "source_sha256": "e88bc476e12597f8e4a83a5afd17da88af699656be472e760a967d3705134044",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "BeginnerMissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "임의의 캐릭터의 캐릭터 에피소드 1회 열람",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ff4acaa1211b12d1a8aee97db27e87b939a2b69dea7387fdbb0bdf10a233de25",
+      "source_jp": "プレイヤーランク10を達成",
+      "source_sha256": "07153d20089300a4699c71cc36ba5d919307f2db9c7dcddeee5b54916e0b8613",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "BeginnerMissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "플레이어 랭크 10 달성",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1ad7f89882f08191ae0af4e1bb9fb293701ee6b4e9a5421159000bcc97037e4d",
+      "source_jp": "アカデミーフェスタ",
+      "source_sha256": "12cd3da56b6ef58c762f6a05e97c2e96950cab974ceb4beb2c4c96b3e90cf34f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "LocationLabel/Name"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "아카데미 페스타",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5e02a707ee7c32768c8f7113b79f05965deee9823e8e8739b81dca2e385dff0a",
+      "source_jp": "アカデミーフェスタ1",
+      "source_sha256": "0ff0f574bd1d563fd52cf68dccb60dc09f459e2d1a75623bd40dc44eebd6babd",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "아카데미 페스타 1",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b5a961a66df9d5c0b771cc963c90a849c65b762099d313b288390126f2b2aacd",
+      "source_jp": "初回クリア報酬について",
+      "source_sha256": "06772cd582f460aa99a3f2353c9aef834c3a05e939f67ba018b556f26584691d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsTitle"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "초회 클리어 보상에 대하여",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "28641c6c00c0aff08e5f5a5efbffd6a4e0e72429d4b2c6fa7d06b0039ee5efc6",
+      "source_jp": "初回クリア報酬でスタージェムを獲得できます。\nどんどんクリアしてスタージェムを集めましょう。",
+      "source_sha256": "57c473686b311d885a07e27d651bc18b8717d0fff38304c55bb7dfda7cd5f723",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "초회 클리어 보상으로 스타 젬을 획득할 수 있습니다.\n계속 클리어하여 스타 젬을 모아 보세요.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6eec358c94dc49cee5942423e66ff2d66b346bff493c34c2acd4fd6b0fadb2d4",
+      "source_jp": "フレンドを作るとバトルの助っ人に連れて行きやすくなりま\nす。沢山のフレンドと一緒に有利にゲームを進めましょう。",
+      "source_sha256": "e51d0a9d52a2ffa91facf92eb05fdd3434302dca1a51f38ed51d624a7fd73bf9",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친구를 만들면 배틀 서포터로 데려가기 쉬워집니다.\n많은 친구와 함께 유리하게 게임을 진행해 보세요.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "961b34319bf7fc72c586b6801fb4775eabdd355b084f55c14e36061468236247",
+      "source_jp": "初回クリア報酬として\nスタージェムx10を獲得しました。",
+      "source_sha256": "4301d763c159bf1ed6e2fed677ef5af4726d07b647c6d54f0e210ac22de7b5b9",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "RewardWindow/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "초회 클리어 보상으로\n스타 젬 x10을 획득했습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52ee2423f517d556e3de4cf2ef5922b494fba99919d19836fb3f85d593353774",
+      "source_jp": "アカデミーフェスタ2",
+      "source_sha256": "1e2c0061bb6bc0b2e4e33b04756890f1806dca522b81237ca68cbe3451e4bbca",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "아카데미 페스타 2",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f6f7c9c00790ae7a342293d7ad47a68a73c687937fa3ee8d10a5f195b794334",
+      "source_jp": "キャラLv30を3人達成",
+      "source_sha256": "5cdb16a1d61095eecb19cb12293bb46331b7a9ef76a51eb84842938739202e4c",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터 Lv30 3명 달성",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8371b9967ebebd50ecf99ade8082732121e76ce563ca4f5ec05196c043b19252",
+      "source_jp": "キャラLv50を3人達成",
+      "source_sha256": "7c573e9b2e97d571cf123417f4261243c946dce46fdef29b9b2a3f528db80b23",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터 Lv50 3명 달성",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "07f48eafeb4940881a909e24e63b6f412620c1f78eb74c44cabab0ac8a026993",
+      "source_jp": "キャラLv70を3人達成",
+      "source_sha256": "fdb5dd73384e9195c48d65c956d57fe1ace0fe0ecca4feee40d71292cdbfab86",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터 Lv70 3명 달성",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bd87a5a2662d897bdb66da967a93b93d203f1300f3d127af1381ab1d1fa3c04f",
+      "source_jp": "キャラを3回進化させる",
+      "source_sha256": "ad39ad9e9446a69fd157001d7d3b4e35d0ac1ae5cbb76b7403938725c4c3643b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터를 3회 진화시키기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c1e9d66eca526f76fce3d5a9fa864d6da93285c249308444c4c43e48849201a2",
+      "source_jp": "デイリーミッション",
+      "source_sha256": "a2339555dbe9db615cea7605de1254daa6a90be20b3885bb6a333a84d5728bff",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "EventName/Value"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "데일리 미션",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ae70e8c4672f8c9a72724ea2669e5883cf7c83cfa05ae97d2829e0a1e0c20e2",
+      "source_jp": "クエストを1回クリア",
+      "source_sha256": "c694937806ff56aaa50bbd416d3fff62ec1c3f1e67c38a6e038a27732bb39f85",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "퀘스트 1회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3727fe88c592545c6e717fbd1371e61094b7ab26e04f6cedb4422df1ccf1527b",
+      "source_jp": "クエストを3回クリア",
+      "source_sha256": "b6e1d339b8b006fc21d139467cc97c1bd160a3961f9b3e824f4a34c02ad14cb6",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "퀘스트 3회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e660ba059fe1cf5d21dd981362a3a8637cb51cd335cfc8f32b1a67b080084475",
+      "source_jp": "クエストを5回クリア",
+      "source_sha256": "b91bdc3d386bad030419c74c2ffcc7869b9ed3f936b4ce8fdfb264f6de85e96d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "퀘스트 5회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "64bdbc5e5ac0523c0634bcfba2a699d54b5c660a3d5c5c6d073d205da77baad3",
+      "source_jp": "「進化の秘境」を3回クリア",
+      "source_sha256": "94b97c3ec4ccc0602e78559cb9add7be8fd0c0cb5101ef78676d5e6b4f64b22b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "「진화의 비경」 3회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2856bda65f4394c0c5918d4620ac52a0a2e6a9fd95943d102a627177771ace54",
+      "source_jp": "「武装の秘境」を3回クリア",
+      "source_sha256": "95e6c9821318d67f969bcaf2c4cc8e20ecf41b86ce1b502e4a0e5354706b3a84",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "「무장의 비경」 3회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0cc356fe42d5d626410c5ccffb9dca05a79dce696c07c204570f20180d0e225c",
+      "source_jp": "「親愛の秘境」を3回クリア",
+      "source_sha256": "c41ff1e70ec53d5e6e8e2c6d1a119e791735601a73885f457645ac7efd9d4b85",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "「친애의 비경」 3회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4b5515571244f3fb38fc558d3f5ed3d3bbae1903de9ce2f79bac807d56274cf5",
+      "source_jp": "デイリーミッションを全てクリア",
+      "source_sha256": "f849be6a31749a325b4006764057a0a5b9ad5057b7798ceebfa8acf1f7c292f6",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "데일리 미션 모두 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25fbd8c4daf80511391f0c8a09b628f51096f7d9d7f554d19dcef4d677798cad",
+      "source_jp": "メルヒェンの裏表紙",
+      "source_sha256": "77e7b435fed892e46aa39349ee51bf094368704fe946dae7222a5736153e72ea",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "EventName/Value"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "메르헨의 뒷표지",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3aa614ec786e9e8e63a4729cc021d3d08269f8f93df7d6eac2d3afe8f79221d",
+      "source_jp": "該当イベント内のクエストを5回クリア",
+      "source_sha256": "1cf468504357908650fd5763a4f98630389f9b63a506f0fe5d82a82d392ff84d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "해당 이벤트 내 퀘스트 5회 클리어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a3f0db60a011c7c48c692923265c19823712f43599eb467e12bd866fcb95a164",
+      "source_jp": "魅惑のえちるーむ",
+      "source_sha256": "c3e43ad4c201bcfc006ca47193b7adbc679fca531af60a1d9841590fc808664a",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "82/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "매혹의 에치 룸",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8877df68ae4b790c398c39920e32ee9ea60c62d20bfdf70a233afbb1ea1fcf1c",
+      "source_jp": "うっかりサキュバス",
+      "source_sha256": "205d16d28a710a0ae26955e842abc80afaf9835bbb688b7d71c59498717e5cff",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "83/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "덜렁이 서큐버스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "677d13522070176816ab4e24f1657ffa48b37de928f7da04cdb20bd953aae566",
+      "source_jp": "収監。尋問。そして……",
+      "source_sha256": "e06d64c4c2919f41327bdf7e74d3ff580e385c80dd203760f0e7ac4253cd9c8a",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "84/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "수감. 심문. 그리고……",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7f93cf2cb7fc366e7530ae809accb136b1c55c7f449e6a25b5ecad836bd3e1bd",
+      "source_jp": "謎歌と清々しい青空の下で",
+      "source_sha256": "deccac102f5a753847adb9ac6fa641f87ad30ca2393778c651a59a39cc69a2b4",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "85/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "수수께끼 노래와 상쾌한 푸른 하늘 아래에서",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a8c0e86648abe7fbfcaa6eecc29f8e4e35812b627ee81b0b5a3070059a9cd8d1",
+      "source_jp": "熱視線",
+      "source_sha256": "1f37ce900379a072e327400f568f83767be3d9145ace3551f13e4f47dbbf7d9f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "86/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "뜨거운 시선",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cb6383f64a8607707e0d3aab3cc112f5a11836db5b197af316c0cef631e761b4",
+      "source_jp": "経験を重ねて",
+      "source_sha256": "0602efed172ad03d20e4aed41e11e8ac598bdd3ba591adf9648bf561e367c295",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "87/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "경험을 쌓아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "26428a37dc6711e45a13ea649f56e3da522856edb6ba43ddbdb4b759fb4ae4e3",
+      "source_jp": "横槍払って",
+      "source_sha256": "def22b9e9b4dbbc580a1e7a8fdcc79b79ef731a0fbb40fa1eda84410c8e01505",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "88/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "방해를 물리치고",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c09f13db444cce52a49e7f69f7289bf741a3f5b079577296577eef8f808ffe1",
+      "source_jp": "飲みすぎ注意",
+      "source_sha256": "2e39ae223aa0d10face3fd24228eb1a36bf00e9046dd1f077bbff4fad0f40e67",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "89/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "과음 주의",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3d0b52a0f2718ed86ce576103a2556faf8ec7fb780a28af5d858e0d9c9fe0821",
+      "source_jp": "私だけのために",
+      "source_sha256": "1ba09745b78084f1fc2f258ae8a0e25d15e7c046db3ae410d930900c4ea64ad9",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "90/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "나만을 위해서",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e09f4bacfc676394dd8e2b3105ab6faf4a149d35ded120db22d094672474e3d",
+      "source_jp": "みんなのジーア",
+      "source_sha256": "5aecfba07092fa1dea33c62bbca3a4fcb853c825c860931e01b6774cee2bec06",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "91/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "모두의 지아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c8b40531e03a7aa53a6e3215526265b18b8dcac2ad3faaa38c75914ef88396b6",
+      "source_jp": "イイカンジになってもいいんだ？",
+      "source_sha256": "58469dc19defd1aeb673acc7cd466ea6b21fa872bfd167bf6ca240cf9bac48d2",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "92/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "좋은 분위기가 되어도 되는 거지?",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ff25ddfdc4413ca6b10569b28798279a6160c6bb7621b1c3c4dfdedf5446e6c8",
+      "source_jp": "ダークマターゾーン",
+      "source_sha256": "825a825018c1c85a00df3cd38a37a1eb92026fd1dda6c5d2d581c76bc77e1682",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "93/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "다크 매터 존",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6e63cbdcf3017340913ed96cd4c38deed01063a84b62d10d06179462e63000f4",
+      "source_jp": "お昼寝日和",
+      "source_sha256": "4d70c89a292c357db73874df2f6f0f4f289410dee53561e0700ab67842bba88e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "94/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "낮잠 자기 좋은 날",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "00dd0cd75594a7329a26a637b6d0e6823e3e7b4f551b4ba2ec18b9a81beacdf5",
+      "source_jp": "潜り潜られ",
+      "source_sha256": "3f6b019fc0d3de90675331df2ce7b2e4a47743176e9614059daeb49f2a8f2f45",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "95/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "파고들고 파고들리며",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d4b4471f12568b949811af701a3ce96150d65a13b6c269d18ca19bc0f67ab38",
+      "source_jp": "学びの姿勢",
+      "source_sha256": "3dc1e8f35571c6d3b0abec9bc890a965602b4d634450f8ed9c1aa0f154d900fb",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "96/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "배움의 자세",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6a3e8564ca3c744d987f8ce4c683ab0e100da8821415cd6a1c812721ccdee67f",
+      "source_jp": "欲張りなココロニ",
+      "source_sha256": "692ab3f45b89a037dc67a68eb83b979290c837f9c4642ddea0758435ab67e5ea",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "97/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "욕심쟁이 코코로니",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33a4d15f2e9ebd942b04590e98560883094f10fcbe296d5861783a3b04ff0776",
+      "source_jp": "アプリで繋がる",
+      "source_sha256": "ff57de229601636ecc0b38d749eead4810d9a27136b2e54584d36fa3401d54ef",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "98/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "앱으로 이어지다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3635305d830644a29a7856a03efa77853b048cb5b8cfecf9341ced81d8b04bee",
+      "source_jp": "魅惑の居残り授業",
+      "source_sha256": "33ba81a424a581b4b0c3d4e5dd63e8d9fb74ac850f75dc8fd370794d613b2684",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "100/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "매혹의 방과 후 보충 수업",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c7b4949fc0e6e1912d9e7a353005d229e355f306990cb321f8abc2bcecbd0128",
+      "source_jp": "ドロシーちゃんのために",
+      "source_sha256": "56c4bc0b106bc868954ae235f08c33552eeb2e936249522330672754c3cdff58",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "101/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "도로시 짱을 위해서",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f689a638c4aa823ea1f025225647c167d501472b9a65c9ca4b084f8692044468",
+      "source_jp": "あなたに変えられてしまって……",
+      "source_sha256": "5a478f3d8e75cbc2132f5b4857b96aa3b26bddbab3299550b0653a232a41c85a",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "102/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "당신에 의해 바뀌어 버려서……",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "97d54bf87b7472f27bb3fe9992b14132bd4c0469ffb64a695b37cd2e5077b49f",
+      "source_jp": "社員旅行にて",
+      "source_sha256": "70a649d03c17d24ffff1e3c58ee3d71796b19b0a0e8297c851eaa36a9c23d398",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "103/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "사원 여행에서",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0522474339c30fd09d6e222cbc0d4b5a0bc2d207438c03965d1f780712ff5dc3",
+      "source_jp": "ともだちと街遊び",
+      "source_sha256": "7f8f5994ab0d36c1a76ba77e917131a1d202efef450f45774fecebc34de7542e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "104/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친구와 시내 구경",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33aeb9003f59716ff6f4b8fe1f4b9ed0ac857a6a87576a1bea688b0d4ab74d69",
+      "source_jp": "せっかくの機会ですから",
+      "source_sha256": "02a2874c0a77a74206d0777934ea1d58c00a90263167e4f1430614b5a7409ffb",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "105/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "모처럼의 기회니까요",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "afd0f3a8789d35c0bbe2cb54c8d239a567445825d4410a1030a495fa616c3d32",
+      "source_jp": "干してある方が悪い",
+      "source_sha256": "57204ef64983e2f2c45e0f6280391f649b574ea2e914e35c00601a937a95c8db",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "106/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "널어 둔 쪽이 잘못이야",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94517f58149e2a480f1d3a989894d8b334c4a4fa1dec24d95f3b5b24f7d9caa1",
+      "source_jp": "テクノロジーは成長分野",
+      "source_sha256": "23a4ca29bc40b23cf5fef17f92c402844cef45fce9337cb4fc4680acf440e932",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "107/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "테크놀로지는 성장 분야",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9349fcb2e88061449a7ebf8b8e2ecf450e22d67d49136d80cfba5a2b6f25c3f8",
+      "source_jp": "もう戻れないかもしれない……",
+      "source_sha256": "198dbf17f3f3a6914ce691c772f7b98d5240bbd3cf0471201c6ac7b98d7a8305",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "108/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "이제 돌아갈 수 없을지도 몰라요……",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "408e5d30961fe6af3b4e17366c0e042a33607eb50c5aedd4fef288d99d8216be",
+      "source_jp": "カプ姉の抜き打ちテスト、再び。",
+      "source_sha256": "cf65735089568f25bf2b3c610328f11bf6fe2b191d7709ec36949e6fa894c21f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "109/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "카프 누나의 깜짝 테스트, 다시 한번.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76f2e2468d2572a4e6293acc25d030e7ce736beea0b2a1bf0d68742b3f1df3d9",
+      "source_jp": "真実はいつもひとつ",
+      "source_sha256": "d6de1506cc931982aa70df484007c1f32b4ca6e260db8aa6a1fa69fc7c58bf14",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "110/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진실은 언제나 하나",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "13c9b42efe166131a712f228fa628e1f271073b6ac7a2b706204a5bc5e9f3d0c",
+      "source_jp": "ケーキはいつだっておいしい",
+      "source_sha256": "1bd915c154300f90be45f549b6f3963c5ed677a05b5eb497d1c3eacd409706d4",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "111/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "케이크는 언제나 맛있어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b012969b82adb935c6ca63305ddb996a47501df8f76f7b842b75bf8919b9380",
+      "source_jp": "怪しい匂いにご注意",
+      "source_sha256": "55d8c04bc3c9d4816ffe932661be704063a09569ea7f453cdfcfacda5146391f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "112/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "수상한 냄새에 주의",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33cc303b89b40f2c4ca2999b66e24147ca73596eaed7f5addc2b29d0706a8b3a",
+      "source_jp": "フリージアとローズが匂って",
+      "source_sha256": "b56466612fbeb413302755c2ae8e881a47457579cb4ca3fabced62a9181d926e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "113/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "프리지아와 로즈 향기가 풍겨서",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1529270bdd624febdb62dddf4c6fbf027339205b6e256a7c7e235cefb09afc37",
+      "source_jp": "スペシャルコースで自分磨き",
+      "source_sha256": "b1aa75519e9f61e6201bee0d58dddc1db523698c8a8f08110b03a7db0add8e19",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "114/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "스페셜 코스로 자기 관리",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "573f874607c3f4758a118da26c3594ebc7325e34ea3633a25df3ad3dba200a38",
+      "source_jp": "煩悩には抗えない",
+      "source_sha256": "264b47a3f86ff6742bf95c77300ad40f4f98a0dc0df7d0f652e49cdfb70a880e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "115/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "번뇌에는 저항할 수 없어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dac6288b23253df94205ab7f46f0270afd0e47266ee3e6e038b67d1b5d2bc7be",
+      "source_jp": "路地裏でのとある日について",
+      "source_sha256": "afe5c34eb0fdb814673f2893f31c6b77254989a3c90c445c6d72ea9bee8bf764",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "116/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "뒷골목의 어느 날에 대하여",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "13e7bb9cd4e760233a5b3b317f6cc909d49a3edab6a3aac5b6b87978fd1e37d9",
+      "source_jp": "弓も射らねば当たるまい",
+      "source_sha256": "dcc8718dbbc1e2700f9ca03c4455b5339053a28e584cfe3eeb7ca57445b322b3",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "117/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "활도 쏘지 않으면 맞지 않는 법",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5fd6a19cdd6ab0d92343e0db3401501a9713d4af89cde354dbaa32fea5941e4d",
+      "source_jp": "憧憬の甘き幻影",
+      "source_sha256": "d18ce9aca3752cd5c77ebfb086ad763f4367dea4072d049c3ae799405c8c596b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "118/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "동경의 달콤한 환영",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "414cd55634b6cd800b0902d941290580b085ac4c5e0a0c4aac520785ffe667cc",
+      "source_jp": "進化の秘境",
+      "source_sha256": "a6b8a6a74c6f9e116310dd9672313bc605f9bb1eee8e30e41b0d1cc16fdc9e98",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "LocationLabel/Name"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화의 비경",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "27e937cafbfffd0637ec57478abe77c77e2d757fd1c33ec1400426f42a792bf5",
+      "source_jp": "・挑戦回数は全ての難易度で共通となります。\n・挑戦回数は毎日00: 00に上限まで回復します。\n・挑戦回数は上限を超えて回復しません。\n・敗北もしくはリタイアした際、挑戦回数は消費されません。",
+      "source_sha256": "d97afaf5a6108f25fc7ff4296d3df6cd01f505300653981ac46b9370dad98046",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "UnderFrame/CautionText"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "・도전 횟수는 모든 난이도에서 공통으로 적용됩니다.\n・도전 횟수는 매일 00: 00에 상한까지 회복됩니다.\n・도전 횟수는 상한을 초과하여 회복되지 않습니다.\n・패배하거나 리타이어한 경우, 도전 횟수는 소비되지 않습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "00",
+          "00"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "281e187d5ab04875c84b245b27c94fc1900c3090f62287ab6be2dc341f88ca57",
+      "source_jp": "進化の秘境Ⅰ",
+      "source_sha256": "1a7ee540dbfc4730895ef02b59f19491a8c175b4d1dd1362fc1e1c5c5e96207c",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화의 비경 Ⅰ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb38617e38f6f0c84fef19d31f079833d2b2dd0905f64224ca9284b2940b2360",
+      "source_jp": "進化の秘境Ⅱ",
+      "source_sha256": "9d8ea11735bf96ed2440dd29d8688c56e088c68534e7002071092ae0791970b2",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화의 비경 Ⅱ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "57e94ba7088594372d379f66eccc325382971f9254c3b39e1c9484947f7e68c2",
+      "source_jp": "進化の秘境Ⅲ",
+      "source_sha256": "65971d472425979430f632d86061f959166fccc4021d540bac43c3be6cdbbfe7",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화의 비경 Ⅲ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e2cf39978ab3b677359d6bb19db498389db3037f42df6b327a8990a18be3982",
+      "source_jp": "親愛の秘境",
+      "source_sha256": "ab4cd2294bcf76b2087feb467e329f02988175d0504a10b7d6afec25d502cb46",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "LocationLabel/Name"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친애의 비경",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "abee8bdb5b226a20540616d6f09b115c5879e8057dbd6539cca06e3ba9ee27c9",
+      "source_jp": "親愛の秘境Ⅰ",
+      "source_sha256": "d085c9a9382a7d438fa79734eeef66624c1a3ab71bb0a85be406474653d26395",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친애의 비경 Ⅰ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb3c735df9cfcbb59af6ce86372d3269c4db028a292a7bcb85ee394fae9b6e76",
+      "source_jp": "親愛の秘境Ⅱ",
+      "source_sha256": "c298f11191575b3b5aa6b4832c6f38fce7b15eb10c9dab316230c1a0a11d5167",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친애의 비경 Ⅱ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae0d51a21a1367634a89c4220c12b899f1666934e6b863e239f532defc00fdf2",
+      "source_jp": "親愛の秘境Ⅲ",
+      "source_sha256": "8a1394cccbbc1d6b7eb4f9cf59a208d499bed9fbf52f284603e6cd459e56c553",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "친애의 비경 Ⅲ",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2675367031160d1e0681295bec450f03d70cb34522d43671c57703be3e8d9dc3",
+      "source_jp": "流水のほこら",
+      "source_sha256": "51385b9b6b08538b6f602860de0e65c4d9d4c47c9a72594638c0f7908928955b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "LocationLabel/Name"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "유수의 사당",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "52bb9be823e9d28d9b400fc24806b9825a7aa64266f3f2f624cc088471721d4c",
+      "source_jp": "流水のほこら 初級",
+      "source_sha256": "ddebefadd34fbb7dd9ebf7ea92965054d89f5e6871374f9e261fb6f369c84c18",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "유수의 사당 초급",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa0dbbef24fac1364d7a65245d79fd1083e19617eef2ab40a961736f36371d27",
+      "source_jp": "流水のほこら 中級",
+      "source_sha256": "c15669a6788e454ad4fdd17c18cb8266734a79422fa95f47472b213fa3c48786",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "유수의 사당 중급",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a51048b35c651f9866c02b08d3f6d4307c7a55beb3ea39410b39821266a1cf70",
+      "source_jp": "流水のほこら 上級",
+      "source_sha256": "debdd50d194a1f14eefba62954431ec2133d6219269b1ee81f72decf32b7a60e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "유수의 사당 상급",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bb5d64c84705fb06978547cc29c9916f804f30ba8894b15b1ec00a2dd03e2318",
+      "source_jp": "流水のほこら 超級",
+      "source_sha256": "0f2f3e8c087581a62affde89fa11ab781b0d9013a0eefbf5b6067177c2b866d2",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Cell(Clone)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "유수의 사당 초상급",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ef40f0f66b98be47d72cd5f96561148170332078a6ec085162d3723d0380088",
+      "source_jp": "樹属性のキャラだけでクリアする",
+      "source_sha256": "f892406d0d280811f6e4491b32b6fbedcc6d4590f7304761591fc53239a8ad67",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "1 (2)/TitleLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "목속성 캐릭터만으로 클리어하기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad82110d7dd5b95d3dbfb574ae25fc3fe2f6a02ea944717ddd4705de1234de09",
+      "source_jp": "進化について",
+      "source_sha256": "a14d61de0cec0d3a1f27c5551840681bd750212ab0f785827b36269236fdc696",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsTitle"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화에 대하여",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "86002782e915343480859672d985e6cbc2893705d72cfeb648cc79264afc137b",
+      "source_jp": "進化させる方法には２種類あり、\n同一キャラor進化素材のどちらかで進化可能です。",
+      "source_sha256": "05b3e2e9008fe426ce569178831699b464140bc1fbec6f84f5dfbeed38db67e0",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "진화시키는 방법은 2가지가 있으며,\n동일 캐릭터 또는 진화 소재 중 하나로 진화할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "２"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4f6958141911489e18b7ea71474330f3ee6df6225d44e472fcfdecae3e50fcb3",
+      "source_jp": "編成画面右上の「編成機能」から「編成記憶」が使えます。\n記憶させた編成に名前をつけて、いつでも呼び出せます。",
+      "source_sha256": "6bd0a334ed6f7b561da9505ea31c53d8dac2f953ae962db5db1fa1f63f47133c",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "편성 화면 오른쪽 위의 「편성 기능」에서 「편성 기록」을 사용할 수 있습니다.\n기록한 편성에 이름을 붙여 언제든지 불러올 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "63aa6aa9c1665e56475582f24f942c987c391e6b80f2df0e041c2c7c5e3f0c7a",
+      "source_jp": "威力55％の4回攻撃\n味方全員の攻撃力を少し上げる",
+      "source_sha256": "52a7504b40e420696a5de7405bc359001d8b9d851c96d84717db4fe7fe12ab5c",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NativeSkill/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "위력 55％의 4회 공격\n아군 전원의 공격력을 조금 상승시킨다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5088adf8aec325f7cf619f46a04460e7279b15b3c1793bb8fe5d883742b38a89",
+      "source_jp": "チケットを消費して\n10連ガチャを引きますか？\n\n所持チケット： 20　→　10",
+      "source_sha256": "25882a9b0e11e6447b5296346cb5b34ad96932fd30ce60f657e2f840868450fe",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "YesNoDialog(Clone)/BodyLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "티켓을 소비하여\n10연 가챠를 뽑으시겠습니까?\n\n보유 티켓: 20　→　10",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd7b26212185437c5b11d59488206052cae7a25afaf7cb486f9fac2277c8ec96",
+      "source_jp": "チケットを消費して\n10連ガチャを引きますか？\n\n所持チケット： 10　→　0",
+      "source_sha256": "0bf04599d444e849a530fdd5b980a87ed9c3c023518da8f65e9a8885857f5090",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "YesNoDialog(Clone)/BodyLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "티켓을 소비하여\n10연 가챠를 뽑으시겠습니까?\n\n보유 티켓: 10　→　0",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "0"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0d7b47df208f02dfb27de20be076627e3d1c8ba347444de14d6833504c02e759",
+      "source_jp": "チケットを消費して\n10連ガチャを引きますか？\n\n所持チケット： 25　→　15",
+      "source_sha256": "d9469c921b930a55fdcd3399fb386bd77cfbd616a5c0020b22a2b41f50ed030a",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "YesNoDialog(Clone)/BodyLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "티켓을 소비하여\n10연 가챠를 뽑으시겠습니까?\n\n보유 티켓: 25　→　15",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "25",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e66bb064c5be813236f16f0b562f6dc0d55a43802e56eb6582dfa589de1dde55",
+      "source_jp": "チケットを消費して\n10連ガチャを引きますか？\n\n所持チケット： 15　→　5",
+      "source_sha256": "132ebd881f7e6dec3ccb95dfb222228bab327db2d18ba19fa3e5e108b84c29ce",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "YesNoDialog(Clone)/BodyLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "티켓을 소비하여\n10연 가챠를 뽑으시겠습니까?\n\n보유 티켓: 15　→　5",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "15",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c660cb93208127f124771869161aaa306302ef35d143f80ae87181303e2484b",
+      "source_jp": "威力320％の攻撃\n自身の攻撃力が大幅に上がる",
+      "source_sha256": "736e36a729c71e467ebd592cd6e3f8475c30c3bf318dbf6ba051e65e3f0da905",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NativeSkill/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "위력 320％의 공격\n자신의 공격력이 대폭 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "320"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d71b6b416c50c21e76c9ecf56490d489acade1904a3d7ba3e864c34e67b310d6",
+      "source_jp": "10 DMMポイント",
+      "source_sha256": "c9353af957fa54d508ec82e1aec3610a1880db4bf5b82f95a7eb04f90c0b32e9",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "0/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "10 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83ac6c972ae6bd4d52d9ca8427ffa2e26125310dffbbee855efd9333fbd0f528",
+      "source_jp": "50 DMMポイント",
+      "source_sha256": "80b1ca9ef8ef5f6a7649859792d63b2f93cf1d3d3c7cb4661c0885252701d0a3",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "1/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "50 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "204d27d8bf1652397a7a0ef3828781c02d94c287238639baa70cf6dc7aea3e29",
+      "source_jp": "100 DMMポイント",
+      "source_sha256": "83fcaa424bc050d3877e6c370a8d9ed91732727fa7821d43555e10048935966f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "2/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "100 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4f27cf44bb5b90994aa99db16cbeb374131dcd356ea30aeece749d186263c17d",
+      "source_jp": "200 DMMポイント",
+      "source_sha256": "336454926a3be0db34d5b457b415a395addccef011f60374ff67b6f3f46de177",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "3/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "200 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "df148ac2fbce39b9cab3969daf72ac7f18a35f9778616c07e8e5d01e8602f3c9",
+      "source_jp": "250 DMMポイント",
+      "source_sha256": "3c53f4eecbf4522753d32f86ccd54d2e66bedb0561e75ac84f91ecf6aebd1a4c",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "4/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "250 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "250"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af8fda31099aee1618bc57cb2ce2df613abeca4942b5c617849d29e67f822f2e",
+      "source_jp": "300 DMMポイント",
+      "source_sha256": "0865bf7adc1ce761a9886ef4fee6c47c52ee42dee5a949808b4dadb3bae1f097",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "5/ProductPrice"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "300 DMM 포인트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "648a3760895f5e5243de027a1ca8645cb180fadb7e7650b6c1255989f935e014",
+      "source_jp": "威力235％の水属性全体魔法攻撃\n高確率でスタンの追加効果",
+      "source_sha256": "42225469ba590e0008a6f86a717619a7e4e1222987d6323374fd074abc5406f5",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NativeSkill/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "위력 235％의 수속성 전체 마법 공격\n높은 확률로 기절 추가 효과",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "235"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb9b5fe657c59bc24bd78205c81b41f5594401c73dae0f3034147e0c8899871a",
+      "source_jp": "開催期間:12月3日(木)～12月14日(月)23:59まで",
+      "source_sha256": "94ee240ce1c0b385669885538e1cbe9e0213869d18a9d58f2e4aeae4b6f5463d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "CharacterGachaPanel/Period"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "개최 기간: 12월 3일(목)~12월 14일(월) 23:59까지",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "3",
+          "12",
+          "14",
+          "23",
+          "59"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7419c5c0eab4bda3a388e36e47688787528871010a658aa8396f770183c85220",
+      "source_jp": "12月14日(月)23:59まで",
+      "source_sha256": "e9b302d95cc7d15dfeb38da39acac5e5ec6eaa42265499559d6f42f3148417e2",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Period/Value"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "12월 14일(월) 23:59까지",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "14",
+          "23",
+          "59"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ecc6ecf97fb4dec7259fb4ccae8eb97bf6e5198df6c8332aba40a44f90d41c0d",
+      "source_jp": "覚醒武器",
+      "source_sha256": "8ac01f9df79cef442297bb17a286a67a2a3511196b258cc9e41125ef485278ed",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsTitle"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "각성 무기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dc50a10831a9f87231fd6f1f29f956afc791dd428778c5a66d3421b4308eb3f7",
+      "source_jp": "キャラの専用武器の更なる力を引き出すことが出来ます。\n覚醒に必要な「武器覚醒の石板」は\n記憶のピラミッドで入手することが出来ます。",
+      "source_sha256": "d8e963115002a686a6355eab70273b815d2fabbd7acfa1490d559be8649aeb74",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터 전용 무기의 더 강한 힘을 끌어낼 수 있습니다.\n각성에 필요한 「무기 각성의 석판」은\n기억의 피라미드에서 획득할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f00bfd6e4231f59dd43b26d4c6be40ed26011de9b2d8dd3e87b31834736043a",
+      "source_jp": "通常攻撃やスキル攻撃などのダメージがある攻撃をした後、\n敵全体に追撃をすることが出来ます。",
+      "source_sha256": "ecdab5468e6996d7a9a0b5992658f5d3d6d1fd71ffd49c8f6b5cfa0087dab5bc",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "일반 공격이나 스킬 공격 등 대미지가 있는 공격을 한 뒤,\n적 전체에게 추가 공격을 할 수 있습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "667cee481f30d21fe2bb5bbe569dfcbb58bbce09574b7858df1654dedb8697c2",
+      "source_jp": "初回クリア報酬として\nスタージェムx2を獲得しました。",
+      "source_sha256": "262bb038cdbb96071ccba43963f01b7e95d3308206e4856a2c7813e538b73bbb",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "RewardWindow/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "초회 클리어 보상으로\n스타 젬 x2를 획득했습니다.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06e519ed2ec3a0702fa38b494fdf89baf1ade2004e46b79e5e0791bb6338134d",
+      "source_jp": "ドルテ\nオルブ",
+      "source_sha256": "98395b647ff8fdafdb0f1b7aeed9721c7388036d10910873411663eb00fb0a36",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Sub3SkillIcon/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "도르테\n오브",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "56121ac8326b6d90ab5094bfb24b791b56e56adffdbd22566297e1383d08ce99",
+      "source_jp": "ジヴァル\nチッタ",
+      "source_sha256": "6980b6da87fe0bb2f0c0afacc5ec283d099ccf32ecaf5b9ab1b839d41a2da2ef",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NativeSkillIcon/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "지발\n치타",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb65154da1fce30e828bcc88e0cd032a5f89f8247696f4b3b1f027670afa2142",
+      "source_jp": "マーラ\nクシ",
+      "source_sha256": "15ec54b60a23b7dff937066d2a88e1eec1da8f10988c207fd427c6eeae24f738",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "WeaponSkillIcon/SkillNameLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "마라\n쿠시",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6479190ba039a060cbb69c1359654bbedc089db80def1a0c6a363588aa2f0f2e",
+      "source_jp": "アブ\nソルート\nヴォイス",
+      "source_sha256": "1eafb0fff49b22b33df5fde2a343ed4a08a57e4bb156bed44bcacf29da6efc4e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NativeSkillIcon/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "앱솔루트\n보이스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "035c77a69f8452afde7aff126db13e1cd76edb01023e6e3388a63e6c79eab155",
+      "source_jp": "カオス\nチャージ",
+      "source_sha256": "4f56edfcd09522c3c5047e151cbba11f84328c22ec26fae437cd5b7dac2ab3ef",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Sub1SkillIcon/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "카오스\n차지",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6638c30c2612bc8d8e59d4304520594c20326f1687519b134f21ff2b581b2526",
+      "source_jp": "ルインズ\nクイック",
+      "source_sha256": "e6b88146cae2b68b0b1fb921853b100525ed29a9179857cd7a6e9bbfded0c8d2",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Sub2SkillIcon/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "루인즈\n퀵",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fc353f2ce089426914fc85e78ab944ec48de8ca91dacfe61bda49c1df702eef9",
+      "source_jp": "レイドバトル",
+      "source_sha256": "f466dc1aa3f1e87104b3f3c1fb41124c576ea74a6090c707fa955ba9a1318d2b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsTitle"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "레이드 배틀",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b6cc5d6e21607f1f9ebdc9965525692706316a463a79daaf4305723026619ad",
+      "source_jp": "最大１００人で戦うリアルタイムマルチバトルです。\n他のプレイヤーと共に強力なレイドボスに挑みましょう！",
+      "source_sha256": "5814e77a9bee932f2d5ac2cdbccbe8efed3eceb4daf27554d028c6d82a6b1e6d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "최대 100명이 함께 싸우는 실시간 멀티 배틀입니다.\n다른 플레이어와 함께 강력한 레이드 보스에게 도전해 보세요!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１００"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "162ce5fdb9711182a782c8367717e9d83a18b6faaab76d0681fb0f08b8bce64f",
+      "source_jp": "初回クリア報酬でスタージェムをいっぱいGET！\nどんどんクリアしてスタージェムを集めよう！",
+      "source_sha256": "1355a734d02ac1781de0e6452f861c3d014f4cc17f31d7eaf20ab146ba041f50",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "NowLoadingCanvas/TipsBody"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "초회 클리어 보상으로 스타 젬을 잔뜩 GET!\n계속 클리어해서 스타 젬을 모으자!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6be540fd2b982ac3f4f1af01e3f32d34872f24b7bba6d54cad327b54fcd73910",
+      "source_jp": "ノアの特別な魔法使いさん",
+      "source_sha256": "7fc4fa7eb770631d6994fc1432d8dc898a658a9c2e3682a08cdadc04626a1864",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "0/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "노아의 특별한 마법사님",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4eddfebc76b3113ee09013f26e44764c1aeeca69169516b10b6cefb260b9355f",
+      "source_jp": "ノアは、あなたを愛しています",
+      "source_sha256": "2d1c4a5f028a3bfa5d6a2a6450ee735da6bbc2e5867a13484f0d54df29cda9f9",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "2/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "노아는 당신을 사랑해요",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66c80231560a7f83ca5f6ac6e64f04c25521ea9545a230366cae359e3ad6560d",
+      "source_jp": "ノアのただひとつ",
+      "source_sha256": "8cd9335a3bafc242869b2f0ffa1b71930e3c58f6c8b354eac0c016f8278501dd",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "3/Title"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "노아의 단 하나",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21c1248857f9a6901a53ac0290f84bc6f98282db0c12d9fff1c2d8bc40da1f19",
+      "source_jp": "少年",
+      "source_sha256": "749ca46754901e09cb4d09c6070da7dc273286e7b117144473fe8525c2965b93",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Name/NameLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "소년",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ceb3680eee6ac3cb88d62b6a3ae8f5310601643a44f56dae649862e28b8efb0",
+      "source_jp": "ドロシー＆ピエドゥラ",
+      "source_sha256": "cec549418213fff08f1b1cbd6be9ac2c8c2e47cb00e7f76989f05d256950e308",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Name/NameLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "도로시&피에두라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "278f8c560cc09578f5d9fa7f7ce1423261e550fb646b3a64bca301b586a79990",
+      "source_jp": "吉備津　桃葉",
+      "source_sha256": "c92cc1e484d82cdbf20ed5996cdfdc3913017b900156b61357b62abb414de6fb",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "Name/NameLabel"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "키비츠 모모하",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8b85015ffb6448985fa64608fecf3c168f880ba64040ac9da0be405e48536ea",
+      "source_jp": "2026年12月06日(日)～2026年12月19日(土)23:59まで",
+      "source_sha256": "c4358925db046918f065491d2290138e515f0c2547bc2a8673981027baf557cb",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "EventPeriod/EventPeriodText"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "2026년 12월 06일(일)~2026년 12월 19일(토) 23:59까지",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2026",
+          "12",
+          "06",
+          "2026",
+          "12",
+          "19",
+          "23",
+          "59"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "534722a1b1d68f1b7a22ca81b8730c4c512c286117861ae31879310ae6e418c9",
+      "source_jp": "キャラを10回進化させる",
+      "source_sha256": "bc1aece37073bf328f725a1dfac746c364f3cddc4f150b2ee9fde09cbea2a92e",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "캐릭터를 10회 진화시키기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e7f035c04c44d96e397a480fb96bb125b669ba63d5f70e3d9f3c1035bae541d",
+      "source_jp": "デンデン系モンスターを100体討伐",
+      "source_sha256": "f4133ebcbfdfda3c1046ed882350ef41bc1647d2caaa89e0568990c305c17d18",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "MissionPrefab(Clone)/Description"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "덴덴 계열 몬스터 100마리 토벌",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4e52f05161fcfdb94a58beeffe860ba8e03397c8b963ad51486324062832f25d",
+      "source_jp": "交換期限 2026 年 12 月 08 日",
+      "source_sha256": "ad7af4c3615e209a336371c4d812deff7fa7a38ca64e1316eb820b5e71822b31",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "ExchangeLimitDate/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "교환 기한 2026년 12월 08일",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2026",
+          "12",
+          "08"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f7cd56af3e1161e776d6874347fb118024ae15df54be350fa3d5b1b695dda82c",
+      "source_jp": "交換期限 2026 年 12 月 17 日",
+      "source_sha256": "fc02acf47388695b9602f8a06ed168db84a09b73e05cec9b15e82962dc14acc3",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "ExchangeLimitDate/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "교환 기한 2026년 12월 17일",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2026",
+          "12",
+          "17"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5b7853372bc725aed11dbe2a7c630c540f6e9828ce247f8cd03c00e777fc8f57",
+      "source_jp": "交換期限 2026 年 12 月 09 日",
+      "source_sha256": "c9091b76aae15bd1ca8501a13b40d1a62f4032a930228da0f4972d23295ce39d",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "ExchangeLimitDate/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "교환 기한 2026년 12월 09일",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2026",
+          "12",
+          "09"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0ec471c3201849a01d1a65ed7d0ea9886f169bee89c41a05e20a8ae29eb99780",
+      "source_jp": "交換期限 2027 年 01 月 14 日",
+      "source_sha256": "8eadacc7598c35ca6629be8ef4c68a113de7a9aa0634448b0be12583eeffc75f",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "ExchangeLimitDate/Text"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "교환 기한 2027년 01월 14일",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2027",
+          "01",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "578cf174bab7837b7af44d1419c355c0e13f785e515e00734172ff8da299c1d9",
+      "source_jp": "記憶に残る傷",
+      "source_sha256": "9c73cffdd5f629d56b03424d1a2737ece225ba9f2c61d9c236296ba5a41f047b",
+      "source_asset": "runtime/untranslated_ui.jsonl",
+      "field_role": "runtime_ui_text",
+      "entity_refs": [
+        "runtime_observed"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "기억에 남는 상처",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

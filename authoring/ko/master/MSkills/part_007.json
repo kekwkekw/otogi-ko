@@ -10438,9 +10438,9 @@
         "MSkills:100915/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "키미카 스피어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16733,9 +16733,9 @@
         "MSkills:101585/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "몬트샤인 나이트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55288,9 +55288,9 @@
         "MSkills:105995/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "탱글탱글한 피부",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55478,9 +55478,9 @@
         "MSkills:106005/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "매혹의 시선",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55524,9 +55524,9 @@
         "MSkills:106001/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "위력 2700％ 암속성 1~3회 전체 공격. 자신: 50％ 확률로 다음 턴 종료까지 초크리티컬 삼 발동·50％ 확률로 다음 공격 스킬 위력 7.5배, 아군 전원: 진격 30％ 버프·불리 효과 1개 리프레시, 적 전체: 35％ 확률로 아이템 스틸, 광속성 적: 위력 800％ 암속성 추가 공격(스킬 변화&초스킬 변화 있음)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -80833,9 +80833,9 @@
         "MSkills:108885/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "지발 치타",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -91538,9 +91538,9 @@
         "MSkills:434271/il"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "리바이어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

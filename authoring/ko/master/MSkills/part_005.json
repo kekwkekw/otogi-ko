@@ -15627,9 +15627,9 @@
         "MSkills:50571/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에테르 액셀",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16705,9 +16705,9 @@
         "MSkills:50662/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "뇌명부",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16726,9 +16726,9 @@
         "MSkills:50662/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "뇌명부",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -18245,9 +18245,9 @@
         "MSkills:50815/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "왕비의 기도",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -18270,9 +18270,9 @@
         "MSkills:50815/il"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "왕비의 기도",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -58668,9 +58668,9 @@
         "MSkills:54485/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전속 전진",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -58693,9 +58693,9 @@
         "MSkills:54485/il"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전속 전진",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -80734,9 +80734,9 @@
         "MSkills:57571/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전체화",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -80756,9 +80756,9 @@
         "MSkills:57571/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전체화",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -97316,9 +97316,9 @@
         "MSkills:60028/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "광속성 캐릭터의 공격 마력이 12 ％ 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98173,9 +98173,9 @@
         "MSkills:60065/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "비밀의 애플파이",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98194,9 +98194,9 @@
         "MSkills:60065/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원의 CT 증가 속도가 1.2배가 되며, 자신의 CT가 25％인 상태로 배틀을 시작할 수 있다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98262,9 +98262,9 @@
         "MSkills:60067/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "빨간 구두의 주문",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98283,9 +98283,9 @@
         "MSkills:60067/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원의 공격력·공격 마력이 10％씩 상승하고, 자신의 공격력·공격 마력은 추가로 10％ 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98306,9 +98306,9 @@
         "MSkills:60068/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "원더랜드",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -98327,9 +98327,9 @@
         "MSkills:60068/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "수속성 캐릭터의 공격력이 20％ 상승하고, 자신의 공격력은 추가로 10％ 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -103431,9 +103431,9 @@
         "MSkills:60156/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "슬리피 하트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -103452,9 +103452,9 @@
         "MSkills:60156/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "슬리피 하트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -103473,9 +103473,9 @@
         "MSkills:60156/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "CT 증가 속도가 수속성 캐릭터 1.2배·타 속성 캐릭터 1.15배가 되며, 전원 CT 20％로 배틀을 시작할 수 있고, 수속성 캐릭터의 공격력과 공격 마력이 25％씩 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -108521,9 +108521,9 @@
         "MSkills:60238/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "천지사령의 서수",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -108542,9 +108542,9 @@
         "MSkills:60238/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "천지사령의 서수",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -108563,9 +108563,9 @@
         "MSkills:60238/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원의 CT 증가 속도가 1.2배가 되고 정령 체인 스킬 게이지 획득량이 증가하며, 암속성 캐릭터의 공격력과 공격 마력이 35％씩 상승하고, 높은 확률로 퀘스트에서 획득한 아이템을 사신 동료의 인연으로 1개 추가 획득한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

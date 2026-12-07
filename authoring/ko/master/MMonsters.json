@@ -20,9 +20,9 @@
         "MMonsters:10014/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "신데렐라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -68,9 +68,9 @@
         "MMonsters:10014/d"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "내 이름은 신데렐라야. 지금은 이렇게 낡은 옷을 입고 있지만… 언젠가 성에서 일하는 게 꿈이야! 포기하지 않으면 꿈은 이루어져, 뭐든지 의욕과 근성이라고! 네 활약도 기대하고 있을 테니까!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -250,9 +250,9 @@
         "MMonsters:10046/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "도로시",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -302,9 +302,9 @@
         "MMonsters:10046/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "나는 도로시, 오토기노쿠니에서 살고 있는 인간 마법사야. 돌아가고 싶지 않냐고? 마법 구두만 있으면 자유롭게 오갈 수 있으니까 문제없어. 지금은 망가져 버렸지만… 그러고 보니 요즘 집에 안 돌아갔네… 아빠랑 엄마가 걱정하고 계실까…",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1648,9 +1648,9 @@
         "MMonsters:10254/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마우라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2368,9 +2368,9 @@
         "MMonsters:10354/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "츄치라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2584,9 +2584,9 @@
         "MMonsters:10384/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "프리실라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3587,9 +3587,9 @@
         "MMonsters:10515/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "세라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3742,9 +3742,9 @@
         "MMonsters:10535/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "엘리자벨",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4059,9 +4059,9 @@
         "MMonsters:14816/n"
       ],
       "entity_ref_count": 12,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "앨리스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4377,9 +4377,9 @@
         "MMonsters:10616/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마더 티타니아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4533,9 +4533,9 @@
         "MMonsters:10636/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "후크",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6950,9 +6950,9 @@
         "MMonsters:10954/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사오정",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -8720,9 +8720,9 @@
         "MMonsters:11196/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "클라스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9179,9 +9179,9 @@
         "MMonsters:11254/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "피에두라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -9634,9 +9634,9 @@
         "MMonsters:11315/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "반 퓌르",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -11522,9 +11522,9 @@
         "MMonsters:11564/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자파르",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -12802,9 +12802,9 @@
         "MMonsters:11736/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "치",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -13312,9 +13312,9 @@
         "MMonsters:11804/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "하퍼 응원단ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -13460,9 +13460,9 @@
         "MMonsters:11824/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미나미",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -13914,9 +13914,9 @@
         "MMonsters:11886/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마우라 참잉어ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -13966,9 +13966,9 @@
         "MMonsters:11886/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "헤헤, 어때, 이거? 인간계에서도 엄청 강한 이미지의 옷 맞지? 너랑 하는 여행은 즐거우니까, 이래 봬도 깨어 있는 시간이 길어지고 있거든. 그리고 말야, 사실 마우라는 네가…… Zzzz……",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -14073,9 +14073,9 @@
         "MMonsters:11906/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "센기쿠",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -14151,9 +14151,9 @@
         "MMonsters:11916/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미우",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -14530,9 +14530,9 @@
         "MMonsters:11964/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "얀치",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -14602,9 +14602,9 @@
         "MMonsters:11974/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "페어로",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15047,9 +15047,9 @@
         "MMonsters:12036/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "류샤",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16615,9 +16615,9 @@
         "MMonsters:12244/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아델리나 수영복ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -16917,9 +16917,9 @@
         "MMonsters:12284/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "피지카 지우",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -17829,9 +17829,9 @@
         "MMonsters:12404/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "퓨르테",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -17993,9 +17993,9 @@
         "MMonsters:12414/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "릴",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -19224,9 +19224,9 @@
         "MMonsters:12564/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마스 아 티에라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20129,9 +20129,9 @@
         "MMonsters:12685/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마더 티타니아 수녀ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20908,9 +20908,9 @@
         "MMonsters:12786/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "기린",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20960,9 +20960,9 @@
         "MMonsters:12786/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사신 애들이랑도 친구라며? 난 기린이야! 나랑도 친구 해 줄래? 세상 물정 모른다는 소리를 자주 들어서 말이야, 모르는 것투성이거든. 그러니까 알려 줬으면 좋겠어. 하나부터 열까지 꼼꼼하게 말이야.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20984,9 +20984,9 @@
         "MMonsters:12794/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "짓콘",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22040,9 +22040,9 @@
         "MMonsters:12936/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "앤",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -22904,9 +22904,9 @@
         "MMonsters:13076/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "도로시 돼지해ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27151,9 +27151,9 @@
         "MMonsters:13636/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마하",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27382,9 +27382,9 @@
         "MMonsters:13666/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "이로하",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27762,9 +27762,9 @@
         "MMonsters:13714/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "주작 바캉스ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -27810,9 +27810,9 @@
         "MMonsters:13714/d"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에헤헤, 주작이야. 쉬는 날엔 보통 뭐 하면서 보내? 난 꽤 리조트지로 여행 와서 느긋하게 쉬는 걸 좋아하는 편이야. 매년 호 짱이랑 둘이서 에스테틱을 연달아 다니거나 맛있는 걸 먹곤 했지. 하지만 다음부터는 너랑도 둘이서 가고 싶네❤",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -30230,9 +30230,9 @@
         "MMonsters:14034/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아르르",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -30761,9 +30761,9 @@
         "MMonsters:14106/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "릴리스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -32174,9 +32174,9 @@
         "MMonsters:14296/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에젤디",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -34647,9 +34647,9 @@
         "MMonsters:14586/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "지킬",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -34699,9 +34699,9 @@
         "MMonsters:14586/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "화학자 지킬입니다. 당신에게 두려움을 사고 싶지 않아 고백하자면, 제게는 또 하나의 인격이 존재합니다. 그럼에도 친하게 지내 주신다면 정말 기쁠 거예요.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -36530,9 +36530,9 @@
         "MMonsters:14844/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "두아에",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -40235,9 +40235,9 @@
         "MMonsters:15345/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유비",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -40683,9 +40683,9 @@
         "MMonsters:15406/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "베크 벰",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -40836,9 +40836,9 @@
         "MMonsters:15426/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "관우",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -41286,9 +41286,9 @@
         "MMonsters:15486/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "올",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -41586,9 +41586,9 @@
         "MMonsters:15526/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미카티",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -45342,9 +45342,9 @@
         "MMonsters:16016/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유노",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -45644,9 +45644,9 @@
         "MMonsters:16055/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "네에라이",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -46699,9 +46699,9 @@
         "MMonsters:16196/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "노아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47431,9 +47431,9 @@
         "MMonsters:16287/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "클레어(제2부)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47487,9 +47487,9 @@
         "MMonsters:16288/d"
       ],
       "entity_ref_count": 8,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "소중한 것을 지키기 위해서니까, 수단 같은 걸 가릴 때가 아니잖아. 디마이트라도 잘 다루기만 하면 힘이 돼. 나는 모두와, 그리고 지금까지의 추억을 전부 지켜 낼 거야. 그래도 조금은, 가슴이 먹먹해지는 것 같아.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47556,9 +47556,9 @@
         "MMonsters:16295/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "셰익스피어",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47964,9 +47964,9 @@
         "MMonsters:16334/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자두",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -48113,9 +48113,9 @@
         "MMonsters:16356/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "루미에",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -48714,9 +48714,9 @@
         "MMonsters:16434/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "루비",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -50536,9 +50536,9 @@
         "MMonsters:16674/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "라팡",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -52512,9 +52512,9 @@
         "MMonsters:16934/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "호레이쇼 Xmas ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -52560,9 +52560,9 @@
         "MMonsters:16934/d"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "엘시노아 학원에서 온 호레이쇼야. 저기, 파티 초대장을 받았는데 나한테 온 게 확실한 거지? 받을 수 있을 거라곤 생각 못 해서 깜짝 놀랐거든. 저기, 파티 끝난 뒤에 단둘이 데이트, 할 수 있을까?",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -53127,9 +53127,9 @@
         "MMonsters:17015/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미다스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -53821,9 +53821,9 @@
         "MMonsters:17106/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "헨젤(제2부)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55369,9 +55369,9 @@
         "MMonsters:17346/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마우라(제2부)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -57074,9 +57074,9 @@
         "MMonsters:17626/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "야샤",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -63330,9 +63330,9 @@
         "MMonsters:18434/n"
       ],
       "entity_ref_count": 4,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "쿠아사",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -64100,9 +64100,9 @@
         "MMonsters:18536/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "퀸 슈트리히 할로윈2021ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -64715,9 +64715,9 @@
         "MMonsters:18616/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "리아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -67901,9 +67901,9 @@
         "MMonsters:19016/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에비 고양이카페2022ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -72453,9 +72453,9 @@
         "MMonsters:19595/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마더 티타니아 매니저2022ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -76827,9 +76827,9 @@
         "MMonsters:20146/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "실피드 Xmas2022ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -79414,9 +79414,9 @@
         "MMonsters:20476/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "레오나",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -79885,9 +79885,9 @@
         "MMonsters:20536/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "네로",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -79937,9 +79937,9 @@
         "MMonsters:20536/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "내 이름은 네로. 한때 황제로서 제국에 군림했으나, 지금은 음유시인으로 여행하고 있다. 제국을 떠난 뒤에는 아득히 먼 땅에서 노래를 부르며 유유자적한 삶을 보내고 있지만, 가끔은 정치에 발을 들이는 것도 나쁘지 않군. 엄마가 기뻐할 테니까.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -81363,9 +81363,9 @@
         "MMonsters:20726/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "노아 신부2023ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -81419,9 +81419,9 @@
         "MMonsters:20726/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "인간 씨, 무언가 찾고 계신가요? 노아로 괜찮으시다면 도와드릴게요. 당신은 노아에게 소중한…… 아니, 아무것도 아니에요. 노아는 그저 당신의 힘이 되어 드리고 싶을 뿐이에요. 그래도 웨딩드레스를 입을 수 있다니 기뻐요!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -87609,9 +87609,9 @@
         "MMonsters:21556/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "파이플 신년2024ver.",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -89639,9 +89639,9 @@
         "MMonsters:21816/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "저지먼트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -89870,9 +89870,9 @@
         "MMonsters:21846/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "무라사키 시키부 릴리",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -89922,9 +89922,9 @@
         "MMonsters:21846/d"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "수수께끼 조직의 약을 뒤집어쓰고 몸이 작아져 버린 무라사키 시키부. 과연 저를 기다리고 있는 가혹한 운명은…… 우후, 이렇게 된 덕분에 신작 아이디어가 떠올랐어요. 역시 작가에게 이런 귀중한 체험은 쉽게 얻을 수 없는 법이네요!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -90182,9 +90182,9 @@
         "MMonsters:21886/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아누",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -99592,9 +99592,9 @@
         "MMonsters:23136/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "하이에로펀트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -100952,9 +100952,9 @@
         "MMonsters:23326/n"
       ],
       "entity_ref_count": 6,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "비주",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -105305,9 +105305,9 @@
         "MMonsters:23945/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자코바-어디션-",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -105688,9 +105688,9 @@
         "MMonsters:24005/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "캔서-어디션-",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

@@ -8065,9 +8065,9 @@
         "MSkills:30855/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "호천",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -8090,9 +8090,9 @@
         "MSkills:30855/il"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "호천",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -19998,9 +19998,9 @@
         "MSkills:31655/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사신 저주 성술",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -20023,9 +20023,9 @@
         "MSkills:31655/il"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "사신 저주 성술",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -70804,9 +70804,9 @@
         "MSkills:35775/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "크림슨 선셋 크리에이트",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -117741,9 +117741,9 @@
         "MSkills:40125/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "디어 힐",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

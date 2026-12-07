@@ -19,9 +19,9 @@
         "MSpirits:80013/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "뷔데",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -88,9 +88,9 @@
         "MSpirits:80023/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유스티",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -157,9 +157,9 @@
         "MSpirits:80033/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "글로리아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -226,9 +226,9 @@
         "MSpirits:80043/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "듀크스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -295,9 +295,9 @@
         "MSpirits:80053/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "노티티아",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -2507,9 +2507,9 @@
         "MSpirits:80393/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "루비",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -3463,9 +3463,9 @@
         "MSpirits:80533/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "인간 씨",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -4236,9 +4236,9 @@
         "MSpirits:80653/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "베히모스",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5058,9 +5058,9 @@
         "MSpirits:80773/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아즈 엘",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -5471,9 +5471,9 @@
         "MSpirits:80843/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "아자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -12077,9 +12077,9 @@
         "MSpirits:81803/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "저니",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -12123,9 +12123,9 @@
         "MSpirits:81803/d"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "오즈의 나라 수호 정령, 저니라고 합니다! 사람들을 올바르게 인도하는 것이야말로 저의 사명. 설령 도중에 이리저리 샛길로 새더라도, 마지막에는 반드시 인간 님을 가장 알맞은 곳으로 인도해 드리겠습니다!",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

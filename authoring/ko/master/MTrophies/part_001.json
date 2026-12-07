@@ -1825,9 +1825,9 @@
         "MTrophies:1029/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마을 사람",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -1846,9 +1846,9 @@
         "MTrophies:1029/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "마을 사람",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6176,9 +6176,9 @@
         "MTrophies:1509/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "영웅의 분노를 잠재운 자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -6643,9 +6643,9 @@
         "MTrophies:1102/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "명탐정의 범행을 밝힌 자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -11211,9 +11211,9 @@
         "MTrophies:1172/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "소심룡 정벌자의 증표【극】",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -51028,9 +51028,9 @@
         "MTrophies:1777/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "나요를 제압한 용사",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -51534,9 +51534,9 @@
         "MTrophies:1785/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "광기 100인 레이드 초활약자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -64219,9 +64219,9 @@
         "MTrophies:1975/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "다과회 100인 레이드 활약자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -76560,9 +76560,9 @@
         "MTrophies:2160/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전능 100인 레이드 대활약자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -106267,9 +106267,9 @@
         "MTrophies:2601/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "바니 100인 레이드 대활약자",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

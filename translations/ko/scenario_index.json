@@ -1,1 +1,110 @@
-{}
+{
+  "still/210633": {
+    "path": "translations/ko/scenarios/still/210633.json",
+    "sha256": "364f28c4954398838bdc38c50c86b81010c49b281e723be0d707f23fef248dc2",
+    "bytes": 11115,
+    "lines": 67
+  },
+  "still/211252": {
+    "path": "translations/ko/scenarios/still/211252.json",
+    "sha256": "71e2ec431d9e9268444fd323cf173b6f0f161b96b60d918bc103fc38f5c34464",
+    "bytes": 11205,
+    "lines": 66
+  },
+  "still/211881": {
+    "path": "translations/ko/scenarios/still/211881.json",
+    "sha256": "96003ecd1420da486b50f55a43109c5dec4926ca6c4a3dd228b9b639d5c8f01b",
+    "bytes": 9530,
+    "lines": 61
+  },
+  "still/211903": {
+    "path": "translations/ko/scenarios/still/211903.json",
+    "sha256": "370d6f958288e1a4e0cb326189b48dd1a2a1fdf40cc7fd5b75fb32b7fdac2f7a",
+    "bytes": 12364,
+    "lines": 75
+  },
+  "still/211904": {
+    "path": "translations/ko/scenarios/still/211904.json",
+    "sha256": "f8e8da700b381d444536c46a9336f788060da07d6a929a2bc94dd666624d4edd",
+    "bytes": 10404,
+    "lines": 60
+  },
+  "still/212693": {
+    "path": "translations/ko/scenarios/still/212693.json",
+    "sha256": "d8299a226245fbb59e4e514dc9c91e77993b852ac1ac02e1db04234802b02a6f",
+    "bytes": 13542,
+    "lines": 78
+  },
+  "still/213633": {
+    "path": "translations/ko/scenarios/still/213633.json",
+    "sha256": "21c98c13512159c1feee7b420131eb2f38198bff927d409e26e5b5f57b580585",
+    "bytes": 10245,
+    "lines": 67
+  },
+  "still/220721": {
+    "path": "translations/ko/scenarios/still/220721.json",
+    "sha256": "4d98f94b9aa0ec26851de1db32ad03f758a86761afda7d0b3f1709353ac4c39d",
+    "bytes": 9631,
+    "lines": 65
+  },
+  "still/298191": {
+    "path": "translations/ko/scenarios/still/298191.json",
+    "sha256": "c275138a8a2360c869c8ebe0aa63deae365fcf29a46d873f7c9ecb484b651871",
+    "bytes": 9282,
+    "lines": 59
+  },
+  "still/299981": {
+    "path": "translations/ko/scenarios/still/299981.json",
+    "sha256": "47eeb86dbe287aaee34958fda920c2acc736ea90b7239dcacbd4273efb1592e8",
+    "bytes": 7124,
+    "lines": 41
+  },
+  "still/299992": {
+    "path": "translations/ko/scenarios/still/299992.json",
+    "sha256": "d3658d53980c35f8dfbac2084bd34872f2cbea1b736bd612fa99009c9a773ced",
+    "bytes": 8439,
+    "lines": 59
+  },
+  "still/712021": {
+    "path": "translations/ko/scenarios/still/712021.json",
+    "sha256": "f9574a9998ad8dbc722df2a58633cf24e2f5970da065a583fcf1d2ba3548fea5",
+    "bytes": 8195,
+    "lines": 51
+  },
+  "still/712022": {
+    "path": "translations/ko/scenarios/still/712022.json",
+    "sha256": "4ea9f60ba1654c70e9000aef5aa8df6f20a3ac46ede984796b2677108575ba13",
+    "bytes": 11269,
+    "lines": 61
+  },
+  "still/712023": {
+    "path": "translations/ko/scenarios/still/712023.json",
+    "sha256": "22c95991dbaebb41982bc3796d7be52cc26d2f720dfb5a2613f6104769069e6c",
+    "bytes": 9557,
+    "lines": 54
+  },
+  "still/712024": {
+    "path": "translations/ko/scenarios/still/712024.json",
+    "sha256": "baaa62b1a061cff93d7e31e01094aedaf41122813edd77647d027dd032fed024",
+    "bytes": 8821,
+    "lines": 47
+  },
+  "still/712025": {
+    "path": "translations/ko/scenarios/still/712025.json",
+    "sha256": "1e4ec40ef0a51b587f7982a5e2302858645fc71973d7e3072c8dc01044e79f3f",
+    "bytes": 11272,
+    "lines": 61
+  },
+  "still/712026": {
+    "path": "translations/ko/scenarios/still/712026.json",
+    "sha256": "60f31006e594213b904ab6c72762194376acafc74d9a20019b6eda253f876c8b",
+    "bytes": 9874,
+    "lines": 52
+  },
+  "still/712027": {
+    "path": "translations/ko/scenarios/still/712027.json",
+    "sha256": "6e6a1f7135de5619c636a49253320dbcffac05fc5d65da7dae193add0c2741eb",
+    "bytes": 9860,
+    "lines": 52
+  }
+}

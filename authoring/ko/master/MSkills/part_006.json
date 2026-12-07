@@ -15690,9 +15690,9 @@
         "MSkills:60973/n"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "백전연마의 도도한 사단장",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15713,9 +15713,9 @@
         "MSkills:60973/il"
       ],
       "entity_ref_count": 3,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "백전연마의 도도한 사단장",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -15734,9 +15734,9 @@
         "MSkills:60971/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·배틀 시작 후 3턴간 공격력&공격 마력 3배(화속성 캐릭터는 3.5배)·정령 게이지 획득량 대폭 증가·아이템 드롭률 40% UP(멤버에 화속성 캐릭터가 4명 이상이면 +10%)·사단장의 호령으로 배틀 중 1회까지 기절할 정도의 대미지를 받아도 HP 100%로 부활, 배틀 중 아군 버프 효과 ”초한계돌파+”(상한 50%→170%), 배틀 중 적 디버프 효과 ”한계돌파+”(상한 50%→60%)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -30493,9 +30493,9 @@
         "MSkills:62822/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에셰크 나이트 미라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -30515,9 +30515,9 @@
         "MSkills:62822/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "에셰크 나이트 미라",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -30536,9 +30536,9 @@
         "MSkills:62821/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "CT 증가 속도 암속성 캐릭터 1.3배, 전원: CT 100％로 배틀 시작·배틀 시작 시 「초각성」 효과(매 턴 시작 시 모든 스킬 승화 변화)·체인 대미지 배율 초대폭 상승·상시 스킬 사용 시 CT 감소율 대폭 감소·스킬 변화율 10％ 상승·아이템 드롭률 60％ 상승, 암속성 캐릭터: 공격력&공격 마력이 40％씩 계속 상승(최대 280％), 배틀 중 아군 버프 효과 ”초한계돌파 이”+(상한 50%→220%)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -43016,9 +43016,9 @@
         "MSkills:64522/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "성야의 도서관",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -43038,9 +43038,9 @@
         "MSkills:64522/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "성야의 도서관",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -43059,9 +43059,9 @@
         "MSkills:64521/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "CT 증가 속도 「책」 캐릭터 1.55배·타 무기종 캐릭터 1.1배, 전원: CT 100％로 배틀 시작·정령 게이지 획득량 대폭 증가·체인 대미지 배율 대폭 상승·배틀 시작 시 「마신화(초극대)」 효과(모든 공격 마법 스킬 기본 위력 +700％), 「책」 캐릭터: 공격력&공격 마력이 60％씩 계속 상승(최대 360％)·최대 HP&방어력 20％ 상승, 배틀 중 아군 버프 효과 ”초한계돌파 삼”(상한 50％→250％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -46086,9 +46086,9 @@
         "MSkills:64911/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자아낸 꿈",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -46107,9 +46107,9 @@
         "MSkills:64911/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "자아낸 꿈",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -46128,9 +46128,9 @@
         "MSkills:64911/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "CT 증가 속도 「지팡이」 캐릭터 1.45배, 전원: CT 100％로 배틀 시작·체인 대미지 배율 대폭 상승·상시 스킬 사용 시 CT 감소율 대폭 감소·배틀 중 1~2회까지 기절할 정도의 대미지를 받아도 HP 100％로 부활·배틀 시작 시 「마신화」 효과(모든 공격 마법 스킬 기본 위력 +700％), 「지팡이」 캐릭터: 공격력&공격 마력 300％ 상승·스킬 변화율 15% 상승, 배틀 중 아군 버프 효과 ”초한계돌파 삼”(상한 50％→250％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47162,9 +47162,9 @@
         "MSkills:65041/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "행복한 가정을 꿈꾸는 설계기사",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47183,9 +47183,9 @@
         "MSkills:65041/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "행복한 가정을 꿈꾸는 설계기사",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -47204,9 +47204,9 @@
         "MSkills:65041/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·정령 게이지 획득량 대폭 증가·체인 대미지 배율 대폭 상승·상시 스킬 사용 시 CT 감소율 대폭 감소, 「활」 캐릭터: CT 증가 속도 1.45배·공격력&공격 마력 300％ 상승·최대 HP&방어력 20％ 상승·스킬 변화율 15% 상승, 배틀 중 아군 버프 효과 ”초한계돌파 삼”(상한 50％→250％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55949,9 +55949,9 @@
         "MSkills:66142/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "어른의 색기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55971,9 +55971,9 @@
         "MSkills:66142/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "어른의 색기",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -55992,9 +55992,9 @@
         "MSkills:66141/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 증가 속도 1.35배·CT 100％로 배틀 시작·체인 대미지 배율 초대폭 상승·스킬 변화율 10％ 상승·아이템 드롭률 100％ 상승·훔친 아이템 5~6개 복제, 「단검」 캐릭터: 공격력&공격 마력이 60％씩 계속 상승(최대 420％)·상시 스킬 사용 시 CT 감소율 대폭 감소, 배틀 중 아군 버프 효과 ”초한계돌파 사”(상한 50％→300％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -57661,9 +57661,9 @@
         "MSkills:1100319/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "나태한 창조신",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -57683,9 +57683,9 @@
         "MSkills:1100319/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "나태한 창조신",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -57704,9 +57704,9 @@
         "MSkills:66331/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·체인 대미지 배율 초대폭 상승·정령 게이지 획득량 대폭 증가, 광속성 캐릭터: 모든 파라미터 100％ 상승, 「지팡이」 캐릭터: CT 증가 속도 1.6배(타 무기종 캐릭터 1.4배)·공격력&공격 마력 550％ 상승·스킬 변화율 30％ 상승·배틀 시작 후 10턴간 모든 파라미터 300％ 상승·배틀 시작 후 10턴간 공격 마법 스킬 기본 위력 +3000％·배틀 시작 후 10턴간 암속성 대미지 50％ 경감, 배틀 중 아군 버프 효과 ”초한계돌파 칠”(상한 50％→450％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -65783,9 +65783,9 @@
         "MSkills:67282/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미첨성경의 포프",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -65805,9 +65805,9 @@
         "MSkills:67282/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "미첨성경의 포프",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -65826,9 +65826,9 @@
         "MSkills:67281/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·체인 대미지 배율 초대폭 상승·정령 게이지 획득량 대폭 증가·공격 대상의 상태 이상 내성을 70 감소시키고 공격, 광속성 캐릭터: 모든 파라미터 120％ 상승, 「특수」 캐릭터: CT 증가 속도 1.7배(타 무기종 캐릭터 1.5배)·공격력&공격 마력&방어력 650％ 상승·스킬 변화율 45％ 상승·배틀 중 3회까지 기절할 정도의 대미지를 받아도 HP 100％로 부활·매 턴 시작 시 모든 상태 이상 리프레시, 배틀 중 아군 버프 효과 ”초한계돌파 구”(상한 50％→550％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -68251,9 +68251,9 @@
         "MSkills:67561/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "두루 채우는 주신",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -68272,9 +68272,9 @@
         "MSkills:67561/il"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "두루 채우는 주신",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -68293,9 +68293,9 @@
         "MSkills:67561/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·체인 대미지 배율 초대폭 상승·정령 게이지 획득량 대폭 증가, 광속성 캐릭터: 모든 파라미터 130％ 상승, 「도끼」 캐릭터: CT 증가 속도 1.8배(타 무기종 캐릭터 1.6배)·공격력&공격 마력 700％ 상승·스킬 변화율 55％ 상승·받는 대미지 15％ 경감·배틀 시작 시 「무신화」 효과(모든 공격 스킬 기본 위력 +1750％/자신은 +3500％), 적 전체: 방어력 20％ 다운, 배틀 중 아군 버프 효과 ”초한계돌파 십”(상한 50％→600％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -72625,9 +72625,9 @@
         "MSkills:68082/n"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "빛의 황제",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -72647,9 +72647,9 @@
         "MSkills:68082/il"
       ],
       "entity_ref_count": 2,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "빛의 황제",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -72668,9 +72668,9 @@
         "MSkills:68081/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원: CT 100％로 배틀 시작·체인 대미지 배율 초대폭 상승·정령 게이지 획득량 대폭 증가·모든 파라미터 150％ 상승, 암속성 캐릭터: CT 증가 속도 1.9배(타 속성 캐릭터 1.7배)·공격력&공격 마력 750％ 상승·스킬 변화율 65％ 상승·배틀 시작 시 「마신화」 효과(모든 공격 마법 스킬 기본 위력 +2500％/자신은 +5000％)·매 턴 시작 시 각각 30％ 확률로 드레인 배리어(1회)&디스펠 배리어(1회) 부여·25％ 확률로 크리티컬 시 대미지 6.0배, 배틀 중 아군 버프 효과 ”초한계돌파 십일”(상한 50％→650％)",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -87868,9 +87868,9 @@
         "MSkills:95045/n"
       ],
       "entity_ref_count": 5,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "바서 단세",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -87928,9 +87928,9 @@
         "MSkills:95375/d"
       ],
       "entity_ref_count": 15,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "적 전체에게 파티 멤버 전원 힘을 합쳐 수속성 대미지를 준다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -115170,9 +115170,9 @@
         "MSkills:99021/n"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "유스티의 가호",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],
@@ -115212,9 +115212,9 @@
         "MSkills:99021/d"
       ],
       "entity_ref_count": 1,
-      "translation_ko": "",
-      "publication": "untranslated",
-      "review_status": "extracted",
+      "translation_ko": "전원의 최대 HP가 7％ 상승하고, 수면 내성이 50％ 상승한다",
+      "publication": "publish",
+      "review_status": "phase1c_translated",
       "decision_refs": [],
       "protected_format": {
         "variables": [],

@@ -1,7 +1,7 @@
 using System;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(OtogiMod.OtogiModMain), "OtogiMod", "0.2.0", "kekwkekw")]
+[assembly: MelonInfo(typeof(OtogiMod.OtogiModMain), "OtogiMod", "0.2.1", "kekwkekw")]
 [assembly: MelonGame]
 
 namespace OtogiMod
@@ -12,13 +12,13 @@ namespace OtogiMod
 
         public override void OnInitializeMelon()
         {
-            LoggerInstance.Msg("=== OtogiMod v0.2.0 Initializing (Otogi Frontier R KO) ===");
+            LoggerInstance.Msg("=== OtogiMod v0.2.1 Initializing (Otogi Frontier R KO) ===");
             OtogiCdnStore.Initialize(LoggerInstance);
             OtogiCdnStore.OnDictionariesUpdated += () => { _needsMainThreadRefresh = true; };
 
             OtogiUiTextPatch.Apply(HarmonyInstance);
             OtogiScenarioPatch.Apply(HarmonyInstance);
-            LoggerInstance.Msg("=== OtogiMod v0.2.0 Ready ===");
+            LoggerInstance.Msg("=== OtogiMod v0.2.1 Ready ===");
         }
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)

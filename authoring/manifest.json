@@ -1,16 +1,16 @@
 {
   "schema": "otogi-authoring-v1",
   "game": "otogi-frontier-r",
-  "generated_at": "2026-12-07T11:56:28Z",
-  "file_count": 38,
+  "generated_at": "2026-12-07T13:18:01Z",
+  "file_count": 56,
   "totals": {
-    "ui_and_code_extracted": 2998,
-    "ui_and_code_published": 2794,
+    "ui_and_code_extracted": 3125,
+    "ui_and_code_published": 2921,
     "master_extracted": 116075,
     "master_translatable": 114517,
-    "master_published": 35,
-    "scenario_scripts_published": 0,
-    "scenario_lines_published": 0
+    "master_published": 298,
+    "scenario_scripts_published": 18,
+    "scenario_lines_published": 1076
   },
   "master_tables": {
     "MAccessory": {
@@ -21,42 +21,42 @@
     "MFoods": {
       "extracted": 994,
       "translatable": 994,
-      "published": 0
+      "published": 1
     },
     "MItems": {
       "extracted": 4717,
       "translatable": 4717,
-      "published": 0
+      "published": 26
     },
     "MMaterials": {
       "extracted": 6902,
       "translatable": 6902,
-      "published": 0
+      "published": 2
     },
     "MMonsters": {
       "extracted": 4121,
       "translatable": 2740,
-      "published": 0
+      "published": 89
     },
     "MMutationSkills": {
       "extracted": 16428,
       "translatable": 16428,
-      "published": 0
+      "published": 2
     },
     "MSkills": {
       "extracted": 60873,
       "translatable": 60873,
-      "published": 0
+      "published": 110
     },
     "MSpirits": {
       "extracted": 531,
       "translatable": 354,
-      "published": 0
+      "published": 12
     },
     "MTrophies": {
       "extracted": 10592,
       "translatable": 10592,
-      "published": 0
+      "published": 21
     },
     "MWeapons": {
       "extracted": 4818,
@@ -101,6 +101,24 @@
     "authoring/ko/master/MTrophies/part_003.json",
     "authoring/ko/master/MWeapons.json",
     "authoring/ko/master/SkillFilters.json",
+    "authoring/ko/scenarios/still/210633.json",
+    "authoring/ko/scenarios/still/211252.json",
+    "authoring/ko/scenarios/still/211881.json",
+    "authoring/ko/scenarios/still/211903.json",
+    "authoring/ko/scenarios/still/211904.json",
+    "authoring/ko/scenarios/still/212693.json",
+    "authoring/ko/scenarios/still/213633.json",
+    "authoring/ko/scenarios/still/220721.json",
+    "authoring/ko/scenarios/still/298191.json",
+    "authoring/ko/scenarios/still/299981.json",
+    "authoring/ko/scenarios/still/299992.json",
+    "authoring/ko/scenarios/still/712021.json",
+    "authoring/ko/scenarios/still/712022.json",
+    "authoring/ko/scenarios/still/712023.json",
+    "authoring/ko/scenarios/still/712024.json",
+    "authoring/ko/scenarios/still/712025.json",
+    "authoring/ko/scenarios/still/712026.json",
+    "authoring/ko/scenarios/still/712027.json",
     "authoring/ko/ui/apk_code_literals.json",
     "authoring/ko/ui/apk_ui_prefabs.json",
     "authoring/ko/ui/asset_help_guide.json",
