@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "game": "otogi-frontier-r",
+  "package": "jp.co.dmm.dmmgames.kms",
+  "extracted_at": "2026-12-07T07:11:07Z",
+  "totals": {
+    "master_unique_entries": 116075,
+    "master_translatable_entries": 114517,
+    "apk_code_literals": 1375,
+    "apk_ui_prefabs": 303,
+    "ui_plus_code_total": 1678,
+    "grand_total_entries": 117753
+  },
+  "masterdata": {
+    "MMonsters": {
+      "records": 7403,
+      "unique_entries": 4121,
+      "translatable_entries": 2740,
+      "hold_entries": 1381,
+      "files": [
+        "authoring/ko/master/MMonsters.json"
+      ]
+    },
+    "MSpirits": {
+      "records": 488,
+      "unique_entries": 531,
+      "translatable_entries": 354,
+      "hold_entries": 177,
+      "files": [
+        "authoring/ko/master/MSpirits.json"
+      ]
+    },
+    "MSkills": {
+      "records": 38764,
+      "unique_entries": 60873,
+      "translatable_entries": 60873,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MSkills/part_001.json",
+        "authoring/ko/master/MSkills/part_002.json",
+        "authoring/ko/master/MSkills/part_003.json",
+        "authoring/ko/master/MSkills/part_004.json",
+        "authoring/ko/master/MSkills/part_005.json",
+        "authoring/ko/master/MSkills/part_006.json",
+        "authoring/ko/master/MSkills/part_007.json",
+        "authoring/ko/master/MSkills/part_008.json",
+        "authoring/ko/master/MSkills/part_009.json",
+        "authoring/ko/master/MSkills/part_010.json",
+        "authoring/ko/master/MSkills/part_011.json",
+        "authoring/ko/master/MSkills/part_012.json",
+        "authoring/ko/master/MSkills/part_013.json"
+      ]
+    },
+    "MMutationSkills": {
+      "records": 11875,
+      "unique_entries": 16428,
+      "translatable_entries": 16428,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MMutationSkills/part_001.json",
+        "authoring/ko/master/MMutationSkills/part_002.json",
+        "authoring/ko/master/MMutationSkills/part_003.json",
+        "authoring/ko/master/MMutationSkills/part_004.json"
+      ]
+    },
+    "MWeapons": {
+      "records": 2519,
+      "unique_entries": 4818,
+      "translatable_entries": 4818,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MWeapons.json"
+      ]
+    },
+    "MAccessory": {
+      "records": 3045,
+      "unique_entries": 6064,
+      "translatable_entries": 6064,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MAccessory/part_001.json",
+        "authoring/ko/master/MAccessory/part_002.json"
+      ]
+    },
+    "MItems": {
+      "records": 4386,
+      "unique_entries": 4717,
+      "translatable_entries": 4717,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MItems.json"
+      ]
+    },
+    "MMaterials": {
+      "records": 3497,
+      "unique_entries": 6902,
+      "translatable_entries": 6902,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MMaterials/part_001.json",
+        "authoring/ko/master/MMaterials/part_002.json"
+      ]
+    },
+    "MFoods": {
+      "records": 818,
+      "unique_entries": 994,
+      "translatable_entries": 994,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MFoods.json"
+      ]
+    },
+    "MTrophies": {
+      "records": 3539,
+      "unique_entries": 10592,
+      "translatable_entries": 10592,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/MTrophies/part_001.json",
+        "authoring/ko/master/MTrophies/part_002.json",
+        "authoring/ko/master/MTrophies/part_003.json"
+      ]
+    },
+    "SkillFilters": {
+      "records": 35,
+      "unique_entries": 35,
+      "translatable_entries": 35,
+      "hold_entries": 0,
+      "files": [
+        "authoring/ko/master/SkillFilters.json"
+      ]
+    }
+  },
+  "apk_code_literals": {
+    "metadata_version": 31,
+    "total_literals_scanned": 19958,
+    "unique_entries": 1375,
+    "file": "authoring/ko/ui/apk_code_literals.json"
+  },
+  "apk_ui_prefabs": {
+    "apk_data_files_scanned": 1786,
+    "monobehaviours_scanned": 5540,
+    "unique_entries": 303,
+    "file": "authoring/ko/ui/apk_ui_prefabs.json"
+  }
+}

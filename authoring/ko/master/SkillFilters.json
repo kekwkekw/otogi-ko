@@ -1,0 +1,746 @@
+{
+  "schema": 1,
+  "source_asset": "MasterData/SkillFilters.json",
+  "entry_count": 35,
+  "meta": {
+    "table": "SkillFilters",
+    "total_records": 35
+  },
+  "entries": [
+    {
+      "entry_id": "2287275c6cd6f7530ecd1b2eeacabdb4dbe70cc3ee3a0b6096eeb6dc56efc867",
+      "source_jp": "HP回復系",
+      "source_sha256": "73c1c31315219984009f19567c89be2d8cd8c2eb6817cb175a11738512349c7e",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:1/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ba2f687259511d5deeddc49d3ec8b8e97630c1bc34c59023f3d90bc6a5f9812",
+      "source_jp": "ステータス上昇系",
+      "source_sha256": "4ad02237afab647ccf633a1a9354b5520ccd9ed93f46a29f8794e27b545e278c",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:2/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9038a7790eb52542d739f715e53daa4295c4bf7e00ed2e24ebcfbc658d8aa70f",
+      "source_jp": "ステータス減少系",
+      "source_sha256": "469f334c7cf1c5ea2ebd912b86bb843e270fcdbcc578c6a0e349816880286122",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:3/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "930a23e411854f151ac89ac8ddd83522b33cb3654d4d4c1e367d9348367d3fcf",
+      "source_jp": "バフ/デバフ限界突破",
+      "source_sha256": "0abc4e7f9a0bd2a72f4ed09cb12f2201b97f29e7b269dd657fb4b97a2af897b7",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:4/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6583ed97b805532d75459c8349aad4aa1f800acc8e4c6431b60ab3566e44d10c",
+      "source_jp": "CTゲージ系",
+      "source_sha256": "aa3873dea7ed8e5119cabbc66f52f6c2144b31fdf57bb03a54d78efba989c6ad",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:5/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e21faf8da882f49f8f759072a82067c8f59edd8ea18216ec3a3a60e14793dc79",
+      "source_jp": "状態異常付与系",
+      "source_sha256": "908ef94e8d64cc8e9b05525549dff563f9094ffe36278e00f1abebd664ecd3af",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:6/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b49578794b609d5151636e17f3cd1db1c51f96c7cda6c67e8705c3ed23c3b371",
+      "source_jp": "状態異常耐性系",
+      "source_sha256": "fd728c2518787d5e5da1dd658916fffd99e1b483379a0f4f0b072c6c73b630d5",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:7/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0e403a3e23531c89384c438ed8ea4da62663ed85e350aa4eeb1b8916358c5439",
+      "source_jp": "デバフ解除系",
+      "source_sha256": "aa155b56b0f1b0b870bd678c43ef3ce4f16826d4d6b374dcf97e622cbc1001ca",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:8/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19a3a2ac41a443a9d297768a5f5356efdd24b4dc9e738471d731f1fcb74ec3af",
+      "source_jp": "ダメージ上昇デバフ系",
+      "source_sha256": "f6f33615a8434fe8825f35536d0098ab384eb225a77ec861a5a33df4eaf7eb81",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:9/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ade941a8aef2ab1b322d135333a849652779bb2cc5dd70b8278aa750c04a2631",
+      "source_jp": "ダメージ軽減バフ系",
+      "source_sha256": "f6b778ac24869b5afa75bf3e8b16dd8cd461c2a7367fa83de5c86790655395c5",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:10/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aa45a90cc163c1b8df35987af641f20236694a111d5924fe785a3499e060af88",
+      "source_jp": "与ダメージ上昇",
+      "source_sha256": "af9e41299bb4edd46fcb2d38d8c6bb097a7216f7b4e2e4164334d6348f918c16",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:11/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a3fa47dba68bb8a7f7634d14687589d9d126d984ad3e13ace7e138d42911c127",
+      "source_jp": "与ダメージ減少",
+      "source_sha256": "f8f3f69893f2f54dbbcae88b79314350782ca9adcea64219ed527e0fc85b697d",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:12/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c91341440b8646fc01ce1ce16125cddaab0de15564ddbca29cec7bc19e4e41d2",
+      "source_jp": "スキル威力増加系",
+      "source_sha256": "1e8b8e78db95ccbd1afecdf13681023f9a8350a597a4f2f0dae699c84d1055e6",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:13/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "11d369409dd7ea2aeb62282654bd3d6007aee3fc275545deedf5e354570a33d6",
+      "source_jp": "攻撃回数アップ",
+      "source_sha256": "9b2c3da80c4e07d8eb8e5f86a180ecdc1bae9fa1e2a7b98093657c9f461c89e4",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:14/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c837944ee7c1d786213371759d9e69b52e145845905fb65c351f1bb454da159a",
+      "source_jp": "クリティカルダメージ増加",
+      "source_sha256": "37f5cb098ca76b1eefd6986e5b657629466619674d86d8533d5147672de30a86",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:15/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0650580c789ae70effe4fc1ecf346510cb29bda1166de91130f6773e122e6738",
+      "source_jp": "精霊ゲージ系",
+      "source_sha256": "0b841f5d4de98074bd7b82009ff78c25d4dc2ea724168c32270b2bf4a0d0c94a",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:16/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5626e01116d5bfb3fa5d6c9cc2dd7486c19b5652312c14462e0427e9e5473c47",
+      "source_jp": "蓄積デバフ系",
+      "source_sha256": "ac0d9d8bf3e0ed489128bc073da5d0a73792277428a920657d308b1d45555a5b",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:17/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46beac86cacf8cca2290970f0ea9781a267fbfa0f428f9b1199dc550e7d5316c",
+      "source_jp": "有利効果打ち消し",
+      "source_sha256": "77605266d53c618c4293527c71f1c835b428463781fbb78e68310f1dcac52eba",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:18/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6a9cedfcd7ebad7f1836b320787617ff5869d7ffeaba831bdde6146531e3cc5",
+      "source_jp": "バフドレイン",
+      "source_sha256": "e29769d7ada9944586a62486b1c2332698f44215c44a373cd710a5e091363c5c",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:19/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f0a5df1dc2d4eb88b2e9e7d3b9c8a9342127c5c52dccc8f491675fc3473eb2f7",
+      "source_jp": "デバフムーブ",
+      "source_sha256": "6183d1a04319875ae2e1f758719938037545d576f6b5580a26b414198c599ae7",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:20/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9bb74ac85d3d048a6553d0adaf7c9816981560c80cf47aaea3ac962beb6d29c7",
+      "source_jp": "バフコピー",
+      "source_sha256": "04699e3e14e0ea0da77e20c8b1ce3f7dc64a4abbc2796bb6eaa57a8a1d6e11dc",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:21/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21c26962ce8bca2cf37a6b4032cd6577fccc81c43c0045e8a0f72977f19537f3",
+      "source_jp": "カウンター",
+      "source_sha256": "194068e0300b74bb7ec135f557cf24727ed96a48f8b1c234f401e843ccb91c8b",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:22/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2cb448eecc69e0e91cd5b0578845d7e07104e0c9c09e9d07e160d7afc2148790",
+      "source_jp": "回避",
+      "source_sha256": "3e8d0ff0d13deb3acdd01554d924e3f1b19d8f4f7cf5a5a122d6856fae18aef8",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:23/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c9657024ff651cb822b72255c7b947b5358f61444cae3b0d8cef7ca2226bfb7",
+      "source_jp": "ふんばり",
+      "source_sha256": "9e0b0858fd87d32e67166d4a7807e039e97dca43f29f1bbc0297b019d3c7ce95",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:24/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21743f4e601ed08f53f9dbc2e00dc92b456ebdfab550ac9b6da404ed89a25eb9",
+      "source_jp": "蘇生",
+      "source_sha256": "06d297b14ffb92ef79509727bdd63605d4fee380db272b3ad59a680c0e413e65",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:25/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66bb02bbdba2ba70d872b600d2e291e9ba9eedfaf5a35c8ff249d721daef64ef",
+      "source_jp": "バリア系",
+      "source_sha256": "f303f622862065986ce141c8abe1827dba7dea646cde2c41ed8fb15074812d0b",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:26/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "26797832eabb8e915656316da2d1e622225383f95b0692e35d06dfa90560e93c",
+      "source_jp": "スキルリフレクト",
+      "source_sha256": "c11577298934e573270dc7483e89fa5865686f5800b6c13f71c28e5100d23a4d",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:27/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "22677872342dea427393102908c03a2e7fcd32a8f288038891de19fd581974fa",
+      "source_jp": "貫通系",
+      "source_sha256": "4c2c99b53fe0c1cd6117e62f39cdbf0479283600ba7f5b444f2c80d4c7687a08",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:28/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3a0e0c7fc41aab216c188550949b1950cf5c11fffaf906d85d2a646122781bb3",
+      "source_jp": "サブスキル昇華",
+      "source_sha256": "86381b930ab763029520d09b8dba0010e63a784d1d2fb5ebd3424b1025112a00",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:29/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1ee99d7d1167549740a03f0577d1875b57fd6e33c69a37e93c1ed1807587c930",
+      "source_jp": "スキル変化率アップ",
+      "source_sha256": "fb0271ee35bfb63115713883c7da323d298d0b8f85119881c4bc3e44ee623440",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:30/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "03363e71317eaa91c07c70e8cff5a3dc9159dc64757167787bd79a75b8714f06",
+      "source_jp": "たべもの効果アップ",
+      "source_sha256": "ca16e5928a6c7623fbf94ce0499b66a1de721c754ff23b3e19b501134e7a9ff4",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:31/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "655b308e418c74faa522ecde6ca4a2ec356202fa1cef8b7eeeec90e3e35f7f7e",
+      "source_jp": "アイテムドロップ系",
+      "source_sha256": "78930ee22d37be427a76f0ab9bc63f2165995396b817faa518a2d3f29f932fb3",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:32/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41d0efd762a218763a35c663c79466c734c3eb46e8834c286eb8b65aab9a2631",
+      "source_jp": "ぬすみ系",
+      "source_sha256": "2ee0da91552f4cdfcbe64752920477cf89476d0aef3c917f70895a5980057ed1",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:33/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d94c828c7718859e9f5504adafe7129d92dedd2490152cdb7d142581d6ec279e",
+      "source_jp": "パーツブレイク系",
+      "source_sha256": "e34071ccda5ab9bf63d265d48c589d86102bbef1b986447b76e646d03539235b",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:34/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c25e11789a12d412d053e8eab85ae645ca68b6a1cd9f71009ba36a67c0357ec3",
+      "source_jp": "経験値・ゴールド系",
+      "source_sha256": "ed728db1c7a4f92b9686659e1a2ffc6b014083ed260354560ed4ddcc150508e1",
+      "source_asset": "MasterData/SkillFilters.json",
+      "field_role": "skill_filter_name",
+      "entity_refs": [
+        "SkillFilters:35/n"
+      ],
+      "entity_ref_count": 1,
+      "translation_ko": "",
+      "publication": "untranslated",
+      "review_status": "extracted",
+      "decision_refs": [],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

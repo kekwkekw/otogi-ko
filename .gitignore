@@ -1,0 +1,33 @@
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Strict Zero-Game-Asset Policy (never commit game binaries/assets/keys)
+*.apk
+*.aab
+*.bundle
+*.assetbundle
+*.assets
+*.unityweb
+*.resS
+*.resource
+*.so
+*.dll
+*.pdb
+*.deps.json
+*.key
+*.raw
+
+# Build & local private work directories
+**/bin/
+**/obj/
+/work/
+/private-source-cache/
+/source-state/
+/local-handoff/
+/temp/
+/output/

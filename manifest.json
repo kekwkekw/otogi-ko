@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "game": "otogi-frontier-r",
+  "package": "jp.co.dmm.dmmgames.kms",
+  "generated_at": "2026-12-07T07:11:10Z",
+  "authoring_manifest_sha256": "c590a5b79db29b2fe3c827d2a5d57ff4ef74935984b14db2fb7b4bfd0c971a97",
+  "stats": {
+    "ui_extracted": 1678,
+    "ui_entries": 0,
+    "ui_scoped_entries": 0,
+    "ui_templates_patterns": 0,
+    "names_entries": 0,
+    "master_extracted": 116075,
+    "master_translatable": 114517,
+    "master_entries": 0,
+    "scenario_scripts": 0,
+    "scenario_lines": 0,
+    "image_bindings": 0
+  },
+  "core": {
+    "ui": {
+      "path": "translations/ko/ui.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "bytes": 3
+    },
+    "ui_scoped": {
+      "path": "translations/ko/ui_scoped.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "bytes": 3
+    },
+    "ui_templates": {
+      "path": "translations/ko/ui_templates.json",
+      "sha256": "7285f3af40a3c20587862041f1ff083721b4b464175e7fd5a8b9d3097f09dcc1",
+      "bytes": 58
+    },
+    "names": {
+      "path": "translations/ko/names.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "bytes": 3
+    },
+    "master": {
+      "path": "translations/ko/master.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "bytes": 3
+    },
+    "scenario_index": {
+      "path": "translations/ko/scenario_index.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "bytes": 3
+    }
+  },
+  "images": {
+    "path": "translations/ko/images.json",
+    "sha256": "ae05a9789338c20b1f49cd56d1415ec443f3d7f1af87b0fa7d742133ff0cd1e0",
+    "bytes": 34
+  },
+  "font": {
+    "path": "fonts/NotoSansKR-Regular.ttf",
+    "sha256": "9db318b65ee9c575a43e7efd273dbdd1afef26e467eea3e1073a50e1a6595f6d",
+    "bytes": 6192764,
+    "license": "OFL-1.1"
+  }
+}

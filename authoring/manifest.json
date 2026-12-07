@@ -1,0 +1,109 @@
+{
+  "schema": "otogi-authoring-v1",
+  "game": "otogi-frontier-r",
+  "generated_at": "2026-12-07T07:11:10Z",
+  "file_count": 35,
+  "totals": {
+    "ui_and_code_extracted": 1678,
+    "ui_and_code_published": 0,
+    "master_extracted": 116075,
+    "master_translatable": 114517,
+    "master_published": 0,
+    "scenario_scripts_published": 0,
+    "scenario_lines_published": 0
+  },
+  "master_tables": {
+    "MAccessory": {
+      "extracted": 6064,
+      "translatable": 6064,
+      "published": 0
+    },
+    "MFoods": {
+      "extracted": 994,
+      "translatable": 994,
+      "published": 0
+    },
+    "MItems": {
+      "extracted": 4717,
+      "translatable": 4717,
+      "published": 0
+    },
+    "MMaterials": {
+      "extracted": 6902,
+      "translatable": 6902,
+      "published": 0
+    },
+    "MMonsters": {
+      "extracted": 4121,
+      "translatable": 2740,
+      "published": 0
+    },
+    "MMutationSkills": {
+      "extracted": 16428,
+      "translatable": 16428,
+      "published": 0
+    },
+    "MSkills": {
+      "extracted": 60873,
+      "translatable": 60873,
+      "published": 0
+    },
+    "MSpirits": {
+      "extracted": 531,
+      "translatable": 354,
+      "published": 0
+    },
+    "MTrophies": {
+      "extracted": 10592,
+      "translatable": 10592,
+      "published": 0
+    },
+    "MWeapons": {
+      "extracted": 4818,
+      "translatable": 4818,
+      "published": 0
+    },
+    "SkillFilters": {
+      "extracted": 35,
+      "translatable": 35,
+      "published": 0
+    }
+  },
+  "files": [
+    "authoring/ko/images/catalog.json",
+    "authoring/ko/master/MAccessory/part_001.json",
+    "authoring/ko/master/MAccessory/part_002.json",
+    "authoring/ko/master/MFoods.json",
+    "authoring/ko/master/MItems.json",
+    "authoring/ko/master/MMaterials/part_001.json",
+    "authoring/ko/master/MMaterials/part_002.json",
+    "authoring/ko/master/MMonsters.json",
+    "authoring/ko/master/MMutationSkills/part_001.json",
+    "authoring/ko/master/MMutationSkills/part_002.json",
+    "authoring/ko/master/MMutationSkills/part_003.json",
+    "authoring/ko/master/MMutationSkills/part_004.json",
+    "authoring/ko/master/MSkills/part_001.json",
+    "authoring/ko/master/MSkills/part_002.json",
+    "authoring/ko/master/MSkills/part_003.json",
+    "authoring/ko/master/MSkills/part_004.json",
+    "authoring/ko/master/MSkills/part_005.json",
+    "authoring/ko/master/MSkills/part_006.json",
+    "authoring/ko/master/MSkills/part_007.json",
+    "authoring/ko/master/MSkills/part_008.json",
+    "authoring/ko/master/MSkills/part_009.json",
+    "authoring/ko/master/MSkills/part_010.json",
+    "authoring/ko/master/MSkills/part_011.json",
+    "authoring/ko/master/MSkills/part_012.json",
+    "authoring/ko/master/MSkills/part_013.json",
+    "authoring/ko/master/MSpirits.json",
+    "authoring/ko/master/MTrophies/part_001.json",
+    "authoring/ko/master/MTrophies/part_002.json",
+    "authoring/ko/master/MTrophies/part_003.json",
+    "authoring/ko/master/MWeapons.json",
+    "authoring/ko/master/SkillFilters.json",
+    "authoring/ko/ui/apk_code_literals.json",
+    "authoring/ko/ui/apk_ui_prefabs.json",
+    "authoring/ko/ui/compositions.json",
+    "authoring/ko/ui/patterns.json"
+  ]
+}
